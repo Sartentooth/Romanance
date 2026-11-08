@@ -1,6 +1,6 @@
 # Los Cinco Juramentos
 
-**Versión documental:** 1.3 local · **Fecha:** 2026-10-29 · **Estado:** CANON CERRADO para el orden y las correspondencias aquí registradas.
+**Versión documental:** 1.4 local · **Fecha:** 2026-11-05 · **Estado:** CANON CERRADO para el orden y las correspondencias aquí registradas.
 
 **Autoridad:** el autor confirma que se conserva como 1 Canon oficial el orden de la Biblia. Se mantienen las asociaciones existentes con faroles, colores, funciones y virtudes; no se diseña un sistema nuevo.
 
@@ -86,3 +86,10 @@ La numeración antigua del anexo no se utiliza como una segunda numeración gene
 Implica custodiar una verdad que quizá nunca pueda compartirse y mantiene sellado a Nhal'Sereth. El Quinto Custodio tiene su nicho vacío porque continúa custodiando. La cámara con cuatro cerrados y uno vacío es parte del engaño repetido en los cinco santuarios, no prueba de cuatro muertes ni de una sucesión consumada. [Sistema reservado](<cinco-santuarios-y-custodios.md>).
 
 **Alcance del 29/10/2026:** se mantienen orden, formulaciones y correspondencias de los cinco principios. Posible influencia recíproca de pueblos de Lumenor sobre la tradición aureliana es exploratoria; no establece otro origen de los Juramentos ni vínculo fundacional con los Vigías.
+
+## Juramento de Rheem y custodia mortal — 04/11/2026
+
+Rheem juró espontánea y voluntariamente ante el Guardián, con información limitada. Ese episodio no fija una ceremonia obligatoria para todas las generaciones ni demuestra cómo se incorporaron Kharag, Jarsag, Aldren y Deren a la custodia mortal. La [tradición de cuatro custodios](./custodia-de-romanance.md) es distinta de los cinco guardianes aurelianos y de los cinco principios; su relación formal con Rheem queda pendiente. El requisito conservado del anexo para pronunciar el Quinto Juramento no se convierte en un requisito universal de admisión a la tradición mortal.
+
+
+**Actualización del 05/11/2026:** decisiones del autor en la [entrega del 04/11](<../../2 Desarrollo/archivo-historico/fuentes-historicas/lunargenta-custodia-2026-11-05/Romanance_Custodios_Lunargenta_Orden_Morvath_Consolidacion_2026-11-04.md>); [cotejo, cobertura y pendientes](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_LUNARGENTA_CUSTODIA_2026-11-05.md>). Las fuentes anteriores quedan como historial; no se añaden mecánicas ni revelaciones de mesa.

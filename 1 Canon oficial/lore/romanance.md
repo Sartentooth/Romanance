@@ -1,6 +1,6 @@
 # Romanance
 
-**Versión documental:** 1.5 · **Fecha:** 2026-10-14 · **Estado:** CANON EN CONSOLIDACIÓN.
+**Versión documental:** 1.6 · **Fecha:** 2026-10-31 · **Estado:** CANON EN CONSOLIDACIÓN.
 
 **Procedencia:** [Romanance_Historia_y_Descripcion.md](<../../2 Desarrollo/archivo-historico/fuentes-historicas/consolidados-2026-10-14/Romanance_Historia_y_Descripcion.md>). Introducción urbana para jugadores. Se aplican decisiones expresas; no contiene secretos de campaña.
 
@@ -28,6 +28,8 @@ La ciudad alcanzó su forma actual con la llegada de **Jarsag**, un explorador m
 Romanance es una **ciudad libre gobernada por acuerdos**. Tiene alcalde (**Jarsag**), un Consejo y guardias; prioriza la estabilidad y la cooperación. El Consejo se reúne una vez al mes con la Alcaldía, muchas veces con participación abierta de la ciudadanía. Los gremios de la ciudad (ver más abajo) también tienen voz formal en esas reuniones.
  
 ## Economía y gremios
+
+**Guardia — diseño visual aprobado el 01/11/2026:** [armadura gauchesca, espada de raíz facón y ballesta](<../arte/facciones/guardia-romanance/guardia-romanance-equipo-01.png>), con pequeños refuerzos de metal de Lunargenta. La dirección visual del cuartel también fue aprobada, sin fijar su plano o ubicación. [Procedencia y alcance](<../../2 Desarrollo/arte/prompts-y-revisiones/2026-11-01/guardia-romanance/encargo-y-prompt.md>). No se asignan estadísticas ni funciones según especie o género.
  
 La moneda oficial es [**la Luz**](<moneda-la-luz.md>) — fichas hexagonales de madera de ébano, en tres denominaciones: Aurora, Zenith y Ocaso.
  
@@ -48,6 +50,8 @@ Además de Jarsag, Kharag, Tömörbaatar y Batai, hay dos figuras más que cualq
 - **Temay**, mercader mediano de buen ojo para los rumores y las oportunidades — si necesitás saber qué se cuenta en la ciudad, es la persona indicada.
 - **Ethen**, herborista elfa de bajo perfil que suele estar de viaje más de lo que está en la ciudad, pero siempre vuelve. Sus brebajes son apreciados por quienes conocen su oficio.
 ## Cultura
+
+**Identidad textil cívica aprobada, 01/11/2026:** el farol de la Luz ocupa el centro de estandartes y tabardo de impronta gaucha/sudamericana, con campos blancos/celestes y guardas bordó/oro claro tejidas. [Diseño vigente, piezas y alcance](<../arte/direccion-visual/romanance-heraldica.md>). No se asignan protocolos o usos exclusivos por cargo.
  
 Una vez al año, Romanance celebra la **Fiesta de las Luces**, en los primeros días de la primavera — la fecha que marca simbólicamente el renacer de la ciudad y de sus valores fundacionales.
  
@@ -68,6 +72,8 @@ Una vez al año, Romanance celebra la **Fiesta de las Luces**, en los primeros d
 ## Minería — actividad económica
 
 El Gremio Minero explota la Lunargenta y vende el mineral en bruto a industrias y artesanos. Es trabajo formal y de tiempo completo; no utiliza el sistema de niveles de los otros gremios. Ante amenazas externas pide colaboración al gremio apropiado. Aclaración del autor del 2026-10-10.
+
+**Uso material incorporado por el autor, 31/10/2026:** la Lunargenta, extraída como mineral y en cristales, también se trabaja en aplicaciones constructivas y artesanales: piezas metálicas combinadas con piedra, uniones y soportes, y cristales/piezas en faroles y detalles urbanos. [Formas, usos aprobados y límites](./lunargenta.md). No se fijan por ello nuevos poderes, procesos metalúrgicos o diseños concretos de edificios.
 
 
 ## Archivo de fuentes — 2026-10-14

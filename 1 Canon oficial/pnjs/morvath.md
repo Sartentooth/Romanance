@@ -1,6 +1,6 @@
 # Morvath — el Custodio del Juramento Sellado
 
-**Versión documental:** 1.3 · **Fecha:** 2026-10-29 · **Estado:** CANON EN CONSOLIDACIÓN. Ficha narrativa reservada al Director; no es un bloque de combate nuevo.
+**Versión documental:** 1.4 · **Fecha:** 2026-11-05 · **Estado:** CANON EN CONSOLIDACIÓN. Ficha narrativa reservada al Director; no es un bloque de combate nuevo.
 
 **Procedencia:** anexo Morvath v1.1 y decisiones posteriores del autor. [Módulo](<../modulos/saga-de-preludio/01-la-aldea-que-no-fue/modulo.md>), [resultado jugado](<../oneshots/morvath-y-el-medallon.md>) y [cobertura de la fuente](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_COBERTURA_MORVATH.md>).
 
@@ -34,7 +34,7 @@ Para su indumentaria humana, el autor propone diferenciar la ropa de aquella ép
 
 ### Secuencia de caída y conversión
 
-La [caída de la Orden](<../lore/orden-de-bibliotecarios.md>) se sitúa en 100 D.R.; «hace 300 años» es una formulación narrativa aproximada admitida por el autor. Los miembros implicados querían liberar el conocimiento del Silente. Morvath comprendió el peligro tras estudiar profundamente la Lunargenta; intentó advertir y prevenir, pero no fue escuchado. Sobrevinieron la división y la caída.
+La [caída de la Orden](<../lore/orden-de-bibliotecarios.md>) conserva la fecha documental **100 D.R.**; «hace 300 años» sigue siendo una aproximación narrativa admitida. Un integrante de la Orden, custodio mortal de su generación, reveló la existencia y aparente poder del cristal relacionado con el santuario. **Todos salvo Morvath** querían alcanzar ese poder. Morvath comprendió gradualmente el peligro, intentó disuadirlos durante mucho tiempo, fue rechazado y quedó aislado. No se atribuye conocimiento completo inicial del Silente a ninguno ni se identifica al transgresor.
 
 Abandonado y sin que nadie quisiera preservar ese conocimiento oculto, decidió convertirse en lich. Destruyó la Orden y a quienes estaban relacionados con el asunto, salvo un miembro que escapó. Ese superviviente fundó en secreto el Culto Lunar. No se añaden su identidad ni una fecha exacta para cada paso del proceso.
 
@@ -44,7 +44,7 @@ Esta secuencia reemplaza la descripción antigua de Morvath como quien simplemen
 
 Su tarea era custodiar libros sellados que contenían rituales de alteración masiva de la realidad, conocimiento necromántico anterior a su codificación moderna y nombres verdaderos de entidades que no debían invocarse. Los textos no eran malvados por sí mismos; leerlos requería disciplina y ética. Entre su contenido había referencias a Lunargenta y ecos del Silente.
 
-Se preservan esas categorías generales sin crear títulos, conjuros, rituales concretos ni tesoros aprovechables. El estudio del mineral por la Orden no fue su descubrimiento original: los Aurelianos ya lo conocían.
+Se preservan esas categorías generales sin crear títulos, conjuros, rituales concretos ni tesoros aprovechables. El estudio del mineral y de cristales comunes por la Orden no fue el descubrimiento original de la Lunargenta. Ninguno de esos materiales ordinarios transmite memoria del Silente por naturaleza; **cómo Morvath llegó al conocimiento verdadero sigue sin desarrollar**, sin inferir visita al santuario, contacto con un fragmento ritual o poder automático por sus años de estudio.
 
 ## Juramento y medallón
 
@@ -105,3 +105,10 @@ No se crean estadísticas, conjuros, títulos adicionales, biografía intermedia
 ## Precisión de origen — 2026-10-29
 
 El fundador del Culto fue el superviviente humano de la Orden; se descarta un origen aureliano disidente. Morvath volvió a encontrar a quienes buscaban los libros después de unos trescientos años, sin un método del Culto para localizarlos ya establecido. La revisión no cambia su desenlace pacífico, la casa no restaurada, la bendición ni su futura manifestación única. [Orden](<../lore/orden-de-bibliotecarios.md>) · [cotejo](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_AURELIA_TRATOR_2026-10-29.md>).
+
+## Alcance de la revisión del 04/11/2026
+
+El transgresor pertenecía a los cuatro custodios mortales de Romanance; no se deduce que Morvath tuviera ese mismo cargo. Su título documentado de custodio del conocimiento y del Juramento Sellado conserva su alcance propio. La motivación colectiva de la Orden está confirmada; su eventual influencia mental por el Silente permanece abierta. Se preservan la conversión voluntaria, la destrucción de la Orden, el único superviviente humano, los libros, el desenlace pacífico y la manifestación futura aprobada, sin narrar nuevas escenas.
+
+
+**Actualización del 05/11/2026:** decisiones del autor en la [entrega del 04/11](<../../2 Desarrollo/archivo-historico/fuentes-historicas/lunargenta-custodia-2026-11-05/Romanance_Custodios_Lunargenta_Orden_Morvath_Consolidacion_2026-11-04.md>); [cotejo, cobertura y pendientes](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_LUNARGENTA_CUSTODIA_2026-11-05.md>). Las fuentes anteriores quedan como historial; no se añaden mecánicas ni revelaciones de mesa.

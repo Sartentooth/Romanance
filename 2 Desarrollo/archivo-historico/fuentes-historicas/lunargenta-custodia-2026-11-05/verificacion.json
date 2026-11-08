@@ -1,0 +1,113 @@
+{
+  "fuente": "2 Desarrollo/ideas-nuevas/Romanance_Custodios_Lunargenta_Orden_Morvath_Consolidacion_2026-11-04.md",
+  "destino_fuente": "2 Desarrollo/archivo-historico/fuentes-historicas/lunargenta-custodia-2026-11-05/Romanance_Custodios_Lunargenta_Orden_Morvath_Consolidacion_2026-11-04.md",
+  "sha256_fuente": "4f24bab1e0d57eba44cfab62f90301e015d433ac7ec5fa2f042f47433b0b3d86",
+  "archivos": [
+    {
+      "archivo": "1 Canon oficial/lore/lunargenta.md",
+      "sha256_previo": "38523e46fea78ce9dc8fedef0ae3a1c1995a2c032dccb1e6e1581fdea3b14665",
+      "sha256_nuevo": "a0982152be4abddf58c21db584c1265c14086739dbf19e3cde346806b616ac6d"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/cinco-santuarios-y-custodios.md",
+      "sha256_previo": "91b31e265371596e8666971650409188d58d62dcac29513e6390f3085d70816a",
+      "sha256_nuevo": "d91836d476cb372041485b7110cdb4d0f72d4e8cd1203e4f48668768e4635d27"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/el-silente.md",
+      "sha256_previo": "160a86fc7459bc1db2775a879287f2be5ef84730f6ce89793d4690a3bd09198b",
+      "sha256_nuevo": "7969b956ee0b654bbeeefbd3a7eb68be9eb5647a6b776b5a6f282848e9fc7c6d"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/aurelianos.md",
+      "sha256_previo": "2db41b19bb74b4489a858c8d4aece21ac8cafe7aaebdf9197695d97e91a8cac2",
+      "sha256_nuevo": "3394d0f6c2bc39283f52d8959a8e2da95fcf7b259113bd74c3aea3f25e4ccbfc"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/orden-de-bibliotecarios.md",
+      "sha256_previo": "f793731a1e5e54bab8814182c6a28821d972ca325e905157504813293271da8d",
+      "sha256_nuevo": "583ac16c5a2d8f6fd9220ddb46cf4bf932e0d7b0cf236c8c31e49d6fd2f924c9"
+    },
+    {
+      "archivo": "1 Canon oficial/pnjs/morvath.md",
+      "sha256_previo": "3521236c54e275276d625fb0f8cad7364e10d6240cd9e5597cb8d8dfabebd2b9",
+      "sha256_nuevo": "c2d8ade04bd820fc617a907963717305acc6498991c257024f499cdb49111740"
+    },
+    {
+      "archivo": "1 Canon oficial/pnjs/pnjs-principales.md",
+      "sha256_previo": "de32996a28b84ffc024430bce09df6afb640ebd643b9ad5e09a6dd62e988b553",
+      "sha256_nuevo": "e1868121badf2718e4c15c66cdf5b2a75f6ce942ceb0f2dd633b70d11171b6ef"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/fundadores-de-romanance.md",
+      "sha256_previo": "e11ef1ff235bf879e3b5369828275612eabf8b18faa913b8e70d2b7fcecc7525",
+      "sha256_nuevo": "71f346e01b037fbe4b21ba421cdbc02ad936ea07a8914d511dbb5b8b24feb494"
+    },
+    {
+      "archivo": "1 Canon oficial/oneshots/quinto-juramento.md",
+      "sha256_previo": "6661edcd81db605dfca813bd438be8e2e18fae579aec218adc7e4a19fd94aac5",
+      "sha256_nuevo": "32554a9f5fcdd4d74f3604ec6f0f9caebd5e0e3125c5923056a726483b2ebf46"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/juramentos.md",
+      "sha256_previo": "dc68492207bb091defbab43507139a873618f47a37e080a4382982f32610b6bc",
+      "sha256_nuevo": "1107fa315647fe2fdaaabc7421509de451adf6a30c79c779a35b49216c030542"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/cosmologia.md",
+      "sha256_previo": "b8a11198afc45c9e735038eb2fc89b200d70ddbe8051cbb6c2d4961fd89649ae",
+      "sha256_nuevo": "2138e9b582ba405bb251950fa937f45d9e125114b023ac1f7a5e63463e8cdf30"
+    },
+    {
+      "archivo": "1 Canon oficial/plots-y-subplots/arco-i-hilos-abiertos.md",
+      "sha256_previo": "1eeff26d2ae2d985c59724a6e1d2ecca263ac568a3807711406c243168550ffb",
+      "sha256_nuevo": "ba1b6d2a089b468d53e369d246a03454ab0f95c39eedbd23c93c7717d0256f79"
+    },
+    {
+      "archivo": "1 Canon oficial/modulos/saga-de-preludio/01-la-aldea-que-no-fue/modulo.md",
+      "sha256_previo": "04ae3f68e297e91ee9c5b1e2b02e773c43c4711e0565db4acb30aa87e5bc8240",
+      "sha256_nuevo": "e3441a977eb26e43e6d8701b4fcbc05b1daaea66002506d0ad62a06e376f7848"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/custodia-de-romanance.md",
+      "sha256_previo": null,
+      "sha256_nuevo": "74853b64d1d77392557b2327ffe6b23b02fa70f817814fa32b404784fd63aea5"
+    },
+    {
+      "archivo": "1 Canon oficial/INDICE_CANON.md",
+      "sha256_previo": "08fcea984da66ba636d36ee5d579dc86cd93b9d1d6a0f9b9be2d78c3a30d3486",
+      "sha256_nuevo": "77667495ca67ea1114fd33b3e2feb95f9cff564836a81ccf4c5e715c7cb72896"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/REVISION_LUNARGENTA_CUSTODIA_2026-11-05.md",
+      "sha256_previo": null,
+      "sha256_nuevo": "91381c4c38ea32896e3c93698d870df3f07d2c763f97e13df7300283c1e9c269"
+    }
+  ],
+  "versiones": {
+    "1 Canon oficial/lore/lunargenta.md": "1.1",
+    "1 Canon oficial/lore/cinco-santuarios-y-custodios.md": "1.2",
+    "1 Canon oficial/lore/el-silente.md": "1.7",
+    "1 Canon oficial/lore/aurelianos.md": "1.8",
+    "1 Canon oficial/lore/orden-de-bibliotecarios.md": "1.7",
+    "1 Canon oficial/pnjs/morvath.md": "1.4",
+    "1 Canon oficial/pnjs/pnjs-principales.md": "1.28",
+    "1 Canon oficial/lore/fundadores-de-romanance.md": "1.6",
+    "1 Canon oficial/oneshots/quinto-juramento.md": "1.4",
+    "1 Canon oficial/lore/juramentos.md": "1.4",
+    "1 Canon oficial/lore/cosmologia.md": "1.2",
+    "1 Canon oficial/plots-y-subplots/arco-i-hilos-abiertos.md": "1.2",
+    "1 Canon oficial/modulos/saga-de-preludio/01-la-aldea-que-no-fue/modulo.md": "1.1",
+    "1 Canon oficial/lore/custodia-de-romanance.md": "1.0",
+    "1 Canon oficial/INDICE_CANON.md": "2.3"
+  },
+  "estado": "APLICADO Y VERIFICADO: fuente íntegra, destinos por hash, enlaces y diferencias comprobados.",
+  "cierre": {
+    "enlaces_comprobados": 314,
+    "rotos": [],
+    "nuevas_rutas_largas": [],
+    "git_diff_check": 0,
+    "staging": "vacío",
+    "commits_o_push": false
+  }
+}

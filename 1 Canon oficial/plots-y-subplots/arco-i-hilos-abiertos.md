@@ -1,6 +1,6 @@
 # Arco I — hilos de investigación y límites
 
-**Versión documental:** 1.1 · **Fecha:** 2026-10-29 · **Estado:** CANON EN CONSOLIDACIÓN. Registro reservado al Director; distingue antecedentes, posibilidades y líneas suspendidas.
+**Versión documental:** 1.2 · **Fecha:** 2026-11-05 · **Estado:** CANON EN CONSOLIDACIÓN. Registro reservado al Director; distingue antecedentes, posibilidades y líneas suspendidas.
 
 ## Vigía fugado y atacantes
 
@@ -8,7 +8,7 @@ El líder de la [emboscada inicial](<../oneshots/arco-i-sesion-1-emboscada.md>) 
 
 Los seis atacantes eran un grupo de choque del Culto Lunar con adoctrinamiento parcial, ligado por algo más que el pago. El Voto de Silencio y la cápsula de suicidio describen el vínculo extremo de uno de ellos; miedo, geas o juramento fueron posibilidades explicativas, **no un mecanismo mágico cerrado**. No se define composición química, conjuro ni obligatoriedad de suicidio para otros miembros.
 
-La causalidad reservada del ataque —despertar gradual, cristal que «vio» a Rheem y percepción del grupo como amenaza o atajo— ya está en [El Silente](<../lore/el-silente.md>). No identifica a la sombra nocturna posterior, ni obliga a que todos los enemigos futuros pertenezcan al Culto. Jarsag, Kharag y la party no conocen su existencia en el punto de conocimiento documentado por [Arco I](<../arcos/arco-i.md>).
+La causalidad reservada del ataque —despertar gradual, cristal que «vio» a Rheem y percepción del grupo como amenaza o atajo— se conserva en [El Silente](<../lore/el-silente.md>). La entrega del 04/11 deja por precisar **cómo** opera la percepción con memoria y cuerpo separados; no la extiende a cristales comunes ni certifica qué información recibió el Culto. No identifica a la sombra nocturna posterior, ni obliga a que todos los enemigos futuros pertenezcan al Culto. Jarsag, Kharag y la party no conocen su existencia en el punto de conocimiento documentado por [Arco I](<../arcos/arco-i.md>).
 
 ## Pistas pendientes de interpretación
 
@@ -46,3 +46,6 @@ El enfoque del arco es comprender el pasado aureliano para iluminar el presente,
 ## Origen y certeza — revisión del 29/10/2026
 
 El Culto es humano y no deriva de una rama disidente aureliana. Corwin podría tener ascendencia por integración aureliana, sin linaje probado. Cinco santuarios están confirmados para el Director; numeración de la alusión de Rheem, ubicaciones y posible acceso del Culto siguen limitados por [el registro de santuarios](<../lore/cinco-santuarios-y-custodios.md>). Se conservan la fuga del Vigía, la suspensión de Maximus y los hechos ya jugados.
+
+
+**Actualización del 05/11/2026:** decisiones del autor en la [entrega del 04/11](<../../2 Desarrollo/archivo-historico/fuentes-historicas/lunargenta-custodia-2026-11-05/Romanance_Custodios_Lunargenta_Orden_Morvath_Consolidacion_2026-11-04.md>); [cotejo, cobertura y pendientes](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_LUNARGENTA_CUSTODIA_2026-11-05.md>). Las fuentes anteriores quedan como historial; no se añaden mecánicas ni revelaciones de mesa.

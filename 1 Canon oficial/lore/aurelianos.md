@@ -1,7 +1,7 @@
 # Los Aurelianos
 ## Cultura, historia, lengua, arquitectura y símbolos
 
-**Versión documental:** 1.7 local · **Fecha:** 2026-10-30 · **Estado:** CANON EN CONSOLIDACIÓN.
+**Versión documental:** 1.8 local · **Fecha:** 2026-11-05 · **Estado:** CANON EN CONSOLIDACIÓN.
 
 Documento reservado al Director. Consolida el Anexo Aureliano v1.0, pasajes de la Biblia v1.5, las aclaraciones directas del autor y la revisión fundacional del 29/10/2026. Esta última reemplaza el esquema de tres ramas, la extinción global y la supuesta procedencia aureliana del Culto. Las fuentes se conservan intactas y en su ubicación actual.
 
@@ -27,7 +27,7 @@ La civilización de Aurelia detectó la amenaza del Silente antes de arribar: af
 
 ### Descubrimiento
 
-Hallaron el **mineral azul**, capaz de almacenar ecos de memoria y resonar con las conciencias.
+Hallaron la **Lunargenta**, presente como mineral común y cristales naturales. La memoria del Silente no es una propiedad de toda Lunargenta: solo los cinco fragmentos que participaron en el Gran Sellado la conservan. El mineral común no es mágico por sí mismo y los cristales ordinarios, aunque mágicos, no están ligados a esa memoria.
 
 ### Crisis
 
@@ -35,7 +35,7 @@ Comprendieron que una inteligencia antigua —el Silente— podía propagarse me
 
 ### El Gran Sellado
 
-El Gran Sellado contuvo el **cuerpo espiritual del Silente en la Luna**, al no existir en Lumenor un receptáculo suficientemente seguro. La Lunargenta canalizó el ritual y retuvo su memoria; no se ha decidido si retenerla fue intencional o secundario. El sistema se dividió en **cinco partes vinculadas a cinco santuarios separados**. La descripción anterior atribuía al ritual la fractura lunar; la relación física exacta entre esa descripción, las anclas y los núcleos sigue por precisar, sin deducir equivalencias.
+El Gran Sellado contuvo el **cuerpo espiritual o etéreo del Silente en la Luna**, al no existir en Lumenor un receptáculo suficientemente seguro. Los Aurelianos potenciaron y canalizaron el ritual mediante **un cristal pentagonal de Lunargenta**: no se consumió y quedó dividido en **cinco partes iguales**. Sus fragmentos actúan como anclas de la memoria, impidiendo su reunificación con el cuerpo y la liberación de este. Integran el sistema de cinco santuarios separados. La intención inicial de almacenar memoria, la relación exacta con la fractura lunar y con los corazones de los constructos siguen abiertas; no se identifican automáticamente unas piezas con otras.
 
 ### El Legado
 
@@ -276,3 +276,10 @@ La fuente original consolidada está preservada íntegra en el archivo históric
 ## Revisión fundacional — 2026-10-29
 
 La [matriz de precedencia](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_AURELIA_TRATOR_2026-10-29.md>) identifica correcciones expresas y pasajes pendientes. A11 quedó cerrado por el autor el 30/10/2026: el Quinto está en Terenor cerca de Romanance; el Primero está en Aldenor, cerca de Aethragar, en un pico al norte de la ciudad. No se traslada la visita jugada de Rheem a otro continente. Escritura, léxico, indumentaria, valores y orden de Juramentos conservan sus referencias vigentes; no se crean módulos ni poderes.
+
+## Custodia mortal de Romanance — precisión del 04/11/2026
+
+La ciudad se fundó también para proteger el santuario. La responsabilidad se transmite voluntariamente mediante **cuatro custodios mortales por generación**, sin exigencia de parentesco o nacimiento en Romanance. Los actuales son **Kharag, Jarsag, Aldren y Deren**; esta condición no supone que todos conozcan lo mismo. Son distintos de los cinco Aurelianos originales y de los cuatro integrantes de Rheem presentes en el juramento. [Tradición, conocimiento y continuidad pendiente](./custodia-de-romanance.md).
+
+
+**Actualización del 05/11/2026:** decisiones del autor en la [entrega del 04/11](<../../2 Desarrollo/archivo-historico/fuentes-historicas/lunargenta-custodia-2026-11-05/Romanance_Custodios_Lunargenta_Orden_Morvath_Consolidacion_2026-11-04.md>); [cotejo, cobertura y pendientes](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_LUNARGENTA_CUSTODIA_2026-11-05.md>). Las fuentes anteriores quedan como historial; no se añaden mecánicas ni revelaciones de mesa.

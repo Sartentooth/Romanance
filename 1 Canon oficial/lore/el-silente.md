@@ -1,7 +1,7 @@
 # El Silente
 ## Documento canónico — Las Crónicas de Rheem / El Ciclo de Romanance
 
-**Versión documental:** 1.6 local · **Fecha:** 2026-10-29 · **Estado:** CANON EN CONSOLIDACIÓN.
+**Versión documental:** 1.7 local · **Fecha:** 2026-11-05 · **Estado:** CANON EN CONSOLIDACIÓN.
 
 **Reservado al Director.** Conserva íntegro el desarrollo temático de la fuente v1.0 y añade las precisiones documentadas sobre Lunargenta y despertar. Los ejemplos de manifestación son recursos de dirección, no hechos que se declaren ocurridos en mesa.
 
@@ -127,22 +127,25 @@ Los Aurelianos eligieron preservar la pluralidad de las almas, aunque eso conden
  
 ## Lunargenta, anclas y contención
 
-Según Biblia §§5–6 y el consolidado general §§10–11:
+Las decisiones del autor del 04/11/2026 precisan y sustituyen las generalizaciones de las fuentes antiguas:
 
-- **Lunargenta** es el nombre verdadero del mineral; mineral azul, cristal azul y fragmento lunar son denominaciones culturales del mismo material.
-- Es Luz cristalizada contaminada o atravesada por ecos del Silente. Amplifica percepción y memoria, permite acceder a fragmentos de conocimiento antiguo y puede transmitir esos ecos.
-- Los Aurelianos la conocían antes de fundarse Romanance. Lo ocurrido hacia 100 D.R. fue un redescubrimiento o estudio profundo por la Orden, no el descubrimiento original del mineral.
-- El uso práctico normal **no implica corrupción automática**. El riesgo se vuelve relevante con estudio profundo, exposición cognitiva sostenida o manipulación intensa dirigida a desentrañar lo que contiene.
-- Las únicas vetas activas conocidas en Terenor están en la cordillera de Romanance. Aldenor permanece abierto; no se establece que allí sea imposible encontrarla.
-- El **cuerpo espiritual está contenido en la Luna**. La Lunargenta canalizó el ritual y conserva memoria del Silente; el sistema tiene cinco partes vinculadas a cinco santuarios. La documentación anterior atribuye al ritual la fractura lunar, pero relación física exacta, núcleos y reparto de anclas quedan por precisar. No toda pieza del mineral es un ancla ni se identifica el mineral con el cuerpo completo del Silente.
-- La percepción de la fractura requiere revelación, manifestación o contacto con el sello; no es universal. Las visiones no prueban un cuarto santuario vulnerado ni la autoría del Culto.
-- Que la retención de memoria fuera intencional o secundaria sigue abierto.
+- **Lunargenta** designa un mismo material en formas funcionalmente distintas: mineral común no mágico y cristales naturales ordinarios raros y mágicos. El mineral puede imbuirse o encantarse y brilla naturalmente azul bajo la luz lunar.
+- **Solo los cinco fragmentos rituales** conservan memoria del Silente. Proceden de un cristal pentagonal que canalizó y potenció el Gran Sellado, no fue consumido y se dividió en cinco partes iguales.
+- Las cinco anclas mantienen esa memoria separada del **cuerpo espiritual/etéreo confinado en la Luna**, impidiendo reunificación y liberación del cuerpo. El sistema está ligado a cinco santuarios; no se asigna una pieza concreta a un lugar ni se igualan anclas y corazones de los guardianes.
+- **Los demás cristales no contienen ni transmiten memoria del Silente** y carecen de vínculo natural con el Sellado. Ni su estudio ordinario ni la explotación del mineral permiten acceder por sí solos al secreto. La descripción antigua de toda Lunargenta como «Luz cristalizada contaminada» o transmisora de ecos no rige como propiedad universal.
+- La cadena cognitiva del Silente conserva su alcance cuando existe contacto con su influencia; no se impone ese contacto a un cristal común ni se explica el conflicto de la Orden por contagio automático del material.
+- Los Aurelianos conocían la Lunargenta antes de Romanance. El hallazgo y estudio por la Orden alrededor de ~100 D.R. es una línea distinta de la custodia previa del cristal del santuario.
+- Las únicas vetas activas conocidas en Terenor están en la cordillera de Romanance. No se excluyen posibles vetas de Aldenor por inferencia.
+- La fractura lunar requiere revelación, manifestación o contacto con el sello; no es visible universalmente. La relación física exacta con el ritual, las anclas y los núcleos sigue abierta. Las visiones no prueban por sí solas un cuarto santuario vulnerado o intervención del Culto.
+- Intención inicial del almacenamiento de memoria, reparto entre las cinco partes, vulnerabilidad y efectos de intervenir una ancla: pendientes.
+
+[Formas y usos de Lunargenta](./lunargenta.md) · [Cinco santuarios](./cinco-santuarios-y-custodios.md).
 
 ## Despertar y relación con Rheem
 
 Los documentos del Arco I adoptan como causalidad cerrada que el crecimiento del Culto Lunar —más mentes, fe y resonancia— despierta gradualmente al Silente. Las fisuras y visiones de Luna fragmentada se relacionan con ese proceso.
 
-Durante el Quinto Juramento, el cristal de Lunargenta «vio» a Rheem; el Silente es consciente del grupo. El culto ve a Rheem como amenaza o posible atajo hacia un santuario. Esta es la explicación de dirección del ataque de la sesión 1, sin atribuir a los jugadores conocimiento de ella.
+Durante el Quinto Juramento, el cristal de Lunargenta «vio» a Rheem; los plots previos establecen como explicación reservada de dirección que el Silente es consciente del grupo y que el Culto lo ve como amenaza o posible atajo a un santuario. Se conserva ese antecedente, sin atribuir a los jugadores conocimiento de él. La nueva entrega pide cotejar su mecanismo con la separación de memoria y cuerpo: **no está definido cómo opera esa percepción**, ni se atribuye a cristales ordinarios. Tampoco se infiere por ello qué información recibió efectivamente el Culto.
 
 Los plots describen que durante unos 300 años no fue consciente de la ubicación de los santuarios. Se conserva esa referencia aproximada, sin inventar fechas de despertar, localizaciones reveladas ni poderes mecánicos.
 
@@ -166,7 +169,7 @@ Esta motivación no elimina las agresiones ya jugadas ni concede a la party cono
 
 ## Explotación pública y conocimiento reservado — 2026-10-10
 
-El autor confirma que el Gremio Minero explota Lunargenta y la vende en bruto a industrias y artesanos. El mineral se explota en todas sus formas; solo unos pocos conocen sus propiedades mágicas profundas. El [registro de gremios](<gremios.md>) reemplaza la prohibición minera del borrador antiguo, sin convertir el uso cotidiano en conocimiento del Silente.
+El Gremio Minero explota Lunargenta y la vende en bruto a industrias y artesanos. Esa explotación no implica conocimiento público del Sellado. La distinción vigente es mineral no mágico, cristales comunes mágicos y cinco fragmentos rituales portadores de memoria del Silente. El [registro de gremios](<gremios.md>) conserva el uso cotidiano sin atribuir a todos los materiales una conexión con el Silente.
 
 ## Herencia doctrinal del Culto — Biblia §12
 
@@ -183,3 +186,6 @@ La fuente original consolidada está preservada íntegra en el archivo históric
 ## Origen del Culto y contención — 2026-10-29
 
 El Culto tiene **origen humano independiente**. Se descarta su origen filosófico o político en una rama disidente aureliana, sin negar que humanos estudiaran Lunargenta y rastros del sello. [Orden y superviviente](<orden-de-bibliotecarios.md>). El sistema y los límites de conocimiento están en [Cinco santuarios y custodios](<cinco-santuarios-y-custodios.md>); esta revisión no modifica Inteligencias Encarnadas o Hierofante ni convierte una percepción en comprensión total. [Precedencia](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_AURELIA_TRATOR_2026-10-29.md>).
+
+
+**Actualización del 05/11/2026:** decisiones del autor en la [entrega del 04/11](<../../2 Desarrollo/archivo-historico/fuentes-historicas/lunargenta-custodia-2026-11-05/Romanance_Custodios_Lunargenta_Orden_Morvath_Consolidacion_2026-11-04.md>); [cotejo, cobertura y pendientes](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_LUNARGENTA_CUSTODIA_2026-11-05.md>). Las fuentes anteriores quedan como historial; no se añaden mecánicas ni revelaciones de mesa.

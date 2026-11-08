@@ -1,6 +1,6 @@
 # PNJs Principales de Romanance
 
-**Versión documental:** 1.27 de consolidación local · **Fecha:** 2026-10-29 · **Estado:** CANON EN CONSOLIDACIÓN.
+**Versión documental:** 1.28 de consolidación local · **Fecha:** 2026-11-05 · **Estado:** CANON EN CONSOLIDACIÓN.
 
 **Procedencia:** [PNJs_Principales_Romanance.md](<../../2 Desarrollo/archivo-historico/fuentes-historicas/consolidados-2026-10-14/PNJs_Principales_Romanance.md>). Registro reservado al Director. Integra el 1 Canon oficial fundacional de Aldren y el reemplazo documentado de la ficha temprana de Deren; conserva las estadísticas caseras. Los pasajes con C abiertos no constituyen decisiones cerradas.
 
@@ -53,7 +53,7 @@
 
 **Conocimiento de la antigua Orden:** Sabe de la Orden de Bibliotecarios por su historia; como alcalde, dispone de información que los demás no tienen. No se le atribuye haber pertenecido a ella ni haber vivido su destrucción.
 
-**Conocimiento reservado y Cámara del Quinto Juramento:** Después de llegar a Romanance, su experiencia como explorador, su conocimiento del lore y su amistad con Kharag lo llevaron a la Cámara del Quinto Juramento. Conoce la verdad sobre la Lunargenta, el Silente y los Juramentos. El mineral es de uso común; la propiedad de sellado y lo referente a los Aurelianos son conocimiento reservado a Jarsag, Kharag y un puñado más, todavía sin identificar.
+**Conocimiento reservado y Cámara del Quinto Juramento:** Después de llegar a Romanance, su experiencia como explorador, su conocimiento del lore y su amistad con Kharag lo llevaron a la Cámara del Quinto Juramento. Conoce la verdad sobre la Lunargenta, el Silente y los Juramentos. La explotación del material es pública; el Sellado y lo referente a los Aurelianos son conocimiento reservado. Jarsag es uno de los cuatro custodios mortales actuales, junto con Kharag, Aldren y Deren; no se atribuye a todos la misma información. [Responsabilidad y límites](<../lore/custodia-de-romanance.md>).
 
 **Visión jugada:** En la visión del Quinto Juramento, la party vio cuatro fundadores y a Jarsag como quinta figura. La visión de las Cuatro Estatuas mostraba solo a los cuatro fundadores. La expresión anterior «cinco fundadores» queda precisada: cinco figuras, de las cuales Jarsag no era fundador. Las visiones no se interpretan literalmente como una participación histórica suya en la fundación. La visión funcionó en mesa como disparador para investigar lo ocurrido en el Preludio: Morvath, las Cuatro Estatuas y el Quinto Juramento. Su aparición no lo convierte en fundador ni modifica su llegada aproximada de hace 50 años. No se define aquí un mecanismo temporal o mágico adicional para la visión.
 
@@ -152,7 +152,7 @@ Esta aclaración procede de la decisión directa del autor registrada en [decisi
 
 **Vestuario y objetos — dirección y variantes:** Incorporar un poncho más ornamental, con alternativas sobre el hombro o tipo tabardo; forma final abierta. Puede representarse con un libro arcano o un cayado, sin fijar todavía su diseño ni capacidades. **Conservar las gafas de la referencia**, aprobadas expresamente por el autor como parte del diseño. [Decisiones directas e interpretación de la prenda](<../../2 Desarrollo/archivo-historico/fuentes-historicas/direccion-visual-2026-10-26/kharag-decisiones-autor.md>).
 
-**Historia:** Llegó a Romanance en su juventud, atraído por rumores de una ciudad cosmopolita — coherente con Romanance como caldero de razas/especies. Con el tiempo fundó la biblioteca hasta llevarla a su forma actual: un edificio de 4 pisos atiborrado de saberes de todo tipo, ubicado a dos manzanas de la plaza central (única excepción entre los lugares conocidos, que están todos alrededor de la fuente y el Gran Farol, por el tamaño del edificio). Es amigo viejo de Jarsag, probablemente con más tiempo en Romanance que él. Junto con Jarsag y un círculo reducido todavía sin identificar, conoce la verdad reservada sobre la Lunargenta, su propiedad de sellado y lo referente a los Aurelianos.
+**Historia:** Llegó a Romanance en su juventud, atraído por rumores de una ciudad cosmopolita — coherente con Romanance como caldero de razas/especies. Con el tiempo fundó la biblioteca hasta llevarla a su forma actual: un edificio de 4 pisos atiborrado de saberes de todo tipo, ubicado a dos manzanas de la plaza central (única excepción entre los lugares conocidos, que están todos alrededor de la fuente y el Gran Farol, por el tamaño del edificio). Es amigo viejo de Jarsag, probablemente con más tiempo en Romanance que él. Junto con Jarsag, conoce la verdad reservada sobre Lunargenta, el Sellado y los Aurelianos. Kharag integra con él, Aldren y Deren la generación actual de cuatro custodios mortales, sin que esa pertenencia les conceda conocimiento uniforme.
 
 **Personalidad:** Reservado, amable pero corto y conciso. Nunca da respuestas directas — da pistas para que el otro llegue solo. Es honesto: si no sabe algo, lo dice, o pide tiempo para analizar.
 
@@ -246,7 +246,7 @@ Esta aclaración procede de la decisión directa del autor registrada en [decisi
 
 **Descripción:** Humano, 60 años. Archivista e historiador, especialista en objetos/artefactos. Presidente del Gremio de Bibliotecarios y Eruditos, con sede en El Orco Sabio. Primer filtro de la biblioteca: recibe hallazgos raros, los identifica dentro de su capacidad, y solo deriva a Kharag cuando el objeto excede lo que puede resolver por sí mismo.
 
-**Historia:** Décadas en la biblioteca, siempre como una autoridad propia dentro del gremio — mentor de varios de los archivistas actuales, a quienes formó tanto en catalogación como en el protocolo de saber cuándo escalar un problema. Domina varios idiomas (no Aureliano, pero reconoce su escritura al verla por años de manejo de fragmentos). Como historiador conoce la versión pública de la caída de la vieja Orden de Bibliotecarios (confundieron iluminar con revelar) — desconoce su vínculo real con El Silente/mineral azul, reservado a Kharag y Jarsag. El incidente que lo volvió tan cauteloso con lo verdaderamente desconocido queda deliberadamente sin resolver (gancho a futuro).
+**Historia:** Décadas en la biblioteca, siempre como una autoridad propia dentro del gremio — mentor de varios de los archivistas actuales, a quienes formó tanto en catalogación como en el protocolo de saber cuándo escalar un problema. Domina varios idiomas (no Aureliano, pero reconoce su escritura al verla por años de manejo de fragmentos). Como historiador conoce la versión pública de la caída de la vieja Orden de Bibliotecarios (confundieron iluminar con revelar) — su ficha mantiene como límite que desconoce el vínculo real de esa Orden con el Silente y el secreto del mineral. La decisión del 04/11 confirma a Deren como custodio mortal actual, pero no revoca ese límite ni le atribuye lo mismo que a Kharag y Jarsag. El reparto preciso de conocimientos sigue pendiente. El incidente que lo volvió tan cauteloso con lo verdaderamente desconocido queda deliberadamente sin resolver (gancho a futuro).
 
 **Personalidad:** Nerviosismo y tartamudez crecientes ante lo que excede su capacidad — al punto de volverse incomprensible. Jamás se quiebra si lo presionan a opinar más allá de lo que sabe: ahí es inquebrantable, repite la derivación a Kharag con una firmeza que contrasta con su torpeza verbal. Paciente y claro con sus aprendices; el nerviosismo solo aparece frente a lo antiguo/desconocido, no en la rutina de enseñar.
 
@@ -286,6 +286,8 @@ Esta aclaración procede de la decisión directa del autor registrada en [decisi
 **Su sello personal:** Cada protección importante suele incluir una broma, una prueba de ingenio, una consecuencia menor para quien actúa sin pensar, y un sistema que le avisa si la protección fue activada (no necesariamente quién la activó).
 
 **Relación con los Aurelianos (1 Canon oficial importante):** Dedicó décadas al estudio de ruinas y tablillas aurelianas. No conoce toda la historia de los Aurelianos ni el significado completo de los Cinco Juramentos, pero comprende profundamente sellos aurelianos, sistemas de protección, tablillas antiguas, cámaras de preservación, simbología y mecanismos rituales. Su conclusión central: "Los Aurelianos protegían conocimiento, no tesoros." — idea que influye toda su obra.
+
+**Custodia de Romanance — 04/11/2026:** Aldren es uno de los cuatro custodios mortales actuales, junto a Kharag, Jarsag y Deren. No nació en Romanance: el compromiso no exige origen local ni parentesco. Sus décadas de investigación conservan los límites indicados arriba. Fecha de incorporación, ceremonia o visita al santuario no están ratificadas. [Tradición de custodia](<../lore/custodia-de-romanance.md>).
 
 **La tablilla del One-Shot de las Cuatro Estatuas:** Hace años encontró una tablilla aureliana, la estudió parcialmente, y al entender que era demasiado importante para su conocimiento incompleto, decidió ocultarla (no destruirla ni publicarla). Construyó un sistema de cofres, acertijos y protecciones para que solo alguien paciente e inteligente pudiera llegar hasta ella. La party la encuentra porque supera ese sistema.
 
@@ -377,7 +379,7 @@ La diferencia de rasgos de Ethen respecto del SRD (C22 de la auditoría) se cons
 
 La Biblia atribuye a Jarsag la capacidad de viajar entre planos y destaca que su grandeza reside en haber elegido servir a Romanance. Se conserva esa capacidad como antecedente narrativo, sin asignarle un conjuro, frecuencia, coste ni viaje concreto. No se traslada su nombramiento a 434 D.R.: rigen su cargo de Alcalde y su llegada aproximada cincuenta años antes.
 
-Jarsag y Kharag custodian el **conocimiento** de lo ocurrido, no el cristal físicamente; ese deber corresponde al Guardián del Quinto Juramento. La Biblia establece que ninguno conoce la existencia del Heredero ni tiene relación con ese rol, y que tampoco conocen el Culto Lunar. Su función es aportar pistas para la investigación. El círculo reducido de otros conocedores confirmado por el autor sustituye la antigua exclusividad de «solo dos».
+Jarsag y Kharag custodian el **conocimiento** y la responsabilidad del legado; la custodia física del cristal corresponde al Guardián del Quinto Juramento. Son dos de los cuatro custodios mortales actuales, junto a Aldren y Deren. La Biblia mantiene que Jarsag y Kharag no conocen al Heredero ni el Culto Lunar. No se extiende automáticamente ese límite ni su nivel de información a los otros dos. [Distribución de conocimiento y vacíos históricos](<../lore/custodia-de-romanance.md>).
 
 Estas precisiones son información del Director; no equivalen a revelaciones efectuadas a Rheem.
 
@@ -389,4 +391,7 @@ La fuente original consolidada está preservada íntegra en el archivo históric
 
 ## Conocimiento sobre santuarios — revisión del 29/10/2026
 
-La entrega confirma a Jarsag como visitante de un santuario y menciona investigación/historia para Kharag y Deren, sin graduar su alcance nuevo. Se conservan las limitaciones de las fichas: Deren no recibe automáticamente conocimiento del vínculo profundo Silente/mineral, ni ninguno obtiene los cinco emplazamientos o visión de la fractura por inferencia. Jarsag y Kharag siguen sin conocer el Culto. Visita de Aldren a un sello no ratificada. [Registro reservado y pendientes](<../lore/cinco-santuarios-y-custodios.md>). No cambia estadísticas, ropa o diseños visuales.
+La entrega del 29/10 confirmó la visita de Jarsag y los alcances de investigación de los PNJs. La del 04/11 los identifica como cuatro custodios mortales: Kharag, Jarsag, Aldren y Deren. Se conserva el conocimiento limitado de Deren, la falta de conocimiento del Culto de Jarsag/Kharag y la visita no ratificada de Aldren. No se añaden cinco emplazamientos, visión lunar, ceremonia compartida o conocimiento pleno por el cargo. No cambian estadísticas, ropa o diseños visuales. [Registro reservado](<../lore/cinco-santuarios-y-custodios.md>).
+
+
+**Actualización del 05/11/2026:** decisiones del autor en la [entrega del 04/11](<../../2 Desarrollo/archivo-historico/fuentes-historicas/lunargenta-custodia-2026-11-05/Romanance_Custodios_Lunargenta_Orden_Morvath_Consolidacion_2026-11-04.md>); [cotejo, cobertura y pendientes](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_LUNARGENTA_CUSTODIA_2026-11-05.md>). Las fuentes anteriores quedan como historial; no se añaden mecánicas ni revelaciones de mesa.

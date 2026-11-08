@@ -2,7 +2,7 @@
 
 **Saga de Preludios · crónica 3 de 3.** Título y orden confirmados por el autor el 2026-10-26; [identidad editorial](<../../README.md#identidad-editorial-y-saga-de-preludios>). El cuerpo conserva los hechos ya consolidados.
 
-**Versión documental:** 1.3 local · **Fecha:** 2026-10-30 · **Estado:** CANON CERRADO para este resumen de lo jugado. No sustituye las transcripciones completas ni consolida reglas para reutilizar el dungeon.
+**Versión documental:** 1.4 local · **Fecha:** 2026-11-05 · **Estado:** CANON CERRADO para este resumen de lo jugado. No sustituye las transcripciones completas ni consolida reglas para reutilizar el dungeon.
 
 **Autoridad:** crónica de jugadores y aclaraciones directas del autor. Preludio de 434 D.R.; cuatro integrantes de Rheem presentes: Corwin (Kvothe en la fuente), Anic, Jantry y Elián.
 
@@ -42,7 +42,7 @@ La visión del Quinto Juramento mostró **cuatro fundadores y a Jarsag como quin
 
 ## Renovación del juramento y cámara de los nichos
 
-**Los cuatro de Rheem se arrodillaron junto al Guardián y renovaron el juramento de preservar ese legado.** Los cinco alrededor del altar son los cuatro personajes y el Guardián; no cinco fundadores ni una sustitución del Guardián por un nuevo custodio.
+**Los cuatro de Rheem se arrodillaron junto al Guardián y renovaron el juramento de preservar ese legado.** La entrega del 04/11 precisa que la decisión fue **voluntaria y espontánea**, aun sin comprender plenamente lo protegido. Deducían que la misión era buena porque el Guardián los habría destruido si fueran una amenaza; esa es una **interpretación de los personajes**, no una regla universal del Guardián. Los cinco alrededor del altar son los cuatro personajes y el Guardián; no cinco fundadores ni una sustitución del Guardián por un nuevo custodio.
 
 Según la secuencia precisada por el autor, se abrió una puerta detrás del Guardián y encontraron la cámara de los **cinco nichos: cuatro cerrados y uno vacío**. Vieron la leyenda **«Aún falta el juramento del heredero»**. Las discusiones y analogías de los jugadores quedan preservadas en la crónica como interpretaciones de mesa; no se convierten automáticamente en hechos del mundo.
 
@@ -63,3 +63,10 @@ QJ02 queda cerrado por el autor: encuentro pacífico; dos centinelas previos ven
 ## Información reservada posterior — 2026-10-29
 
 La escena jugada conserva cinco nichos, cuatro cerrados y uno vacío. El autor ahora aclara que el patrón se repite en los cinco santuarios para inducir la interpretación de cuatro custodios muertos y un único superviviente. **No se cambia lo visto ni se añade una revelación a Rheem.** El Quinto es una conciencia anclada a Lunargenta en un constructo de piedra, con cristal en el pecho; al menos otros tres custodios continúan. Las instalaciones anexas no fueron encontradas. [Verdad del Director y localización pendiente](<../lore/cinco-santuarios-y-custodios.md>). El autor aclaró el 30/10/2026 que el Quinto está en Terenor cerca de Romanance. La referencia de la entrega a un pico al norte de Aethragar corresponde al Primero, en Aldenor. A11 cerrado; no se modifica la expedición jugada.
+
+## Relación con la tradición mortal — pendiente
+
+Los cuatro personajes presentes no se convierten por su número en los cuatro custodios mortales actuales, que son Kharag, Jarsag, Aldren y Deren. No está definido si el juramento de Rheem sustituye, complementa o adopta otra relación con esa tradición. No se modifica el juramento jugado para imponer el cupo ni se consuma una sucesión del Guardián o del Heredero. [Custodia de Romanance](../lore/custodia-de-romanance.md).
+
+
+**Actualización del 05/11/2026:** decisiones del autor en la [entrega del 04/11](<../../2 Desarrollo/archivo-historico/fuentes-historicas/lunargenta-custodia-2026-11-05/Romanance_Custodios_Lunargenta_Orden_Morvath_Consolidacion_2026-11-04.md>); [cotejo, cobertura y pendientes](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_LUNARGENTA_CUSTODIA_2026-11-05.md>). Las fuentes anteriores quedan como historial; no se añaden mecánicas ni revelaciones de mesa.

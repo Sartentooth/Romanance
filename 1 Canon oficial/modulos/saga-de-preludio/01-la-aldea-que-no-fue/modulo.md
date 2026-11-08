@@ -1,6 +1,6 @@
 # Morvath y el medallón — diseño del módulo
 
-**Versión documental:** 1.0 · **Fecha:** 2026-10-14 · **Estado:** DISEÑO CONSOLIDADO DEL MÓDULO. Alternativas preparadas, no hechos jugados adicionales.
+**Versión documental:** 1.1 · **Fecha:** 2026-11-05 · **Estado:** DISEÑO CONSOLIDADO DEL MÓDULO. Alternativas preparadas, no hechos jugados adicionales.
 
 **Procedencia:** anexo Morvath v1.1, conservado íntegro en su fuente histórica; [cobertura y precedencia](<../../../../2 Desarrollo/gestion-documental/fase-1/REVISION_COBERTURA_MORVATH.md>). Este destino conserva diseño, lecturas y alternativas. El personaje está en [Morvath](<../../../pnjs/morvath.md>); lo ocurrido está en [el resumen de campaña](<../../../oneshots/morvath-y-el-medallon.md>).
 
@@ -21,7 +21,7 @@
  
 Por diseño deliberado (no omisión), los libros nunca se detallan: sin títulos, sin conjuros listados, sin horrores concretos. Esto evita que se conviertan en loot narrativo y refuerza que lo importante no es qué decían, sino que alguien tuvo que vigilar para siempre. Morvath no es guardián de conocimiento — es guardián de una ausencia.
  
-**Conexión de lore (1 Canon oficial):** entre lo que contienen, sin necesidad de detallarlo en mesa, hay referencias al mineral azul y ecos del Silente — coherente con que la Orden de Bibliotecarios (a la que pertenecía Morvath) es la misma orden que cayó en ~100 D.R. por su contacto con esa influencia ([Orden de Bibliotecarios](<../../../lore/orden-de-bibliotecarios.md>) y [El Silente](<../../../lore/el-silente.md>)). No hace falta nombrarlo explícitamente ante los jugadores; alcanza con que el DJ lo sepa para mantener coherencia si alguna pista o efecto de campaña lo roza.
+**Conexión de lore:** los libros contienen referencias al mineral azul y ecos del Silente; esto no convierte al mineral o a cristales comunes en transmisores de su memoria. La Orden cayó en **100 D.R.** tras una búsqueda de poder iniciada por la confidencia de uno de los cuatro custodios mortales; todos salvo Morvath querían alcanzarlo. La influencia directa posterior del Silente sobre sus miembros no está confirmada ni descartada. Véanse [Orden de Bibliotecarios](<../../../lore/orden-de-bibliotecarios.md>) y [El Silente](<../../../lore/el-silente.md>). La precisión corrige el contexto reservado del módulo; no añade una escena o una revelación a los jugadores.
  
 Esto no contradice que la aldea fuera destruida porque alguien sabía: el juramento ya había fallado una vez antes. Morvath no castiga por maldad, sino por repetición del error.
 
@@ -112,3 +112,6 @@ Las pistas, sin importar el destino elegido, deben converger en: bosque muerto, 
 [Primer diseño debilitado](<../../../../2 Desarrollo/archivo-historico/fuentes-historicas/morvath-primer-diseno-2026-10-11.md>): antecedente pensado para cinco PJ de nivel 1, sin balance certificado. No es un combate ocurrido ni la ficha definitiva de un Morvath más desarrollado. Esta consolidación no cambia sus valores ni completa ambigüedades del aura, daño o foco.
 
 [Distancia activa Levit–ruinas: 46 km](<../../../mundo/mapas/distancias-y-rutas.md>). No se recuperan medidas antiguas descartadas. La investigación por texto, símbolos, geografía y tiempo no exige generar aldeas nuevas ni fijar ubicaciones adicionales para las pistas alternativas.
+
+
+**Actualización del 05/11/2026:** decisiones del autor en la [entrega del 04/11](<../../../../2 Desarrollo/archivo-historico/fuentes-historicas/lunargenta-custodia-2026-11-05/Romanance_Custodios_Lunargenta_Orden_Morvath_Consolidacion_2026-11-04.md>); [cotejo, cobertura y pendientes](<../../../../2 Desarrollo/gestion-documental/fase-1/REVISION_LUNARGENTA_CUSTODIA_2026-11-05.md>). Las fuentes anteriores quedan como historial; no se añaden mecánicas ni revelaciones de mesa.

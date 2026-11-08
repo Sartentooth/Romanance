@@ -1,12 +1,12 @@
 # Cinco santuarios y custodios — registro reservado
 
-**Versión documental:** 1.1 · **Fecha:** 2026-10-30 · **Estado:** CANON EN CONSOLIDACIÓN.
+**Versión documental:** 1.2 · **Fecha:** 2026-11-05 · **Estado:** CANON EN CONSOLIDACIÓN.
 
-**Solo para el Director.** El sistema tiene **cinco partes asociadas a cinco santuarios separados**. No implica una sola pieza física por santuario, un circuito técnico resuelto o que toda Lunargenta sea un ancla.
+**Solo para el Director.** El sistema comprende **cinco fragmentos rituales de un cristal pentagonal original**, vinculado a cinco santuarios separados. Los cristales ordinarios no pertenecen al sistema ni transmiten memoria del Silente. La distribución física precisa y la relación de cada fragmento con los corazones de los constructos no están resueltas.
 
 ## Contención y continuidad
 
-El cuerpo espiritual del Silente está contenido en la Luna. La Lunargenta canalizó el ritual, conserva memoria del Silente y forma el corazón de los constructos custodios. Relación exacta entre núcleos, fragmentos, anclas y otras piezas: pendiente. Tampoco se fija si la memoria retenida fue buscada o secundaria.
+El cuerpo espiritual o etéreo del Silente está contenido en la Luna. Los Aurelianos potenciaron y canalizaron el ritual mediante un cristal pentagonal de Lunargenta: no se consumió, sino que se dividió en **cinco partes iguales**. Esas piezas anclan la memoria del Silente, manteniéndola separada de su cuerpo para impedir la reunificación y liberación de este. Los corazones de los constructos contienen Lunargenta; su relación exacta con las anclas sigue pendiente. Tampoco se fija si la retención de memoria fue buscada o secundaria.
 
 Cada uno de los cinco Aurelianos juramentados ocupó un santuario propio. Sus conciencias pasaron al mineral y a constructos de piedra al morir sus cuerpos biológicos. Continúan el Quinto y **al menos otros tres**; estado del custodio restante desconocido. Los otros constructos pueden diferir en elementos aún no diseñados. No se presume indestructibilidad ni se crean estadísticas.
 
@@ -49,3 +49,12 @@ Decisiones aprobadas en la entrega del autor del 29/10/2026, cotejadas e integra
 ## Cierre de A11 — 30/10/2026
 
 Decisión directa del autor: Quinto en Terenor cerca de Romanance; Primero en Aldenor, en un pico montañoso al norte de Aethragar. La contradicción de asociación queda cerrada. No se trasladan hechos jugados, no se asignan coordenadas por inferencia y no se identifican las ubicaciones aún hipotéticas de los otros santuarios.
+
+## Cuatro custodios mortales de Romanance — distinción del 04/11/2026
+
+Los **cinco guardianes aurelianos originales**, los **cinco fragmentos rituales**, los **cuatro custodios mortales por generación** y **Rheem** son conjuntos diferentes. La generación mortal actual está formada por **Kharag, Jarsag, Aldren y Deren**; no se les atribuye conocimiento uniforme, ceremonia compartida ni visita física de todos a un santuario. [Tradición y límites de conocimiento](./custodia-de-romanance.md).
+
+El juramento espontáneo de Rheem se conserva sin interpretar que reemplaza a un guardián o a alguno de los cuatro. Su relación formal con la tradición mortal no está definida; tampoco reactiva la línea del Heredero suspendida por Maximus.
+
+
+**Actualización del 05/11/2026:** decisiones del autor en la [entrega del 04/11](<../../2 Desarrollo/archivo-historico/fuentes-historicas/lunargenta-custodia-2026-11-05/Romanance_Custodios_Lunargenta_Orden_Morvath_Consolidacion_2026-11-04.md>); [cotejo, cobertura y pendientes](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_LUNARGENTA_CUSTODIA_2026-11-05.md>). Las fuentes anteriores quedan como historial; no se añaden mecánicas ni revelaciones de mesa.

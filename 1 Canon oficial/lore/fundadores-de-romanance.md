@@ -1,6 +1,6 @@
 # Fundadores de Romanance y herencia aureliana
 
-**Versión documental:** 1.5 local · **Fecha:** 2026-10-29 · **Estado:** CANON CERRADO para las distinciones y hechos confirmados aquí.
+**Versión documental:** 1.6 local · **Fecha:** 2026-11-05 · **Estado:** CANON CERRADO para las distinciones y hechos confirmados aquí.
 
 **Autoridad:** aclaración directa del autor del 2026-10-06. Registro reservado al Director; incluye el propósito oculto de la fundación.
 
@@ -47,3 +47,10 @@ La presentación antigua de cuatro muertos y un último superviviente se conserv
 ## Propósitos públicos conservados — Biblia §9
 
 La sociedad debía preservar la Luz, resistir la corrupción del conocimiento y transmitir virtud junto con saber. Sus valores fundamentales son **cooperación, estudio responsable, servicio, memoria común y protección de los débiles**. Se conservan junto al propósito oculto de preservar el sello, sin convertirlo en conocimiento público de la ciudad.
+
+## Custodia mortal transmitida — 04/11/2026
+
+La protección del santuario se mantiene como motivo oculto de la fundación en **0 D.R.**. Existe una tradición de **cuatro custodios mortales por generación**, asumida voluntariamente, sin exigencia de parentesco con los fundadores ni nacimiento en Romanance. No son los cinco guardianes aurelianos. El primer siglo y el mecanismo de transmisión o recuperación posterior a la caída de la Orden siguen sin desarrollar. [Responsables actuales y límites](./custodia-de-romanance.md).
+
+
+**Actualización del 05/11/2026:** decisiones del autor en la [entrega del 04/11](<../../2 Desarrollo/archivo-historico/fuentes-historicas/lunargenta-custodia-2026-11-05/Romanance_Custodios_Lunargenta_Orden_Morvath_Consolidacion_2026-11-04.md>); [cotejo, cobertura y pendientes](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_LUNARGENTA_CUSTODIA_2026-11-05.md>). Las fuentes anteriores quedan como historial; no se añaden mecánicas ni revelaciones de mesa.

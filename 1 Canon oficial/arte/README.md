@@ -1,5 +1,11 @@
 # Arte aprobado
 
+**Romanance — emblema textil, estandartes y tabardo aprobados el 01/11/2026:** [lámina oficial 02](<simbolos/romanance/romanance-estandartes-tabardo-02.png>) · [Dirección y alcance](<direccion-visual/romanance-heraldica.md>). Farol tejido protagonista, épica gaucha/sudamericana, blanco/celeste y guardas bordó/oro claro. Sustituye como dirección principal la propuesta circular anterior.
+
+**Guardia de Romanance — diseño aprobado el 01/11/2026:** [equipo y cuartel](<facciones/guardia-romanance/guardia-romanance-equipo-01.png>) · [Aprobación y procedencia](<../../2 Desarrollo/arte/prompts-y-revisiones/2026-11-01/guardia-romanance/encargo-y-prompt.md>). Armadura de raíz gauchesca, refuerzos discretos de Lunargenta, espada derivada del facón y variante de ballesta. El cuartel es referencia visual, sin plano o ubicación fijados.
+
+**Etapa cerrada por el autor, 31/10/2026:** dirección visual de PNJs, Aurelianos y el Silente. [Registro de cierre y alcance](<direccion-visual/estado-y-decisiones.md>). El banco de paletas y texturas se conserva como trabajo futuro, sin iniciarlo ahora.
+
 [Decisiones y límites de aprobación](<direccion-visual/estado-y-decisiones.md>) · [Taller, referencias y variantes](<../../2 Desarrollo/arte/README.md>)
 
 Cada aprobación mantiene su alcance: una lámina conceptual no fija automáticamente edificios, poderes, culturas o detalles no ratificados. Los glifos normativos se rigen por el SVG y la ficha de escritura.

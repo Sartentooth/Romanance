@@ -1,6 +1,6 @@
 # Cinco santuarios y custodios — registro reservado
 
-**Versión documental:** 1.2 · **Fecha:** 2026-11-05 · **Estado:** CANON EN CONSOLIDACIÓN.
+**Versión documental:** 1.3 · **Fecha:** 2026-11-09 · **Estado:** CANON EN CONSOLIDACIÓN.
 
 **Solo para el Director.** El sistema comprende **cinco fragmentos rituales de un cristal pentagonal original**, vinculado a cinco santuarios separados. Los cristales ordinarios no pertenecen al sistema ni transmiten memoria del Silente. La distribución física precisa y la relación de cada fragmento con los corazones de los constructos no están resueltas.
 
@@ -8,7 +8,7 @@
 
 El cuerpo espiritual o etéreo del Silente está contenido en la Luna. Los Aurelianos potenciaron y canalizaron el ritual mediante un cristal pentagonal de Lunargenta: no se consumió, sino que se dividió en **cinco partes iguales**. Esas piezas anclan la memoria del Silente, manteniéndola separada de su cuerpo para impedir la reunificación y liberación de este. Los corazones de los constructos contienen Lunargenta; su relación exacta con las anclas sigue pendiente. Tampoco se fija si la retención de memoria fue buscada o secundaria.
 
-Cada uno de los cinco Aurelianos juramentados ocupó un santuario propio. Sus conciencias pasaron al mineral y a constructos de piedra al morir sus cuerpos biológicos. Continúan el Quinto y **al menos otros tres**; estado del custodio restante desconocido. Los otros constructos pueden diferir en elementos aún no diseñados. No se presume indestructibilidad ni se crean estadísticas.
+Cada uno de los cinco Aurelianos juramentados ocupó un santuario propio. Sus conciencias pasaron al mineral y a constructos de piedra al morir sus cuerpos biológicos. Continúan el Quinto y otros tres como constructos. La decisión A del 09/11/2026 identifica el caso restante con el Guardián del Santuario cercano a Aetherion: falló su transferencia y no hay custodia consciente operativa allí. Su ordinal sigue sin fijar. Los otros constructos pueden diferir en elementos aún no diseñados. No se presume indestructibilidad ni se crean estadísticas.
 
 ## Cinco nichos en cada santuario
 
@@ -58,3 +58,13 @@ El juramento espontáneo de Rheem se conserva sin interpretar que reemplaza a un
 
 
 **Actualización del 05/11/2026:** decisiones del autor en la [entrega del 04/11](<../../2 Desarrollo/archivo-historico/fuentes-historicas/lunargenta-custodia-2026-11-05/Romanance_Custodios_Lunargenta_Orden_Morvath_Consolidacion_2026-11-04.md>); [cotejo, cobertura y pendientes](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_LUNARGENTA_CUSTODIA_2026-11-05.md>). Las fuentes anteriores quedan como historial; no se añaden mecánicas ni revelaciones de mesa.
+
+## Santuario próximo a Aetherion — decisión A del 09/11/2026
+
+Existe en Terenor, en una montaña próxima a Aetherion; no se fija si comparte montaña con la ciudad, su posición exacta ni su ordinal. «Segundo conocido» no significa Segundo Juramento.
+
+Falló la transferencia de conciencia de su Guardián al constructo y se fracturó el **cristal-corazón**, por una causa todavía desconocida. Ese objeto es distinto del **fragmento ritual**, que seguía intacto y funcional cuando llegó el Culto. Sus miembros no comprendieron la función del corazón ni la técnica de transferencia.
+
+El Culto rompió el ancla con un ritual oscuro de varios días, sin comprender plenamente el sistema. El Sellado se debilitó, pero el Silente no quedó liberado inmediatamente. La parte principal de la memoria anclada comienza a retornar al Silente y permanecen ecos/improntas locales mezclados con residuos del ritual; no una copia completa adicional. Alcance, duración y relación causal con Aurelion siguen pendientes.
+
+[Decisión A y comentario de revisión solicitado por el autor](<../../2 Desarrollo/preparacion-de-sesiones/decision-a-santuario-aetherion-2026-11-09.md>). La secuencia es canon vigente con posibilidad de revisión por decisión del autor si aparece una opción de eventos mejor. No se revelan estos hechos automáticamente a Rheem o Aldren, ni se ratifican las demás hipótesis históricas de la entrega.

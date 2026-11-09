@@ -1,7 +1,7 @@
 # Los Aurelianos
 ## Cultura, historia, lengua, arquitectura y símbolos
 
-**Versión documental:** 1.8 local · **Fecha:** 2026-11-05 · **Estado:** CANON EN CONSOLIDACIÓN.
+**Versión documental:** 1.9 local · **Fecha:** 2026-11-09 · **Estado:** CANON EN CONSOLIDACIÓN.
 
 Documento reservado al Director. Consolida el Anexo Aureliano v1.0, pasajes de la Biblia v1.5, las aclaraciones directas del autor y la revisión fundacional del 29/10/2026. Esta última reemplaza el esquema de tres ramas, la extinción global y la supuesta procedencia aureliana del Culto. Las fuentes se conservan intactas y en su ubicación actual.
 
@@ -61,7 +61,7 @@ Esperanza de vida natural aproximadamente **doble de la humana**: unos **160 añ
 
 Cinco Aurelianos asumieron voluntariamente los Cinco Juramentos y se aislaron, cada uno en su santuario, tras el Sellado. Pudieron usar sus instalaciones mientras vivían físicamente. Al morir, sus conciencias se transfirieron a **Lunargenta anclada en constructos de piedra**, cuyo corazón es el mineral. El Quinto visto por Rheem lleva ese cristal en el pecho. No son inmortales biológicos ni se declaran constructos indestructibles.
 
-**El Quinto y al menos tres de los otros cuatro custodios continúan como constructos**; la condición del restante no está determinada. [Sistema, nichos y conocimiento reservado](<cinco-santuarios-y-custodios.md>).
+**El Quinto y otros tres custodios continúan como constructos**. La decisión A del 09/11/2026 identifica al restante con el Guardián del Santuario próximo a Aetherion: su transferencia falló y el cristal-corazón se fracturó; el ordinal y la causa del fallo siguen abiertos. Ese corazón es distinto del fragmento ritual que el Culto rompió después. [Sistema, nichos y conocimiento reservado](<cinco-santuarios-y-custodios.md>).
 
 La influencia de los pueblos de Lumenor sobre la tradición aureliana es una línea exploratoria recíproca, no un origen probado de los Juramentos ni vínculo confirmado con los Vigías. No se identifica automáticamente a los Aurelianos con Inteligencias Encarnadas ni se cambian sus mecánicas.
 

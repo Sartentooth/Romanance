@@ -1,0 +1,74 @@
+{
+  "herramienta": "image_gen integrada",
+  "fecha": "2026-11-09",
+  "estado": "VERSIONES DE ESTILO PARA REVISAR; no sustituyen fuentes ni se incorporan al canon automáticamente",
+  "referencia_estilo": "C:\\Users\\Sarten\\Downloads\\png.png",
+  "sha256_referencia": "9480670158818b2ab06e07b9bed840c96f7d8aae6614594b83bb3ff8a433d413",
+  "mapas": [
+    {
+      "nivel": 1,
+      "resultado": "nivel-01-estilo-plano.png",
+      "generado_en": "C:\\Users\\Sarten\\.codex\\generated_images\\01a105ff-15dd-7b40-a1de-eb7b977ef951\\exec-613356a9-4860-4c8e-81cd-c74a2e8727a5.png",
+      "sha256_resultado": "80b6c2c9845261adcddfd96cf142c7ae5d8c19a1a68590c54430af1560928410",
+      "dimensiones": [
+        1536,
+        1024
+      ],
+      "fuente_original": "C:\\Users\\Sarten\\Downloads\\Fortaleza Arcana bajo la Lluvia-1.png",
+      "copia_fuente": "fuentes\\original-nivel-01-estilo-plano.png",
+      "sha256_fuente": "dbb1c93f5cbc0a22a45403940ffc85a921f328377eac949960854c632168b0e9"
+    },
+    {
+      "nivel": 2,
+      "resultado": "nivel-02-estilo-plano.png",
+      "generado_en": "C:\\Users\\Sarten\\.codex\\generated_images\\01a105ff-15dd-7b40-a1de-eb7b977ef951\\exec-00ba9eae-5977-4622-ab03-7b7c493b6b77.png",
+      "sha256_resultado": "7ab0147585657c9bb4f537b5222330cd466c3ceeeb2aecc68ad26f36898a90f6",
+      "dimensiones": [
+        1536,
+        1024
+      ],
+      "fuente_original": "C:\\Users\\Sarten\\Downloads\\Fortaleza Subterránea de Canales y Talleres-2.png",
+      "copia_fuente": "fuentes\\original-nivel-02-estilo-plano.png",
+      "sha256_fuente": "83776b4c6eb8fddd8e182510948725eb8de254efd2431e368dfe416dea3a696b"
+    },
+    {
+      "nivel": 3,
+      "resultado": "nivel-03-estilo-plano.png",
+      "generado_en": "C:\\Users\\Sarten\\.codex\\generated_images\\01a105ff-15dd-7b40-a1de-eb7b977ef951\\exec-d1c5a21e-c049-4ec6-8e77-93b36b670d6d.png",
+      "sha256_resultado": "95f31964594cf451f643f48eaf718ce0c992d2d09a8cc929b5fdc793f0b0d545",
+      "dimensiones": [
+        1536,
+        1024
+      ],
+      "fuente_original": "C:\\Users\\Sarten\\Downloads\\Archivo Arcano bajo la Lluvia-3.png",
+      "copia_fuente": "fuentes\\original-nivel-03-estilo-plano.png",
+      "sha256_fuente": "353172292aafb9dd54fa8c6fa8522467bdc5048fc088392650c915f0986fcea3"
+    },
+    {
+      "nivel": 4,
+      "resultado": "nivel-04-estilo-plano.png",
+      "generado_en": "C:\\Users\\Sarten\\.codex\\generated_images\\01a105ff-15dd-7b40-a1de-eb7b977ef951\\exec-d83a048b-3693-49cb-a68d-1830598d2951.png",
+      "sha256_resultado": "7a0e7f987bb3baf04ce1b9d58c79e2be54a2852a8dca06ee48d3f7d20354b122",
+      "dimensiones": [
+        1536,
+        1024
+      ],
+      "fuente_original": "C:\\Users\\Sarten\\Downloads\\Archivo subterráneo de arcanos antiguos-4.png",
+      "copia_fuente": "fuentes\\original-nivel-04-estilo-plano.png",
+      "sha256_fuente": "8d3b613bb2feeae174f910cbb650839069ac45eaf4f61177a8a4bb87f87cbd10"
+    },
+    {
+      "nivel": 5,
+      "resultado": "nivel-05-estilo-plano.png",
+      "generado_en": "C:\\Users\\Sarten\\.codex\\generated_images\\01a105ff-15dd-7b40-a1de-eb7b977ef951\\exec-b2a7692a-1454-408c-83f2-83843a4b2567.png",
+      "sha256_resultado": "b5faf22fcd0480b3a24906ce91a841011b7bd2b31cf06074b9f4069b34e086b2",
+      "dimensiones": [
+        1536,
+        1024
+      ],
+      "fuente_original": "C:\\Users\\Sarten\\Downloads\\Biblioteca Sumergida de los Cristales Lunares-5.png",
+      "copia_fuente": "fuentes\\original-nivel-05-estilo-plano.png",
+      "sha256_fuente": "5274d9c05e269f21398469f90331bcbcbb5aedfd9db940a73f86224233d3db19"
+    }
+  ]
+}

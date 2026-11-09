@@ -1,0 +1,41 @@
+{
+  "fecha": "2026-11-09",
+  "decision": "A: canon vigente para fallo del Guardián y ruptura posterior del ancla; comentario en Desarrollo permite revisión futura por el autor.",
+  "archivos": [
+    {
+      "archivo": "1 Canon oficial/lore/cinco-santuarios-y-custodios.md",
+      "sha256_previo": "d91836d476cb372041485b7110cdb4d0f72d4e8cd1203e4f48668768e4635d27",
+      "sha256_actual": "cefc6f7b1f700f8214599e39bbec41cb112135fef23be3269ef22a3cd0ceee49"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/aurelianos.md",
+      "sha256_previo": "3394d0f6c2bc39283f52d8959a8e2da95fcf7b259113bd74c3aea3f25e4ccbfc",
+      "sha256_actual": "6d5e3b1bdf768bcf95f87365054291f8ef14576c07ec4f9957c4237bce594391"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/fundadores-de-romanance.md",
+      "sha256_previo": "71f346e01b037fbe4b21ba421cdbc02ad936ea07a8914d511dbb5b8b24feb494",
+      "sha256_actual": "dd6d699cac487ebba2fdcd9d50f6a3b7acc8073080282175accfebbda439ce9a"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/lunargenta.md",
+      "sha256_previo": "a0982152be4abddf58c21db584c1265c14086739dbf19e3cde346806b616ac6d",
+      "sha256_actual": "70a2654b0c3107de854d5d47f4b3a8db3529d6388dc5befed32e4594134f4f06"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/el-silente.md",
+      "sha256_previo": "7969b956ee0b654bbeeefbd3a7eb68be9eb5647a6b776b5a6f282848e9fc7c6d",
+      "sha256_actual": "90a67c68b803dc0759626ed988ed5d93c1555c1e5a86153803c4465f9f7f9ce0"
+    },
+    {
+      "archivo": "1 Canon oficial/INDICE_CANON.md",
+      "sha256_previo": "77667495ca67ea1114fd33b3e2feb95f9cff564836a81ccf4c5e715c7cb72896",
+      "sha256_actual": "a869b84ab7a27d29327c7fcf132f800b030fe93a5410e63f57c792340e31bf57"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/README.md",
+      "sha256_previo": "c92340c1e7351374fc2f3f0dfccc94cc2594f4b9b45ca15da5f1d7a7933c044b",
+      "sha256_actual": "2fa0d54b0bfdc2508aecc8acd2702372d31448a421a564d28d8ab3514f3e636b"
+    }
+  ]
+}

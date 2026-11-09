@@ -1,7 +1,7 @@
 # El Silente
 ## Documento canónico — Las Crónicas de Rheem / El Ciclo de Romanance
 
-**Versión documental:** 1.7 local · **Fecha:** 2026-11-05 · **Estado:** CANON EN CONSOLIDACIÓN.
+**Versión documental:** 1.8 local · **Fecha:** 2026-11-09 · **Estado:** CANON EN CONSOLIDACIÓN.
 
 **Reservado al Director.** Conserva íntegro el desarrollo temático de la fuente v1.0 y añade las precisiones documentadas sobre Lunargenta y despertar. Los ejemplos de manifestación son recursos de dirección, no hechos que se declaren ocurridos en mesa.
 
@@ -189,3 +189,11 @@ El Culto tiene **origen humano independiente**. Se descarta su origen filosófic
 
 
 **Actualización del 05/11/2026:** decisiones del autor en la [entrega del 04/11](<../../2 Desarrollo/archivo-historico/fuentes-historicas/lunargenta-custodia-2026-11-05/Romanance_Custodios_Lunargenta_Orden_Morvath_Consolidacion_2026-11-04.md>); [cotejo, cobertura y pendientes](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_LUNARGENTA_CUSTODIA_2026-11-05.md>). Las fuentes anteriores quedan como historial; no se añaden mecánicas ni revelaciones de mesa.
+
+## Memoria tras la ruptura cerca de Aetherion — decisión A, 09/11/2026
+
+El Culto rompió el fragmento ritual del Santuario próximo a Aetherion mediante un ritual oscuro de varios días. El fallo previo de transferencia del Guardián y su corazón fracturado son un suceso distinto. La ruptura debilita el Gran Sellado sin liberar inmediatamente el cuerpo espiritual del Silente.
+
+Se adopta el modelo mixto elegido por el autor: la parte principal de la memoria anclada comienza a retornar al Silente; ecos o improntas quedan localmente, mezclados con residuos del ritual, sin duplicación completa de memoria. No se fijan rapidez, cantidad, alcance o duración. La conexión causal con Aurelion sigue como hipótesis; no se atribuyen recuerdos del Silente a cristales ordinarios.
+
+[Decisión A y comentario de revisión solicitado por el autor](<../../2 Desarrollo/preparacion-de-sesiones/decision-a-santuario-aetherion-2026-11-09.md>). El autor mantiene abierta la posibilidad de sustituir esta secuencia si encuentra una opción de eventos mejor; mientras tanto es el canon vigente. No es información automáticamente revelada a Rheem ni conocimiento completo acreditado de Aldren.

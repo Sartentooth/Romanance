@@ -1,6 +1,6 @@
 # Lunargenta — formas, usos y fragmentos del Sellado
 
-**Versión documental:** 1.1 · **Fecha:** 2026-11-05 · **Estado:** CANON para las formas y usos expresamente aprobados por el autor; propiedades técnicas y mecanismos sin desarrollar.
+**Versión documental:** 1.2 · **Fecha:** 2026-11-09 · **Estado:** CANON para las formas y usos expresamente aprobados por el autor; propiedades técnicas y mecanismos sin desarrollar.
 
 [Índice del canon](../INDICE_CANON.md) · [Romanance](./romanance.md) · [Gremio Minero](./gremios.md).
 
@@ -54,3 +54,9 @@ La idea de barcos de Lunargenta permanece diferida. No hay barcos construidos co
 
 
 **Actualización del 05/11/2026:** decisiones del autor en la [entrega del 04/11](<../../2 Desarrollo/archivo-historico/fuentes-historicas/lunargenta-custodia-2026-11-05/Romanance_Custodios_Lunargenta_Orden_Morvath_Consolidacion_2026-11-04.md>); [cotejo, cobertura y pendientes](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_LUNARGENTA_CUSTODIA_2026-11-05.md>). Las fuentes anteriores quedan como historial; no se añaden mecánicas ni revelaciones de mesa.
+
+## Ruptura singular del ancla próxima a Aetherion — 09/11/2026
+
+La decisión A confirma la ruptura de ese fragmento por el Culto después del fallo independiente del cristal-corazón de su Guardián. El ancla deja de cumplir su función, parte principal de su memoria comienza a retornar al Silente y quedan ecos locales mezclados con residuos de magia oscura. Se debilita el Sellado sin liberar inmediatamente al Silente. Es un caso singular, no una propiedad de cristales ordinarios ni una regla completa para cualquier rotura o traslado de las otras anclas.
+
+Los pendientes técnicos anteriores se conservan salvo esta consecuencia expresamente aprobada. [Decisión A y comentario de revisión solicitado por el autor](<../../2 Desarrollo/preparacion-de-sesiones/decision-a-santuario-aetherion-2026-11-09.md>). La secuencia puede revisarse por decisión del autor si se desarrolla una alternativa mejor.

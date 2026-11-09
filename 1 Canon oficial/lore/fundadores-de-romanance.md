@@ -1,6 +1,6 @@
 # Fundadores de Romanance y herencia aureliana
 
-**Versión documental:** 1.6 local · **Fecha:** 2026-11-05 · **Estado:** CANON CERRADO para las distinciones y hechos confirmados aquí.
+**Versión documental:** 1.7 local · **Fecha:** 2026-11-09 · **Estado:** CANON CERRADO para las distinciones y hechos confirmados aquí.
 
 **Autoridad:** aclaración directa del autor del 2026-10-06. Registro reservado al Director; incluye el propósito oculto de la fundación.
 
@@ -26,7 +26,7 @@ Esta identificación procede de la aclaración directa del autor y precisa el re
 
 Los fundadores siguen siendo discípulos mortales del legado aureliano. La revisión del autor reemplaza tres ramas fundacionales por **una sola expedición desde Aurelia**, seguida de integración en ambos continentes, continuidad aislada bajo identidad exterior Vedalken y posible retorno de algunos.
 
-La extinción aparente o disolución de la comunidad vinculada a Romanance no implica extinción global. **El Quinto y al menos tres custodios más** continúan como conciencias en Lunargenta y constructos de piedra; el restante tiene estado no determinado. Los nichos cerrados no prueban cuatro muertes. [Canon fundacional](<aurelianos.md>) · [sistema reservado](<cinco-santuarios-y-custodios.md>).
+La extinción aparente o disolución de la comunidad vinculada a Romanance no implica extinción global. **El Quinto y otros tres custodios** continúan como conciencias en Lunargenta y constructos de piedra. La decisión A del 09/11/2026 identifica el restante con la transferencia fallida del Guardián cercano a Aetherion, de ordinal todavía sin determinar. Los nichos cerrados no prueban cuatro muertes. [Canon fundacional](<aurelianos.md>) · [sistema reservado](<cinco-santuarios-y-custodios.md>).
 
 ## Primer siglo y caída de la Orden
 

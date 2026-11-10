@@ -1,12 +1,18 @@
 # Estado de la herramienta y pendientes
 
-**Versión documental:** 1.5 · **Corte:** 2026-10-18.
+**Versión documental:** 1.6 · **Corte:** 2026-11-09.
 **Producto:** prototipo local 0.2, funcional para pruebas; aplicación integral todavía en desarrollo.  
 **Procedencia:** decisiones y pruebas de este chat. No incorpora lore ni reglas nuevas al canon.
 
 [Abrir prototipo](<prototipo/dist/index.html>) · [Decisiones de producto](<base-de-producto.md>) · [Registro de implementación y pruebas](<prototipo/ENTREGA-0.2.md>) · [Fuentes preservadas](<fuentes/README.md>)
 
 Este documento es el resumen operativo vigente. La entrega conserva el recorrido y los estados anteriores; sus pendientes iniciales pueden haber sido resueltos por revisiones posteriores. «Implementado» significa disponible en el prototipo, no aprobación definitiva de cada pantalla ni revisión completa de todas las reglas.
+
+## Acceso web vigente tras la reorganización — 2026-11-09
+
+[Abrir alpha web](https://sartentooth.github.io/Romanance/2%20Desarrollo/aplicaciones-web-y-mobile/prototipo/dist/index.html). La app se trasladó de `herramientas-campana/aplicaciones-web-y-mobile/` a `2 Desarrollo/aplicaciones-web-y-mobile/`. La URL anterior devuelve 404 y la nueva responde 200. El último despliegue de Pages (`7d1fcd7`) terminó correctamente; el repositorio y su configuración de publicación no necesitan cambiar para acceder a esta ruta.
+
+Actualizar favoritos y enlaces compartidos. Las URL antiguas en los registros fechados de abajo describen el acceso usado entonces y se conservan como historial. Se actualizan solo los enlaces de acceso vigente; no se modifica código, catálogo ni almacenamiento del navegador. Sin commit ni push del asistente.
 
 ## Dirección que se mantiene
 

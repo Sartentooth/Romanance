@@ -1,6 +1,10 @@
 # Aplicaciones web y mobile
 
-**Versión de ficha:** 1.7 · **Fecha:** 2026-10-17 · **Estado:** PROTOTIPO LOCAL / DISEÑO EN REVISIÓN.
+**Versión de ficha:** 1.8 · **Fecha:** 2026-11-09 · **Estado:** ALPHA WEB / DISEÑO EN REVISIÓN.
+
+[Abrir alpha web](https://sartentooth.github.io/Romanance/2%20Desarrollo/aplicaciones-web-y-mobile/prototipo/dist/index.html) · [Abrir copia local](<prototipo/dist/index.html>)
+
+Tras la reorganización del 31/10, la app vive en `2 Desarrollo/aplicaciones-web-y-mobile/`. El repositorio sigue siendo `Sartentooth/Romanance` y Pages publica desde `main / (root)`: no hay que cambiar esa configuración. La dirección anterior bajo `herramientas-campana/aplicaciones-web-y-mobile/` devuelve 404; actualizar los enlaces compartidos. Comprobado por HTTP el 09/11/2026: nueva dirección 200 y último despliegue correcto.
 
 Área de desarrollo solicitada por el autor, de especial interés para el proyecto. Se registra la base de una aplicación integral para dirección de partidas, a partir del prototipo BOTÍN.EXE aportado. Existe un prototipo navegable 0.2 del nuevo diseño; la aplicación integral todavía no está terminada. La versión 1.2 del HTML recibido y la versión de esta ficha son numeraciones independientes.
 

@@ -1,0 +1,573 @@
+{
+  "inicio": 3300.0,
+  "fin": 3600.0,
+  "segmentos": [
+    {
+      "inicio": 3300.0,
+      "fin": 3311.0,
+      "texto": "Esa es la forma de pensar, esas fueran evolucionando, se mezclan con rasas nativas y se exportan viendo con el tiempo la raza.",
+      "avg_logprob": -0.36858753768765196,
+      "no_speech_prob": 0.35522449016571045
+    },
+    {
+      "inicio": 3311.0,
+      "fin": 3314.0,
+      "texto": "Esa es la forma de mezclarla.",
+      "avg_logprob": -0.36858753768765196,
+      "no_speech_prob": 0.35522449016571045
+    },
+    {
+      "inicio": 3314.0,
+      "fin": 3321.0,
+      "texto": "¿Y tenés algún diccionario sobre el idioma Aureliano?",
+      "avg_logprob": -0.36858753768765196,
+      "no_speech_prob": 0.35522449016571045
+    },
+    {
+      "inicio": 3321.0,
+      "fin": 3329.0,
+      "texto": "No tengo ningún diccionario, pero sí con el tiempo he llegado a poder entender bastante el idioma.",
+      "avg_logprob": -0.36858753768765196,
+      "no_speech_prob": 0.35522449016571045
+    },
+    {
+      "inicio": 3329.0,
+      "fin": 3336.72,
+      "texto": "Así que, bueno, acá en la ruina hay muchos por hacer, evidentemente ustedes necesitan",
+      "avg_logprob": -0.5995380289414349,
+      "no_speech_prob": 0.6983822584152222
+    },
+    {
+      "inicio": 3336.72,
+      "fin": 3343.52,
+      "texto": "también descansar y conseguir libre y ciertas cosas, así que probablemente...",
+      "avg_logprob": -0.5995380289414349,
+      "no_speech_prob": 0.6983822584152222
+    },
+    {
+      "inicio": 3343.52,
+      "fin": 3346.52,
+      "texto": "Sí, no, hasta a veces no, un poco como mucho.",
+      "avg_logprob": -0.5995380289414349,
+      "no_speech_prob": 0.6983822584152222
+    },
+    {
+      "inicio": 3346.52,
+      "fin": 3356.0,
+      "texto": "Y muy probablemente va a venir bien que ustedes me ayuden con las ruinas, y también te apodan",
+      "avg_logprob": -0.5995380289414349,
+      "no_speech_prob": 0.6983822584152222
+    },
+    {
+      "inicio": 3356.0,
+      "fin": 3365.43,
+      "texto": "y el puede enseñar lo que yo sé o traducir de las cosas, analizar o ver más a...",
+      "avg_logprob": -0.4918002480760627,
+      "no_speech_prob": 0.6797792911529541
+    },
+    {
+      "inicio": 3365.43,
+      "fin": 3368.43,
+      "texto": "Esas, si hay una aldea cerca.",
+      "avg_logprob": -0.4918002480760627,
+      "no_speech_prob": 0.6797792911529541
+    },
+    {
+      "inicio": 3368.43,
+      "fin": 3376.43,
+      "texto": "Sí, de hecho ahí seguramente vamos a ir, es que en algunos días para allá.",
+      "avg_logprob": -0.4918002480760627,
+      "no_speech_prob": 0.6797792911529541
+    },
+    {
+      "inicio": 3376.43,
+      "fin": 3377.43,
+      "texto": "Ok.",
+      "avg_logprob": -0.4918002480760627,
+      "no_speech_prob": 0.6797792911529541
+    },
+    {
+      "inicio": 3377.43,
+      "fin": 3382.43,
+      "texto": "Es una aldea que está cerca, acá es una aldea que espera, espectadores.",
+      "avg_logprob": -0.4918002480760627,
+      "no_speech_prob": 0.6797792911529541
+    },
+    {
+      "inicio": 3382.43,
+      "fin": 3385.43,
+      "texto": "Esa es una aldea, ¿verdad? Ok, ok, no, no, no.",
+      "avg_logprob": -0.4918002480760627,
+      "no_speech_prob": 0.6797792911529541
+    },
+    {
+      "inicio": 3385.43,
+      "fin": 3391.43,
+      "texto": "No, hasta acá está cerca del pecado que está abajo.",
+      "avg_logprob": -0.48366433946709886,
+      "no_speech_prob": 0.525129497051239
+    },
+    {
+      "inicio": 3391.43,
+      "fin": 3394.43,
+      "texto": "Claro, en la ciudad o el pueblo del pecado que usted se ha salvado.",
+      "avg_logprob": -0.48366433946709886,
+      "no_speech_prob": 0.525129497051239
+    },
+    {
+      "inicio": 3394.43,
+      "fin": 3395.43,
+      "texto": "¡Rida!",
+      "avg_logprob": -0.48366433946709886,
+      "no_speech_prob": 0.525129497051239
+    },
+    {
+      "inicio": 3395.43,
+      "fin": 3398.43,
+      "texto": "Y a su vez se lo salvó usted porque...",
+      "avg_logprob": -0.48366433946709886,
+      "no_speech_prob": 0.525129497051239
+    },
+    {
+      "inicio": 3398.43,
+      "fin": 3400.43,
+      "texto": "¿Esto? Yo no lo sé.",
+      "avg_logprob": -0.48366433946709886,
+      "no_speech_prob": 0.525129497051239
+    },
+    {
+      "inicio": 3400.43,
+      "fin": 3402.43,
+      "texto": "Ella no, pero yo sí.",
+      "avg_logprob": -0.48366433946709886,
+      "no_speech_prob": 0.525129497051239
+    },
+    {
+      "inicio": 3404.43,
+      "fin": 3406.43,
+      "texto": "Y el pecado también lo salvó.",
+      "avg_logprob": -0.48366433946709886,
+      "no_speech_prob": 0.525129497051239
+    },
+    {
+      "inicio": 3416.26,
+      "fin": 3419.9,
+      "texto": "Toma el guarde.",
+      "avg_logprob": -0.48366433946709886,
+      "no_speech_prob": 0.525129497051239
+    },
+    {
+      "inicio": 3419.9,
+      "fin": 3426.9,
+      "texto": "Bien, el tema de la fronca de la luna, o sea, que hayan visto toda la misma visión,",
+      "avg_logprob": -0.3664913388480127,
+      "no_speech_prob": 0.6097321510314941
+    },
+    {
+      "inicio": 3426.9,
+      "fin": 3433.9,
+      "texto": "bueno hay que ver qué partes son claras y qué partes no son claras de la visión.",
+      "avg_logprob": -0.3664913388480127,
+      "no_speech_prob": 0.6097321510314941
+    },
+    {
+      "inicio": 3433.9,
+      "fin": 3437.9,
+      "texto": "¿Qué es la única visión que vieron? Pues siempre la luna y hay otra cosa más.",
+      "avg_logprob": -0.3664913388480127,
+      "no_speech_prob": 0.6097321510314941
+    },
+    {
+      "inicio": 3437.9,
+      "fin": 3439.9,
+      "texto": "¿O pasó algo más?",
+      "avg_logprob": -0.3664913388480127,
+      "no_speech_prob": 0.6097321510314941
+    },
+    {
+      "inicio": 3439.9,
+      "fin": 3441.9,
+      "texto": "¡Lunas votos!",
+      "avg_logprob": -0.3664913388480127,
+      "no_speech_prob": 0.6097321510314941
+    },
+    {
+      "inicio": 3441.9,
+      "fin": 3443.9,
+      "texto": "¿Cuándo empezaron las visiones?",
+      "avg_logprob": -0.3664913388480127,
+      "no_speech_prob": 0.6097321510314941
+    },
+    {
+      "inicio": 3443.9,
+      "fin": 3445.9,
+      "texto": "Con Morbat.",
+      "avg_logprob": -0.3664913388480127,
+      "no_speech_prob": 0.6097321510314941
+    },
+    {
+      "inicio": 3445.9,
+      "fin": 3451.3,
+      "texto": "La primera visión que tuvimos fue cuando recogimos el National y íbamos en camino hormonal",
+      "avg_logprob": -0.5344854866464933,
+      "no_speech_prob": 0.20603585243225098
+    },
+    {
+      "inicio": 3451.3,
+      "fin": 3454.7,
+      "texto": "y íbamos una visión de la destrucción del EVID.",
+      "avg_logprob": -0.5344854866464933,
+      "no_speech_prob": 0.20603585243225098
+    },
+    {
+      "inicio": 3454.7,
+      "fin": 3462.6,
+      "texto": "No, no todos en el grupo tuvimos una visión, sino solamente dos en el grupo tuvimos una visión.",
+      "avg_logprob": -0.5344854866464933,
+      "no_speech_prob": 0.20603585243225098
+    },
+    {
+      "inicio": 3462.6,
+      "fin": 3464.2,
+      "texto": "Tu fuiste vos y bueno...",
+      "avg_logprob": -0.5344854866464933,
+      "no_speech_prob": 0.20603585243225098
+    },
+    {
+      "inicio": 3464.2,
+      "fin": 3467.2,
+      "texto": "Y un compañero que está en una misión.",
+      "avg_logprob": -0.5344854866464933,
+      "no_speech_prob": 0.20603585243225098
+    },
+    {
+      "inicio": 3467.2,
+      "fin": 3468.9,
+      "texto": "Sí, ya sabía que era él.",
+      "avg_logprob": -0.5344854866464933,
+      "no_speech_prob": 0.20603585243225098
+    },
+    {
+      "inicio": 3468.9,
+      "fin": 3469.9,
+      "texto": "¿Más que nos fue?",
+      "avg_logprob": -0.5344854866464933,
+      "no_speech_prob": 0.20603585243225098
+    },
+    {
+      "inicio": 3469.9,
+      "fin": 3470.9,
+      "texto": "No, eh...",
+      "avg_logprob": -0.5344854866464933,
+      "no_speech_prob": 0.20603585243225098
+    },
+    {
+      "inicio": 3470.9,
+      "fin": 3471.9,
+      "texto": "¡Oh!",
+      "avg_logprob": -0.5344854866464933,
+      "no_speech_prob": 0.20603585243225098
+    },
+    {
+      "inicio": 3471.9,
+      "fin": 3472.9,
+      "texto": "¡Es frío!",
+      "avg_logprob": -0.5344854866464933,
+      "no_speech_prob": 0.20603585243225098
+    },
+    {
+      "inicio": 3472.9,
+      "fin": 3473.9,
+      "texto": "¡Es frío!",
+      "avg_logprob": -0.5344854866464933,
+      "no_speech_prob": 0.20603585243225098
+    },
+    {
+      "inicio": 3473.9,
+      "fin": 3474.9,
+      "texto": "¡Es frío!",
+      "avg_logprob": -0.5344854866464933,
+      "no_speech_prob": 0.20603585243225098
+    },
+    {
+      "inicio": 3474.9,
+      "fin": 3476.9,
+      "texto": "¿Seguro?",
+      "avg_logprob": -0.6024412512779236,
+      "no_speech_prob": 0.3726937472820282
+    },
+    {
+      "inicio": 3476.9,
+      "fin": 3477.9,
+      "texto": "Sí",
+      "avg_logprob": -0.6024412512779236,
+      "no_speech_prob": 0.3726937472820282
+    },
+    {
+      "inicio": 3477.9,
+      "fin": 3479.9,
+      "texto": "¿Por qué no nos estaban los pierdos?",
+      "avg_logprob": -0.6024412512779236,
+      "no_speech_prob": 0.3726937472820282
+    },
+    {
+      "inicio": 3479.9,
+      "fin": 3480.9,
+      "texto": "No pasa",
+      "avg_logprob": -0.6024412512779236,
+      "no_speech_prob": 0.3726937472820282
+    },
+    {
+      "inicio": 3480.9,
+      "fin": 3482.9,
+      "texto": "Lo que estaban más",
+      "avg_logprob": -0.6024412512779236,
+      "no_speech_prob": 0.3726937472820282
+    },
+    {
+      "inicio": 3482.9,
+      "fin": 3484.9,
+      "texto": "La primera edición fue en el camino",
+      "avg_logprob": -0.6024412512779236,
+      "no_speech_prob": 0.3726937472820282
+    },
+    {
+      "inicio": 3484.9,
+      "fin": 3486.9,
+      "texto": "Sí, por eso",
+      "avg_logprob": -0.6024412512779236,
+      "no_speech_prob": 0.3726937472820282
+    },
+    {
+      "inicio": 3486.9,
+      "fin": 3488.9,
+      "texto": "Me explígan si era algo discurso",
+      "avg_logprob": -0.6024412512779236,
+      "no_speech_prob": 0.3726937472820282
+    },
+    {
+      "inicio": 3488.9,
+      "fin": 3490.9,
+      "texto": "No, eso lo llevaba",
+      "avg_logprob": -0.6024412512779236,
+      "no_speech_prob": 0.3726937472820282
+    },
+    {
+      "inicio": 3490.9,
+      "fin": 3492.9,
+      "texto": "Por eso lo llevaba",
+      "avg_logprob": -0.6024412512779236,
+      "no_speech_prob": 0.3726937472820282
+    },
+    {
+      "inicio": 3492.9,
+      "fin": 3494.9,
+      "texto": "Pero eso no, pero porque tiremos al nondado",
+      "avg_logprob": -0.6024412512779236,
+      "no_speech_prob": 0.3726937472820282
+    },
+    {
+      "inicio": 3494.9,
+      "fin": 3496.9,
+      "texto": "Sí",
+      "avg_logprob": -0.6024412512779236,
+      "no_speech_prob": 0.3726937472820282
+    },
+    {
+      "inicio": 3496.9,
+      "fin": 3501.87,
+      "texto": "Pero bueno",
+      "avg_logprob": -0.6024412512779236,
+      "no_speech_prob": 0.3726937472820282
+    },
+    {
+      "inicio": 3501.87,
+      "fin": 3503.87,
+      "texto": "Sí, o sea",
+      "avg_logprob": -0.6024412512779236,
+      "no_speech_prob": 0.3726937472820282
+    },
+    {
+      "inicio": 3503.87,
+      "fin": 3507.87,
+      "texto": "¿Claramente hay alguna relación con lo que está pasando aquí?",
+      "avg_logprob": -0.3881804082811493,
+      "no_speech_prob": 0.5593198537826538
+    },
+    {
+      "inicio": 3511.87,
+      "fin": 3521.75,
+      "texto": "¿Y bueno, ¿de qué hayan encontrado las tabrillas que los llevó a las montañas también?",
+      "avg_logprob": -0.3881804082811493,
+      "no_speech_prob": 0.5593198537826538
+    },
+    {
+      "inicio": 3521.75,
+      "fin": 3529.75,
+      "texto": "Bueno, nada que ver, pero tal vez que sí, pero lo encontramos en la tabrilla con tres cofres",
+      "avg_logprob": -0.3881804082811493,
+      "no_speech_prob": 0.5593198537826538
+    },
+    {
+      "inicio": 3529.75,
+      "fin": 3535.75,
+      "texto": "y cuando abrimos un cofe de rados, se escuchó como una voz de burla.",
+      "avg_logprob": -0.3881804082811493,
+      "no_speech_prob": 0.5593198537826538
+    },
+    {
+      "inicio": 3535.75,
+      "fin": 3539.75,
+      "texto": "Ah, si escuché de sus ojos.",
+      "avg_logprob": -0.513456130027771,
+      "no_speech_prob": 0.5663995146751404
+    },
+    {
+      "inicio": 3539.75,
+      "fin": 3543.75,
+      "texto": "Si, si hay un modo que le gusta hacer chistes.",
+      "avg_logprob": -0.513456130027771,
+      "no_speech_prob": 0.5663995146751404
+    },
+    {
+      "inicio": 3543.75,
+      "fin": 3545.75,
+      "texto": "Ah, mira.",
+      "avg_logprob": -0.513456130027771,
+      "no_speech_prob": 0.5663995146751404
+    },
+    {
+      "inicio": 3545.75,
+      "fin": 3547.75,
+      "texto": "Bricks, creo que se llama.",
+      "avg_logprob": -0.513456130027771,
+      "no_speech_prob": 0.5663995146751404
+    },
+    {
+      "inicio": 3547.75,
+      "fin": 3549.75,
+      "texto": "Bricks, interesante el nombre de Bricks.",
+      "avg_logprob": -0.513456130027771,
+      "no_speech_prob": 0.5663995146751404
+    },
+    {
+      "inicio": 3549.75,
+      "fin": 3551.75,
+      "texto": "Bricks, esta sea el que acá, no lo sé.",
+      "avg_logprob": -0.513456130027771,
+      "no_speech_prob": 0.5663995146751404
+    },
+    {
+      "inicio": 3551.75,
+      "fin": 3553.75,
+      "texto": "No sé si lo conocen ustedes.",
+      "avg_logprob": -0.513456130027771,
+      "no_speech_prob": 0.5663995146751404
+    },
+    {
+      "inicio": 3553.75,
+      "fin": 3557.75,
+      "texto": "Bueno, no, no, no, no, nos hablate.",
+      "avg_logprob": -0.513456130027771,
+      "no_speech_prob": 0.5663995146751404
+    },
+    {
+      "inicio": 3557.75,
+      "fin": 3560.75,
+      "texto": "Con él le tiene el dilo.",
+      "avg_logprob": -0.513456130027771,
+      "no_speech_prob": 0.5663995146751404
+    },
+    {
+      "inicio": 3560.75,
+      "fin": 3563.75,
+      "texto": "Eso, es un modo...",
+      "avg_logprob": -0.513456130027771,
+      "no_speech_prob": 0.5663995146751404
+    },
+    {
+      "inicio": 3563.75,
+      "fin": 3566.75,
+      "texto": "Que le gusta hacer muchas cosas, muchas cosas.",
+      "avg_logprob": -0.5581541905360939,
+      "no_speech_prob": 0.3756217062473297
+    },
+    {
+      "inicio": 3566.75,
+      "fin": 3568.75,
+      "texto": "Se hizo un poco...",
+      "avg_logprob": -0.5581541905360939,
+      "no_speech_prob": 0.3756217062473297
+    },
+    {
+      "inicio": 3568.75,
+      "fin": 3570.75,
+      "texto": "Bueno...",
+      "avg_logprob": -0.5581541905360939,
+      "no_speech_prob": 0.3756217062473297
+    },
+    {
+      "inicio": 3570.75,
+      "fin": 3573.75,
+      "texto": "Pero ese mago Humo tenía las talichas.",
+      "avg_logprob": -0.5581541905360939,
+      "no_speech_prob": 0.3756217062473297
+    },
+    {
+      "inicio": 3573.75,
+      "fin": 3575.75,
+      "texto": "No sé.",
+      "avg_logprob": -0.5581541905360939,
+      "no_speech_prob": 0.3756217062473297
+    },
+    {
+      "inicio": 3575.75,
+      "fin": 3577.75,
+      "texto": "¿Por quién?",
+      "avg_logprob": -0.5581541905360939,
+      "no_speech_prob": 0.3756217062473297
+    },
+    {
+      "inicio": 3577.75,
+      "fin": 3578.75,
+      "texto": "Quizás...",
+      "avg_logprob": -0.5581541905360939,
+      "no_speech_prob": 0.3756217062473297
+    },
+    {
+      "inicio": 3578.75,
+      "fin": 3582.75,
+      "texto": "Parte que estén en los cofres o algo así, era una...",
+      "avg_logprob": -0.5581541905360939,
+      "no_speech_prob": 0.3756217062473297
+    },
+    {
+      "inicio": 3582.75,
+      "fin": 3587.75,
+      "texto": "Quizás para protegerla la pusieron cofres y le pusieron unas...",
+      "avg_logprob": -0.5581541905360939,
+      "no_speech_prob": 0.3756217062473297
+    },
+    {
+      "inicio": 3587.75,
+      "fin": 3589.75,
+      "texto": "Si no lo pusieron proteger, no estaba, perdón.",
+      "avg_logprob": -0.5581541905360939,
+      "no_speech_prob": 0.3756217062473297
+    },
+    {
+      "inicio": 3589.75,
+      "fin": 3590.75,
+      "texto": "Bueno...",
+      "avg_logprob": -0.5581541905360939,
+      "no_speech_prob": 0.3756217062473297
+    },
+    {
+      "inicio": 3590.75,
+      "fin": 3599.75,
+      "texto": "En una sucofres estaba como una tabela que nos llevó un mapa hacia la primera ruida.",
+      "avg_logprob": -0.592370331287384,
+      "no_speech_prob": 0.410770982503891
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Custodia mortal de Romanance — registro reservado
 
-**Versión documental:** 1.0 · **Fecha:** 2026-11-05 · **Estado:** CANON CERRADO para la tradición y los cuatro responsables confirmados; historia, procedimientos y conocimiento individual pendientes según lo indicado.
+**Versión documental:** 1.1 · **Fecha:** 2026-12-04 · **Estado:** CANON CERRADO para la tradición y los cuatro responsables confirmados; historia, procedimientos y conocimiento individual pendientes según lo indicado.
 
 ## Responsabilidad y transmisión
 
@@ -14,7 +14,7 @@ No se impone una ceremonia universal. Que algunos pudieran jurar físicamente an
 |---|---|---|
 | Kharag | Erudito; con Jarsag conoce la verdad reservada sobre Lunargenta, el Silente y los Juramentos. | No conoce el Culto Lunar. No se añaden visitas, visión lunar o los cinco emplazamientos por el cargo. |
 | Jarsag | Alcalde, llegado hace aproximadamente cincuenta años; su exploración y amistad con Kharag lo llevaron a la Cámara del Quinto Juramento. | No fue fundador ni «alcaide». No se fija que asumiera como alcalde en 434 D.R.; no conoce el Culto. Su cargo cívico y la custodia son responsabilidades distintas. |
-| Aldren | Originario de otra región; décadas de estudio de ruinas, tablillas, sellos y vestigios aurelianos. | No conoce toda la historia aureliana ni el significado completo de los Juramentos. No se ratifican fecha de incorporación, ceremonia o visita a un sello. |
+| Aldren | Originario de otra región; décadas de estudio de ruinas, tablillas, sellos y vestigios aurelianos. | **No conoce la existencia del Culto Lunar como organización** (decisión del 04/12/2026). No conoce toda la historia aureliana ni el significado completo de los Juramentos. No se ratifican fecha de incorporación, ceremonia o visita a un sello. |
 | Deren | Historiador y erudito de la biblioteca; conoce la versión pública de la caída de la antigua Orden. | Se conserva el límite de su ficha sobre desconocer el vínculo profundo Orden/Silente/mineral. Ser custodio no le concede el conocimiento completo de Kharag y Jarsag. |
 
 Los cuatro están confirmados como responsables actuales, **no como cuatro omniscientes**. El detalle de qué sabe cada uno y cómo se relacionan sigue pendiente. Las [fichas de PNJs](../pnjs/pnjs-principales.md) prevalecen para biografías y límites individuales; no se añaden poderes, estadísticas o revelaciones.

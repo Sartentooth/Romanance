@@ -1,0 +1,468 @@
+{
+  "inicio": 2100.0,
+  "fin": 2400.0,
+  "segmentos": [
+    {
+      "inicio": 2100.0,
+      "fin": 2101.0,
+      "texto": "Pitch.",
+      "avg_logprob": -0.4191056045133676,
+      "no_speech_prob": 0.3965536057949066
+    },
+    {
+      "inicio": 2101.0,
+      "fin": 2104.8,
+      "texto": "Y lo que hace él es destruye la orden completamente.",
+      "avg_logprob": -0.4191056045133676,
+      "no_speech_prob": 0.3965536057949066
+    },
+    {
+      "inicio": 2104.8,
+      "fin": 2105.8,
+      "texto": "¿La masacreó?",
+      "avg_logprob": -0.4191056045133676,
+      "no_speech_prob": 0.3965536057949066
+    },
+    {
+      "inicio": 2105.8,
+      "fin": 2106.8,
+      "texto": "Sí.",
+      "avg_logprob": -0.4191056045133676,
+      "no_speech_prob": 0.3965536057949066
+    },
+    {
+      "inicio": 2106.8,
+      "fin": 2107.8,
+      "texto": "Pitch.",
+      "avg_logprob": -0.4191056045133676,
+      "no_speech_prob": 0.3965536057949066
+    },
+    {
+      "inicio": 2107.8,
+      "fin": 2108.8,
+      "texto": "Pitch.",
+      "avg_logprob": -0.4191056045133676,
+      "no_speech_prob": 0.3965536057949066
+    },
+    {
+      "inicio": 2108.8,
+      "fin": 2120.72,
+      "texto": "Entonces, en su celo por guardar el conocimiento y evitar que las cosas que no deberían salir",
+      "avg_logprob": -0.4191056045133676,
+      "no_speech_prob": 0.3965536057949066
+    },
+    {
+      "inicio": 2120.72,
+      "fin": 2133.3,
+      "texto": "la luz es el hielo, el tomo esa decisión, y bueno, eso. Probablemente no ha sido la",
+      "avg_logprob": -0.5224684454776622,
+      "no_speech_prob": 0.6664543151855469
+    },
+    {
+      "inicio": 2133.3,
+      "fin": 2141.74,
+      "texto": "mejor decisión que tomo, pero de alguna manera he comprendido el teliro que eso representaba",
+      "avg_logprob": -0.5224684454776622,
+      "no_speech_prob": 0.6664543151855469
+    },
+    {
+      "inicio": 2141.74,
+      "fin": 2148.74,
+      "texto": "y las consecuencias con las consecuencias que después se cadenció obviamente.",
+      "avg_logprob": -0.39111801164340126,
+      "no_speech_prob": 0.5374399423599243
+    },
+    {
+      "inicio": 2151.92,
+      "fin": 2152.92,
+      "texto": "Bien.",
+      "avg_logprob": -0.39111801164340126,
+      "no_speech_prob": 0.5374399423599243
+    },
+    {
+      "inicio": 2152.92,
+      "fin": 2153.92,
+      "texto": "Bueno.",
+      "avg_logprob": -0.39111801164340126,
+      "no_speech_prob": 0.5374399423599243
+    },
+    {
+      "inicio": 2153.92,
+      "fin": 2154.92,
+      "texto": "Al rente habla de al rente.",
+      "avg_logprob": -0.39111801164340126,
+      "no_speech_prob": 0.5374399423599243
+    },
+    {
+      "inicio": 2154.92,
+      "fin": 2155.92,
+      "texto": "Una cosa antes.",
+      "avg_logprob": -0.39111801164340126,
+      "no_speech_prob": 0.5374399423599243
+    },
+    {
+      "inicio": 2155.92,
+      "fin": 2156.92,
+      "texto": "Para.",
+      "avg_logprob": -0.39111801164340126,
+      "no_speech_prob": 0.5374399423599243
+    },
+    {
+      "inicio": 2156.92,
+      "fin": 2160.35,
+      "texto": "Bueno.",
+      "avg_logprob": -0.39111801164340126,
+      "no_speech_prob": 0.5374399423599243
+    },
+    {
+      "inicio": 2160.35,
+      "fin": 2163.35,
+      "texto": "Bien, él quiso impedir que estado peligroso salida de la luz.",
+      "avg_logprob": -0.39111801164340126,
+      "no_speech_prob": 0.5374399423599243
+    },
+    {
+      "inicio": 2163.35,
+      "fin": 2166.35,
+      "texto": "Eso no vuelve bueno todo lo que él hizo.",
+      "avg_logprob": -0.39111801164340126,
+      "no_speech_prob": 0.5374399423599243
+    },
+    {
+      "inicio": 2166.35,
+      "fin": 2167.35,
+      "texto": "Sí.",
+      "avg_logprob": -0.39111801164340126,
+      "no_speech_prob": 0.5374399423599243
+    },
+    {
+      "inicio": 2167.35,
+      "fin": 2173.35,
+      "texto": "Pero podemos reconocer o pueden reconocer lo que intentó proteger sin dejar de mirar",
+      "avg_logprob": -0.39111801164340126,
+      "no_speech_prob": 0.5374399423599243
+    },
+    {
+      "inicio": 2173.35,
+      "fin": 2179.35,
+      "texto": "de quienes sufrieron por sus decisiones también, entonces no hace una cuestión de decir bueno",
+      "avg_logprob": -0.35890106565278507,
+      "no_speech_prob": 0.4558812081813812
+    },
+    {
+      "inicio": 2179.35,
+      "fin": 2185.59,
+      "texto": "o malo, hay que entender por qué lo hizo pero así no olvidarnos también de toda la gente que sufrió",
+      "avg_logprob": -0.35890106565278507,
+      "no_speech_prob": 0.4558812081813812
+    },
+    {
+      "inicio": 2187.35,
+      "fin": 2193.51,
+      "texto": "a razón de eso, bueno ustedes dicen después que algo que yo con el que conocía completamente",
+      "avg_logprob": -0.35890106565278507,
+      "no_speech_prob": 0.4558812081813812
+    },
+    {
+      "inicio": 2193.51,
+      "fin": 2200.23,
+      "texto": "el después de destruir la aldea la volvió a restituir menos a una familia",
+      "avg_logprob": -0.35890106565278507,
+      "no_speech_prob": 0.4558812081813812
+    },
+    {
+      "inicio": 2200.23,
+      "fin": 2212.39,
+      "texto": "Bueno, es otra forma de hablar de un poco de su, siendo leach, que puede haberse corrompido",
+      "avg_logprob": -0.4742995198283877,
+      "no_speech_prob": 0.5861874222755432
+    },
+    {
+      "inicio": 2212.39,
+      "fin": 2218.23,
+      "texto": "muy fácilmente, algo de buena manera, de alguna manera.",
+      "avg_logprob": -0.4742995198283877,
+      "no_speech_prob": 0.5861874222755432
+    },
+    {
+      "inicio": 2218.23,
+      "fin": 2227.23,
+      "texto": "Tengo dos preguntas, primero, ¿usted sabe cómo fue que Morbach se convirtió en el leach?",
+      "avg_logprob": -0.4742995198283877,
+      "no_speech_prob": 0.5861874222755432
+    },
+    {
+      "inicio": 2227.23,
+      "fin": 2230.23,
+      "texto": "¿Fue por el poder de la piedra?",
+      "avg_logprob": -0.4142546247690916,
+      "no_speech_prob": 0.5305303931236267
+    },
+    {
+      "inicio": 2230.23,
+      "fin": 2231.23,
+      "texto": "No.",
+      "avg_logprob": -0.4142546247690916,
+      "no_speech_prob": 0.5305303931236267
+    },
+    {
+      "inicio": 2231.23,
+      "fin": 2235.23,
+      "texto": "He decidido una decisión voluntaria de él,",
+      "avg_logprob": -0.4142546247690916,
+      "no_speech_prob": 0.5305303931236267
+    },
+    {
+      "inicio": 2235.23,
+      "fin": 2240.23,
+      "texto": "atrás del medallón, la usó como ancla,",
+      "avg_logprob": -0.4142546247690916,
+      "no_speech_prob": 0.5305303931236267
+    },
+    {
+      "inicio": 2240.23,
+      "fin": 2244.23,
+      "texto": "y él pasó a hacer un liche.",
+      "avg_logprob": -0.4142546247690916,
+      "no_speech_prob": 0.5305303931236267
+    },
+    {
+      "inicio": 2244.23,
+      "fin": 2246.23,
+      "texto": "¿Y qué es un liche?",
+      "avg_logprob": -0.4142546247690916,
+      "no_speech_prob": 0.5305303931236267
+    },
+    {
+      "inicio": 2246.23,
+      "fin": 2248.23,
+      "texto": "Es un aspecto.",
+      "avg_logprob": -0.4142546247690916,
+      "no_speech_prob": 0.5305303931236267
+    },
+    {
+      "inicio": 2248.23,
+      "fin": 2250.23,
+      "texto": "O sea...",
+      "avg_logprob": -0.4142546247690916,
+      "no_speech_prob": 0.5305303931236267
+    },
+    {
+      "inicio": 2250.23,
+      "fin": 2259.63,
+      "texto": "Por lo general el malismo, que realmente siempre está todo por sustancias minoristas o además",
+      "avg_logprob": -0.4763967135122844,
+      "no_speech_prob": 0.2535609006881714
+    },
+    {
+      "inicio": 2259.63,
+      "fin": 2273.19,
+      "texto": "en mi caso de Mordak para proteger ese conocimiento que no tendría que salir, él decidió hacerlo",
+      "avg_logprob": -0.4763967135122844,
+      "no_speech_prob": 0.2535609006881714
+    },
+    {
+      "inicio": 2273.19,
+      "fin": 2278.43,
+      "texto": "y destruyó completamente la horna de bibliotecarios, pero difícil incluso.",
+      "avg_logprob": -0.4763967135122844,
+      "no_speech_prob": 0.2535609006881714
+    },
+    {
+      "inicio": 2278.43,
+      "fin": 2286.43,
+      "texto": "Duda, vos y Karaz pertenecían a la Orna de Ibloticarios. ¿Cómo sobrevivieron?",
+      "avg_logprob": -0.46942245132393307,
+      "no_speech_prob": 0.44213947653770447
+    },
+    {
+      "inicio": 2286.43,
+      "fin": 2291.43,
+      "texto": "Yo no fui pastelón de Ibloticarios. Nunca vos y Karaz pertenecían a la Orna de Ibloticarios.",
+      "avg_logprob": -0.46942245132393307,
+      "no_speech_prob": 0.44213947653770447
+    },
+    {
+      "inicio": 2291.43,
+      "fin": 2293.43,
+      "texto": "¿Y Karaz?",
+      "avg_logprob": -0.46942245132393307,
+      "no_speech_prob": 0.44213947653770447
+    },
+    {
+      "inicio": 2293.43,
+      "fin": 2294.43,
+      "texto": "¿Tampoco?",
+      "avg_logprob": -0.46942245132393307,
+      "no_speech_prob": 0.44213947653770447
+    },
+    {
+      "inicio": 2294.43,
+      "fin": 2295.43,
+      "texto": "¿Te tributaste de una manera?",
+      "avg_logprob": -0.46942245132393307,
+      "no_speech_prob": 0.44213947653770447
+    },
+    {
+      "inicio": 2295.43,
+      "fin": 2296.43,
+      "texto": "Sí, alí.",
+      "avg_logprob": -0.46942245132393307,
+      "no_speech_prob": 0.44213947653770447
+    },
+    {
+      "inicio": 2296.43,
+      "fin": 2297.43,
+      "texto": "Alí.",
+      "avg_logprob": -0.46942245132393307,
+      "no_speech_prob": 0.44213947653770447
+    },
+    {
+      "inicio": 2297.43,
+      "fin": 2298.43,
+      "texto": "Alí.",
+      "avg_logprob": -0.46942245132393307,
+      "no_speech_prob": 0.44213947653770447
+    },
+    {
+      "inicio": 2298.43,
+      "fin": 2302.43,
+      "texto": "Estrulla todo el orden tipo en todo el mundo.",
+      "avg_logprob": -0.46942245132393307,
+      "no_speech_prob": 0.44213947653770447
+    },
+    {
+      "inicio": 2302.43,
+      "fin": 2307.43,
+      "texto": "Las Ornas de Ibloticarios era un orden que estaba en Comaranz.",
+      "avg_logprob": -0.46942245132393307,
+      "no_speech_prob": 0.44213947653770447
+    },
+    {
+      "inicio": 2307.43,
+      "fin": 2310.43,
+      "texto": "Y sus secretas también fueron destruidas con él.",
+      "avg_logprob": -0.4293770897254515,
+      "no_speech_prob": 0.487161785364151
+    },
+    {
+      "inicio": 2310.43,
+      "fin": 2314.43,
+      "texto": "Y destruyó complicanos y todo.",
+      "avg_logprob": -0.4293770897254515,
+      "no_speech_prob": 0.487161785364151
+    },
+    {
+      "inicio": 2314.43,
+      "fin": 2321.43,
+      "texto": "O sea, al quedarse solo y haber sido rechazado por sus padres,",
+      "avg_logprob": -0.4293770897254515,
+      "no_speech_prob": 0.487161785364151
+    },
+    {
+      "inicio": 2321.43,
+      "fin": 2323.43,
+      "texto": "que no quisieron escuchar sus advertencias,",
+      "avg_logprob": -0.4293770897254515,
+      "no_speech_prob": 0.487161785364151
+    },
+    {
+      "inicio": 2323.43,
+      "fin": 2327.43,
+      "texto": "se tomó una decisión muy tráfica.",
+      "avg_logprob": -0.4293770897254515,
+      "no_speech_prob": 0.487161785364151
+    },
+    {
+      "inicio": 2327.43,
+      "fin": 2330.43,
+      "texto": "Y bueno.",
+      "avg_logprob": -0.4293770897254515,
+      "no_speech_prob": 0.487161785364151
+    },
+    {
+      "inicio": 2330.43,
+      "fin": 2337.57,
+      "texto": "Pero el tiempo de eso evidentemente se fue,",
+      "avg_logprob": -0.4293770897254515,
+      "no_speech_prob": 0.487161785364151
+    },
+    {
+      "inicio": 2337.57,
+      "fin": 2350.55,
+      "texto": "No sé si he ocultado, pero inteligentemente o mintido quizás para que no volviera la repercusión en el futuro.",
+      "avg_logprob": -0.5569229398865297,
+      "no_speech_prob": 0.3488253951072693
+    },
+    {
+      "inicio": 2350.55,
+      "fin": 2358.52,
+      "texto": "De hecho, Robinance, hoy por hoy no me seguía a hacer la del tema.",
+      "avg_logprob": -0.5569229398865297,
+      "no_speech_prob": 0.3488253951072693
+    },
+    {
+      "inicio": 2358.52,
+      "fin": 2369.68,
+      "texto": "Cuando Litch destruyó toda esta orden, destruyó también a sus familiares, tipo descendientes y eso.",
+      "avg_logprob": -0.5569229398865297,
+      "no_speech_prob": 0.3488253951072693
+    },
+    {
+      "inicio": 2369.68,
+      "fin": 2377.68,
+      "texto": "porque estaba pensando que la familia de Maxime, que cuando va a destruyó a sus familias, podrían ser descendientes de ellas de alguna forma.",
+      "avg_logprob": -0.4736627795831944,
+      "no_speech_prob": 0.18365374207496643
+    },
+    {
+      "inicio": 2377.68,
+      "fin": 2379.68,
+      "texto": "¿O está en relación con eso?",
+      "avg_logprob": -0.4736627795831944,
+      "no_speech_prob": 0.18365374207496643
+    },
+    {
+      "inicio": 2379.68,
+      "fin": 2380.68,
+      "texto": "Me conozco.",
+      "avg_logprob": -0.4736627795831944,
+      "no_speech_prob": 0.18365374207496643
+    },
+    {
+      "inicio": 2380.68,
+      "fin": 2384.68,
+      "texto": "Conozco la historia porque la estudié y la investigué.",
+      "avg_logprob": -0.4736627795831944,
+      "no_speech_prob": 0.18365374207496643
+    },
+    {
+      "inicio": 2384.68,
+      "fin": 2390.68,
+      "texto": "De hecho, en el Pamuanas, si se le preguntan a la carácter, les va a poder contar mis más cosas.",
+      "avg_logprob": -0.4736627795831944,
+      "no_speech_prob": 0.18365374207496643
+    },
+    {
+      "inicio": 2390.68,
+      "fin": 2391.68,
+      "texto": "Ok.",
+      "avg_logprob": -0.4736627795831944,
+      "no_speech_prob": 0.18365374207496643
+    },
+    {
+      "inicio": 2391.68,
+      "fin": 2394.68,
+      "texto": "Incluso el alzar debería saber más cosas.",
+      "avg_logprob": -0.4736627795831944,
+      "no_speech_prob": 0.18365374207496643
+    },
+    {
+      "inicio": 2394.68,
+      "fin": 2399.59,
+      "texto": "Pero...",
+      "avg_logprob": -0.4736627795831944,
+      "no_speech_prob": 0.18365374207496643
+    }
+  ]
+}

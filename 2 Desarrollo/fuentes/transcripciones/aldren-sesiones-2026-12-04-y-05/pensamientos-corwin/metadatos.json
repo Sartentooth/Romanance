@@ -1,0 +1,18 @@
+{
+  "nombre_archivo": "pensamientos de kvothe-corwin.ogg",
+  "fuente": "D:\\Sarten\\Proyectos\\Desarrollo Romanance\\Romanance\\2 Desarrollo\\fuentes\\audios\\pensamientos de kvothe-corwin.ogg",
+  "bytes": 330292,
+  "sha256_fuente": "a6fea082ebc6a481038769d8af507ff29e02f712e83e5b3a67cac7c639791f04",
+  "duracion_segundos": 132.153,
+  "modelo": "small",
+  "motor": "faster-whisper",
+  "idioma": "es",
+  "diarizacion": false,
+  "completada": true,
+  "bloque_segundos": 300,
+  "bloques_completados": 1,
+  "audio_procesado_segundos": 132.154,
+  "estado": "COMPLETA; AUTOMÁTICA SIN COTEJAR",
+  "tiempo_proceso_total_segundos": 24.6,
+  "segmentos": 23
+}

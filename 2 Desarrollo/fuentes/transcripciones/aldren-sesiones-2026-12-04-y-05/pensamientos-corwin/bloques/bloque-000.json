@@ -1,0 +1,167 @@
+{
+  "inicio": 0.0,
+  "fin": 132.1535,
+  "segmentos": [
+    {
+      "inicio": 0.0,
+      "fin": 5.0,
+      "texto": "¡Ahora! ¡Pensalo! ¡Pensalo, para!",
+      "avg_logprob": -0.7104905153575697,
+      "no_speech_prob": 0.2263469696044922
+    },
+    {
+      "inicio": 30.0,
+      "fin": 33.82,
+      "texto": "tan mal el chabón dijo bueno listo acá los mató a todos",
+      "avg_logprob": -0.8867110965632591,
+      "no_speech_prob": 0.7406874299049377
+    },
+    {
+      "inicio": 33.82,
+      "fin": 38.42,
+      "texto": "no sabía razón a este lo que pasó porque eso ya vio pasado",
+      "avg_logprob": -0.8867110965632591,
+      "no_speech_prob": 0.7406874299049377
+    },
+    {
+      "inicio": 38.42,
+      "fin": 40.98,
+      "texto": "eso fue lo que pasé nuestra primera primera sesión",
+      "avg_logprob": -0.8867110965632591,
+      "no_speech_prob": 0.7406874299049377
+    },
+    {
+      "inicio": 40.98,
+      "fin": 41.98,
+      "texto": "de serio?",
+      "avg_logprob": -0.8867110965632591,
+      "no_speech_prob": 0.7406874299049377
+    },
+    {
+      "inicio": 41.98,
+      "fin": 46.36,
+      "texto": "ay no no no se lo hizo bueno eso es todo",
+      "avg_logprob": -0.8867110965632591,
+      "no_speech_prob": 0.7406874299049377
+    },
+    {
+      "inicio": 46.36,
+      "fin": 48.0,
+      "texto": "prioridad teorías de verdad",
+      "avg_logprob": -0.8867110965632591,
+      "no_speech_prob": 0.7406874299049377
+    },
+    {
+      "inicio": 48.0,
+      "fin": 49.0,
+      "texto": "yo lo pausó",
+      "avg_logprob": -0.8867110965632591,
+      "no_speech_prob": 0.7406874299049377
+    },
+    {
+      "inicio": 49.0,
+      "fin": 50.0,
+      "texto": "no me cuadra",
+      "avg_logprob": -0.8867110965632591,
+      "no_speech_prob": 0.7406874299049377
+    },
+    {
+      "inicio": 50.0,
+      "fin": 51.0,
+      "texto": "que no te cuaran",
+      "avg_logprob": -0.8867110965632591,
+      "no_speech_prob": 0.7406874299049377
+    },
+    {
+      "inicio": 51.0,
+      "fin": 57.06,
+      "texto": "ehh porque pensado el juramento que hicimos para mi lo hicimos frente a un cristal",
+      "avg_logprob": -0.8867110965632591,
+      "no_speech_prob": 0.7406874299049377
+    },
+    {
+      "inicio": 57.06,
+      "fin": 61.7,
+      "texto": "enorme y lleno de poder. Y si el juramento en vez de ser solo una promesa tipo para",
+      "avg_logprob": -0.3376995095839867,
+      "no_speech_prob": 0.8177865147590637
+    },
+    {
+      "inicio": 61.7,
+      "fin": 69.58,
+      "texto": "nosotros era como un contrato. Imagínate que en su momento aurelianos hicieron ese",
+      "avg_logprob": -0.3376995095839867,
+      "no_speech_prob": 0.8177865147590637
+    },
+    {
+      "inicio": 69.58,
+      "fin": 76.58,
+      "texto": "mismo contrato y mientras iban muriendo iban pasando a sus sucesores. Bueno, che, no",
+      "avg_logprob": -0.3376995095839867,
+      "no_speech_prob": 0.8177865147590637
+    },
+    {
+      "inicio": 76.58,
+      "fin": 82.06,
+      "texto": "estoy por morir. Elijo a fulanito de tal venir, sos el más capaz, le cuentan la historia",
+      "avg_logprob": -0.3376995095839867,
+      "no_speech_prob": 0.8177865147590637
+    },
+    {
+      "inicio": 82.06,
+      "fin": 90.3,
+      "texto": "el juramento y poco a poco tipo se fueron perdiendo los valores y el cristal empezó a",
+      "avg_logprob": -0.2342666821572387,
+      "no_speech_prob": 0.8706295490264893
+    },
+    {
+      "inicio": 90.3,
+      "fin": 97.3,
+      "texto": "maloerar todo empezaron a explotarlo y por eso la luna en vez de por eso desean estudiarla",
+      "avg_logprob": -0.2342666821572387,
+      "no_speech_prob": 0.8706295490264893
+    },
+    {
+      "inicio": 97.3,
+      "fin": 102.9,
+      "texto": "con un cuerpo celeste en vez de como un testigo por eso la luna se empezó a fragmentar en",
+      "avg_logprob": -0.2342666821572387,
+      "no_speech_prob": 0.8706295490264893
+    },
+    {
+      "inicio": 102.9,
+      "fin": 110.58,
+      "texto": "su momento y pasó que ahora como los como la gente de romanans no dejó ningún heredero",
+      "avg_logprob": -0.2342666821572387,
+      "no_speech_prob": 0.8706295490264893
+    },
+    {
+      "inicio": 110.58,
+      "fin": 116.58,
+      "texto": "porque nosotros fuimos los que encontramos, y explotaron tanto el mineral que la luna,",
+      "avg_logprob": -0.33175281592105565,
+      "no_speech_prob": 0.35309281945228577
+    },
+    {
+      "inicio": 116.58,
+      "fin": 124.58,
+      "texto": "en vez de hacer esto, ponerle un milenio o dos milenios, lo hizo cada menos, lo hizo en menos de 300 años.",
+      "avg_logprob": -0.33175281592105565,
+      "no_speech_prob": 0.35309281945228577
+    },
+    {
+      "inicio": 124.58,
+      "fin": 127.86,
+      "texto": "Esto es lo chile.",
+      "avg_logprob": -0.33175281592105565,
+      "no_speech_prob": 0.35309281945228577
+    },
+    {
+      "inicio": 129.86,
+      "fin": 131.86,
+      "texto": "Chavón, yo para las teorías.",
+      "avg_logprob": -0.33175281592105565,
+      "no_speech_prob": 0.35309281945228577
+    }
+  ]
+}

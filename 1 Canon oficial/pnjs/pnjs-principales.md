@@ -1,6 +1,6 @@
 # PNJs Principales de Romanance
 
-**Versión documental:** 1.28 de consolidación local · **Fecha:** 2026-11-05 · **Estado:** CANON EN CONSOLIDACIÓN.
+**Versión documental:** 1.29 de consolidación local · **Fecha:** 2026-12-04 · **Estado:** CANON EN CONSOLIDACIÓN.
 
 **Procedencia:** [PNJs_Principales_Romanance.md](<../../2 Desarrollo/archivo-historico/fuentes-historicas/consolidados-2026-10-14/PNJs_Principales_Romanance.md>). Registro reservado al Director. Integra el 1 Canon oficial fundacional de Aldren y el reemplazo documentado de la ficha temprana de Deren; conserva las estadísticas caseras. Los pasajes con C abiertos no constituyen decisiones cerradas.
 
@@ -288,6 +288,8 @@ Esta aclaración procede de la decisión directa del autor registrada en [decisi
 **Relación con los Aurelianos (1 Canon oficial importante):** Dedicó décadas al estudio de ruinas y tablillas aurelianas. No conoce toda la historia de los Aurelianos ni el significado completo de los Cinco Juramentos, pero comprende profundamente sellos aurelianos, sistemas de protección, tablillas antiguas, cámaras de preservación, simbología y mecanismos rituales. Su conclusión central: "Los Aurelianos protegían conocimiento, no tesoros." — idea que influye toda su obra.
 
 **Custodia de Romanance — 04/11/2026:** Aldren es uno de los cuatro custodios mortales actuales, junto a Kharag, Jarsag y Deren. No nació en Romanance: el compromiso no exige origen local ni parentesco. Sus décadas de investigación conservan los límites indicados arriba. Fecha de incorporación, ceremonia o visita al santuario no están ratificadas. [Tradición de custodia](<../lore/custodia-de-romanance.md>).
+
+**Culto Lunar — decisión del autor, 04/12/2026:** Aldren **no conoce la existencia del Culto Lunar como organización**. Su conocimiento del Silente, los Aurelianos y el Sellado no implica conocer al Culto. No identifica su nombre, doctrina, miembros u operaciones: respecto de esa organización, su falta de información es real, no una ocultación ante Rheem. Podrá descubrirla durante la aventura. Las sospechas vagas son una posibilidad de desarrollo, sin indicios o episodios previos confirmados.
 
 **La tablilla del One-Shot de las Cuatro Estatuas:** Hace años encontró una tablilla aureliana, la estudió parcialmente, y al entender que era demasiado importante para su conocimiento incompleto, decidió ocultarla (no destruirla ni publicarla). Construyó un sistema de cofres, acertijos y protecciones para que solo alguien paciente e inteligente pudiera llegar hasta ella. La party la encuentra porque supera ese sistema.
 

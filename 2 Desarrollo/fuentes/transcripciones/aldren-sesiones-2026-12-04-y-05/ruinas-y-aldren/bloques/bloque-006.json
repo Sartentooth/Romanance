@@ -1,0 +1,321 @@
+{
+  "inicio": 1800.0,
+  "fin": 2100.0,
+  "segmentos": [
+    {
+      "inicio": 1800.0,
+      "fin": 1812.18,
+      "texto": "Rheembuyos. Rheembuyos, sí, pueden portar más. Por sí solos tiene esa habilidad. No es que",
+      "avg_logprob": -0.4173154909102643,
+      "no_speech_prob": 0.5944988131523132
+    },
+    {
+      "inicio": 1812.18,
+      "fin": 1824.34,
+      "texto": "son mágicas, pueden contar la magia y tienen muchas propiedades muy interesantes para el que",
+      "avg_logprob": -0.4173154909102643,
+      "no_speech_prob": 0.5944988131523132
+    },
+    {
+      "inicio": 1824.34,
+      "fin": 1831.94,
+      "texto": "que sabe cómo aprovechar estas capacidades. De hecho, estos cristales no son tan comunes,",
+      "avg_logprob": -0.3823641440536402,
+      "no_speech_prob": 0.7367776036262512
+    },
+    {
+      "inicio": 1831.94,
+      "fin": 1842.98,
+      "texto": "aunque este no es lo mismo de mineral que de cristales. ¿Por qué? Porque son minerales,",
+      "avg_logprob": -0.3823641440536402,
+      "no_speech_prob": 0.7367776036262512
+    },
+    {
+      "inicio": 1842.98,
+      "fin": 1851.2,
+      "texto": "hay minerales que, por ejemplo, el cuarzo, el cuarzo que hay cristales y el que hay cuarzo",
+      "avg_logprob": -0.3823641440536402,
+      "no_speech_prob": 0.7367776036262512
+    },
+    {
+      "inicio": 1851.2,
+      "fin": 1858.16,
+      "texto": "en la Tierra de la Bruta. El cuarto lo que vas a encontrar en muchas partes es la montaña",
+      "avg_logprob": -0.39822336392743246,
+      "no_speech_prob": 0.7269094586372375
+    },
+    {
+      "inicio": 1858.16,
+      "fin": 1863.88,
+      "texto": "o la corrillera y lo vas a encontrar en su forma de ciudad de Tierra, pero vas a encontrar",
+      "avg_logprob": -0.39822336392743246,
+      "no_speech_prob": 0.7269094586372375
+    },
+    {
+      "inicio": 1863.88,
+      "fin": 1871.08,
+      "texto": "si buscás, vas a empezar en algunos sectores, vas a poder encontrar cristales de cuarzo",
+      "avg_logprob": -0.39822336392743246,
+      "no_speech_prob": 0.7269094586372375
+    },
+    {
+      "inicio": 1871.08,
+      "fin": 1875.08,
+      "texto": "que es un material mucho más destinado. Bueno, para una Argentina pasa un mismo.",
+      "avg_logprob": -0.39822336392743246,
+      "no_speech_prob": 0.7269094586372375
+    },
+    {
+      "inicio": 1875.08,
+      "fin": 1882.08,
+      "texto": "O sea, con el luna argenta puedo tener magia, pero no necesariamente si tengo una piedra.",
+      "avg_logprob": -0.45689168055852253,
+      "no_speech_prob": 0.5775182247161865
+    },
+    {
+      "inicio": 1882.08,
+      "fin": 1887.08,
+      "texto": "¿Vos puedes tener cristal y no vas a hacer nada?",
+      "avg_logprob": -0.45689168055852253,
+      "no_speech_prob": 0.5775182247161865
+    },
+    {
+      "inicio": 1887.08,
+      "fin": 1890.08,
+      "texto": "Bueno, es que tiene magia vosotros.",
+      "avg_logprob": -0.45689168055852253,
+      "no_speech_prob": 0.5775182247161865
+    },
+    {
+      "inicio": 1890.08,
+      "fin": 1899.08,
+      "texto": "Pero si se tiene las habilidades pertinentes y el conocimiento bastante avanzado",
+      "avg_logprob": -0.45689168055852253,
+      "no_speech_prob": 0.5775182247161865
+    },
+    {
+      "inicio": 1899.08,
+      "fin": 1905.08,
+      "texto": "porque los cristales son muy aprovechables y tienen muchas propiedades.",
+      "avg_logprob": -0.3756305292399243,
+      "no_speech_prob": 0.6969233751296997
+    },
+    {
+      "inicio": 1907.08,
+      "fin": 1912.91,
+      "texto": "Es lo que yo sé más de eso.",
+      "avg_logprob": -0.3756305292399243,
+      "no_speech_prob": 0.6969233751296997
+    },
+    {
+      "inicio": 1912.91,
+      "fin": 1916.91,
+      "texto": "Es lo que pude averiguar y lo que vengo a encontrar hace mucho tiempo.",
+      "avg_logprob": -0.3756305292399243,
+      "no_speech_prob": 0.6969233751296997
+    },
+    {
+      "inicio": 1916.91,
+      "fin": 1921.91,
+      "texto": "Creo que es una agenda, es una mineral que se comercializa mucho.",
+      "avg_logprob": -0.3756305292399243,
+      "no_speech_prob": 0.6969233751296997
+    },
+    {
+      "inicio": 1921.91,
+      "fin": 1925.91,
+      "texto": "De hecho, Romanaz es una de las que yo conozco.",
+      "avg_logprob": -0.3756305292399243,
+      "no_speech_prob": 0.6969233751296997
+    },
+    {
+      "inicio": 1925.91,
+      "fin": 1928.91,
+      "texto": "Es el único lugar donde se explota este mineral.",
+      "avg_logprob": -0.3756305292399243,
+      "no_speech_prob": 0.6969233751296997
+    },
+    {
+      "inicio": 1928.91,
+      "fin": 1930.51,
+      "texto": "esplotar",
+      "avg_logprob": -0.9596516836257208,
+      "no_speech_prob": 0.46608060598373413
+    },
+    {
+      "inicio": 1930.51,
+      "fin": 1932.49,
+      "texto": "se explota así",
+      "avg_logprob": -0.9596516836257208,
+      "no_speech_prob": 0.46608060598373413
+    },
+    {
+      "inicio": 1932.49,
+      "fin": 1935.81,
+      "texto": "explota de explotar de ask",
+      "avg_logprob": -0.9596516836257208,
+      "no_speech_prob": 0.46608060598373413
+    },
+    {
+      "inicio": 1935.81,
+      "fin": 1939.41,
+      "texto": "explotar de minerales y venderlo",
+      "avg_logprob": -0.9596516836257208,
+      "no_speech_prob": 0.46608060598373413
+    },
+    {
+      "inicio": 1939.41,
+      "fin": 1942.81,
+      "texto": "de hecho muchas de las construcciones de serra mananza están hechas con una gente",
+      "avg_logprob": -0.9596516836257208,
+      "no_speech_prob": 0.46608060598373413
+    },
+    {
+      "inicio": 1942.81,
+      "fin": 1947.18,
+      "texto": "con un metal de una gente",
+      "avg_logprob": -0.9596516836257208,
+      "no_speech_prob": 0.46608060598373413
+    },
+    {
+      "inicio": 1947.18,
+      "fin": 1949.8,
+      "texto": "pero bueno sigo con el Morbat",
+      "avg_logprob": -0.9596516836257208,
+      "no_speech_prob": 0.46608060598373413
+    },
+    {
+      "inicio": 1949.8,
+      "fin": 1955.07,
+      "texto": "no me quiero ver por la ramas",
+      "avg_logprob": -0.9596516836257208,
+      "no_speech_prob": 0.46608060598373413
+    },
+    {
+      "inicio": 1955.07,
+      "fin": 1959.95,
+      "texto": "bien, Morbat comprimió el peligro de un conocimiento que otros querían alcanzar",
+      "avg_logprob": -0.9596516836257208,
+      "no_speech_prob": 0.46608060598373413
+    },
+    {
+      "inicio": 1959.95,
+      "fin": 1966.95,
+      "texto": "intentó detenerlo. ¿Quién conocimiento? ¿Para? ¿Perdonal? Justamente lo que estamos hablando,",
+      "avg_logprob": -0.42530490646084534,
+      "no_speech_prob": 0.6718658804893494
+    },
+    {
+      "inicio": 1966.95,
+      "fin": 1975.95,
+      "texto": "o sea, o sea, ustedes hicieron un juramento, yo tampoco entiendo todas las cosas, yo simplemente",
+      "avg_logprob": -0.42530490646084534,
+      "no_speech_prob": 0.6718658804893494
+    },
+    {
+      "inicio": 1975.95,
+      "fin": 1988.97,
+      "texto": "estoy contando lo que sé, y me gustaría saber más de lo que sé, pero por lo tanto lo que estaba",
+      "avg_logprob": -0.42530490646084534,
+      "no_speech_prob": 0.6718658804893494
+    },
+    {
+      "inicio": 1988.97,
+      "fin": 1992.97,
+      "texto": "protegiendo, seguramente ustedes me comentaban que él estaba protegiendo algunas cosas,",
+      "avg_logprob": -0.42530490646084534,
+      "no_speech_prob": 0.6718658804893494
+    },
+    {
+      "inicio": 1992.97,
+      "fin": 1997.09,
+      "texto": "supongo que en algunos libros, o conocimiento prohibido, que él no quería que eso salga a la luz,",
+      "avg_logprob": -0.3104015016555786,
+      "no_speech_prob": 0.5069214701652527
+    },
+    {
+      "inicio": 1997.09,
+      "fin": 2008.65,
+      "texto": "bueno, esto cuando él era un humano, porque él era humano, él le protegía justamente ese",
+      "avg_logprob": -0.3104015016555786,
+      "no_speech_prob": 0.5069214701652527
+    },
+    {
+      "inicio": 2008.65,
+      "fin": 2017.25,
+      "texto": "mismo conocimiento antiguamente, pero la orden decidió no seguir sus consejos porque él entendió",
+      "avg_logprob": -0.3104015016555786,
+      "no_speech_prob": 0.5069214701652527
+    },
+    {
+      "inicio": 2017.25,
+      "fin": 2025.37,
+      "texto": "y comprendió que ese conocimiento podía ser así como podía ser muy interesante a nivel",
+      "avg_logprob": -0.3258894158261163,
+      "no_speech_prob": 0.5394883751869202
+    },
+    {
+      "inicio": 2025.37,
+      "fin": 2037.44,
+      "texto": "de conocimiento, también era altamente peligroso que eso saliera a la luz, entonces la orden",
+      "avg_logprob": -0.3258894158261163,
+      "no_speech_prob": 0.5394883751869202
+    },
+    {
+      "inicio": 2037.44,
+      "fin": 2044.2,
+      "texto": "de bibliotecarios era una orden que se dedicaba específicamente a cultivar la magia, cultivar",
+      "avg_logprob": -0.3258894158261163,
+      "no_speech_prob": 0.5394883751869202
+    },
+    {
+      "inicio": 2044.2,
+      "fin": 2053.2,
+      "texto": "y todo lo que la hacía con el Saber, dieron la orden que se creó junto con la Ciudad de Rómenes,",
+      "avg_logprob": -0.39546167429755713,
+      "no_speech_prob": 0.6865211129188538
+    },
+    {
+      "inicio": 2053.2,
+      "fin": 2060.2,
+      "texto": "al tiempo de que la ciudad fue fundada. Y cuando lo encontró la Argentina, la empezaron a estudiar",
+      "avg_logprob": -0.39546167429755713,
+      "no_speech_prob": 0.6865211129188538
+    },
+    {
+      "inicio": 2060.2,
+      "fin": 2070.57,
+      "texto": "y a través de este conocimiento, empezaron a evolucionar o a querer llegar al conocimiento",
+      "avg_logprob": -0.39546167429755713,
+      "no_speech_prob": 0.6865211129188538
+    },
+    {
+      "inicio": 2070.57,
+      "fin": 2074.89,
+      "texto": "conocimientos o cosas que realmente eran buenas para el mundo.",
+      "avg_logprob": -0.4826523186503977,
+      "no_speech_prob": 0.2995888590812683
+    },
+    {
+      "inicio": 2074.89,
+      "fin": 2083.6,
+      "texto": "Pues por eso que Morbat nos insistió, nos abonistó, les explicó las cosas, ellos nos escucharon.",
+      "avg_logprob": -0.4826523186503977,
+      "no_speech_prob": 0.2995888590812683
+    },
+    {
+      "inicio": 2083.6,
+      "fin": 2094.36,
+      "texto": "Con lo que terminó quedando solo Morbat, y ahí nos protegeron esas cuestiones, entonces",
+      "avg_logprob": -0.4826523186503977,
+      "no_speech_prob": 0.2995888590812683
+    },
+    {
+      "inicio": 2094.36,
+      "fin": 2100.36,
+      "texto": "Al haber sido rechazado por su orden, él decide transformarse en líder.",
+      "avg_logprob": -0.35640637079874676,
+      "no_speech_prob": 0.14971058070659637
+    }
+  ]
+}

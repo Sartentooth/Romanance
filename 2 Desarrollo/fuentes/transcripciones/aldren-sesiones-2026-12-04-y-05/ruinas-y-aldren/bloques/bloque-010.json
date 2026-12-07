@@ -1,0 +1,363 @@
+{
+  "inicio": 3000.0,
+  "fin": 3300.0,
+  "segmentos": [
+    {
+      "inicio": 3000.0,
+      "fin": 3010.12,
+      "texto": "El Príncipe de Aurelion, lo que decía Romanance, quizás Romanance fue creada a propósito justamente",
+      "avg_logprob": -0.5030446295385007,
+      "no_speech_prob": 0.2096250206232071
+    },
+    {
+      "inicio": 3010.12,
+      "fin": 3016.88,
+      "texto": "para preservar quizás ese conocimiento o U.S. Santuario, de hecho no es casualidad que esté",
+      "avg_logprob": -0.5030446295385007,
+      "no_speech_prob": 0.2096250206232071
+    },
+    {
+      "inicio": 3016.88,
+      "fin": 3025.96,
+      "texto": "tan cerca de la ciudad, pero bueno, eso son consecuencias que yo saco, no más, que los",
+      "avg_logprob": -0.5030446295385007,
+      "no_speech_prob": 0.2096250206232071
+    },
+    {
+      "inicio": 3025.96,
+      "fin": 3033.68,
+      "texto": "cirlos, los fundadores eran humanos comunes y corrientes, que fueron y aprendieron de",
+      "avg_logprob": -0.5030446295385007,
+      "no_speech_prob": 0.2096250206232071
+    },
+    {
+      "inicio": 3033.68,
+      "fin": 3038.8,
+      "texto": "sobre elianes que ellos nos transmitieron en todo este saber y conocimiento y principios y valores",
+      "avg_logprob": -0.4896993695953746,
+      "no_speech_prob": 0.5062606930732727
+    },
+    {
+      "inicio": 3038.8,
+      "fin": 3046.92,
+      "texto": "y la ciudad se fundó y hasta el día de hoy se mantiene con esas cosas. Y ojalá siga así.",
+      "avg_logprob": -0.4896993695953746,
+      "no_speech_prob": 0.5062606930732727
+    },
+    {
+      "inicio": 3046.92,
+      "fin": 3054.62,
+      "texto": "Muy bien. Y hubo, hay rastros en la historia de corrupción o algo así en la civilización",
+      "avg_logprob": -0.4896993695953746,
+      "no_speech_prob": 0.5062606930732727
+    },
+    {
+      "inicio": 3054.62,
+      "fin": 3057.62,
+      "texto": "bueno, que ya no, bueno, lo mananzas",
+      "avg_logprob": -0.48401107153166895,
+      "no_speech_prob": 0.5431478023529053
+    },
+    {
+      "inicio": 3057.62,
+      "fin": 3060.62,
+      "texto": "hasta donde yo investigué y demás",
+      "avg_logprob": -0.48401107153166895,
+      "no_speech_prob": 0.5431478023529053
+    },
+    {
+      "inicio": 3060.62,
+      "fin": 3066.12,
+      "texto": "no corrupción, había diferentes",
+      "avg_logprob": -0.48401107153166895,
+      "no_speech_prob": 0.5431478023529053
+    },
+    {
+      "inicio": 3066.12,
+      "fin": 3073.29,
+      "texto": "como decir, diferentes líneas de pensamiento",
+      "avg_logprob": -0.48401107153166895,
+      "no_speech_prob": 0.5431478023529053
+    },
+    {
+      "inicio": 3073.29,
+      "fin": 3077.29,
+      "texto": "pero como civilización o como raza eran unidas",
+      "avg_logprob": -0.48401107153166895,
+      "no_speech_prob": 0.5431478023529053
+    },
+    {
+      "inicio": 3077.29,
+      "fin": 3081.29,
+      "texto": "la podían discrepar como como escribamos nosotros",
+      "avg_logprob": -0.48401107153166895,
+      "no_speech_prob": 0.5431478023529053
+    },
+    {
+      "inicio": 3081.29,
+      "fin": 3084.29,
+      "texto": "pero no había guerras internas",
+      "avg_logprob": -0.48401107153166895,
+      "no_speech_prob": 0.5431478023529053
+    },
+    {
+      "inicio": 3084.29,
+      "fin": 3087.29,
+      "texto": "o por disputas del poder ni demás",
+      "avg_logprob": -0.48401107153166895,
+      "no_speech_prob": 0.5431478023529053
+    },
+    {
+      "inicio": 3087.29,
+      "fin": 3092.29,
+      "texto": "Tiene una forma de pensar virtual muy diferente a la nuestra.",
+      "avg_logprob": -0.38050318699936536,
+      "no_speech_prob": 0.3912566304206848
+    },
+    {
+      "inicio": 3092.29,
+      "fin": 3101.29,
+      "texto": "De hecho, los juramentos que ustedes hicieron tenían que ver con esto,",
+      "avg_logprob": -0.38050318699936536,
+      "no_speech_prob": 0.3912566304206848
+    },
+    {
+      "inicio": 3101.29,
+      "fin": 3105.29,
+      "texto": "con el valor del trabajo, el esfuerzo, la unión y demás.",
+      "avg_logprob": -0.38050318699936536,
+      "no_speech_prob": 0.3912566304206848
+    },
+    {
+      "inicio": 3105.29,
+      "fin": 3111.29,
+      "texto": "¿No es negativo que eso el explote en un mirror tan preciado como esa de una gente romance?",
+      "avg_logprob": -0.38050318699936536,
+      "no_speech_prob": 0.3912566304206848
+    },
+    {
+      "inicio": 3112.29,
+      "fin": 3115.73,
+      "texto": "No veo por qué.",
+      "avg_logprob": -0.38050318699936536,
+      "no_speech_prob": 0.3912566304206848
+    },
+    {
+      "inicio": 3115.73,
+      "fin": 3120.73,
+      "texto": "Y seguimos a ver que la están protegiendo con su vida y que los oriolinas decían, chico, cuidado.",
+      "avg_logprob": -0.4349859795351138,
+      "no_speech_prob": 0.40496882796287537
+    },
+    {
+      "inicio": 3120.73,
+      "fin": 3129.42,
+      "texto": "Bueno, pero igualmente en Romana tampoco es como que saben todo el contexto de la piedra y lo demás.",
+      "avg_logprob": -0.4349859795351138,
+      "no_speech_prob": 0.40496882796287537
+    },
+    {
+      "inicio": 3129.42,
+      "fin": 3132.42,
+      "texto": "¿Hasta dónde sabemos que saben?",
+      "avg_logprob": -0.4349859795351138,
+      "no_speech_prob": 0.40496882796287537
+    },
+    {
+      "inicio": 3132.42,
+      "fin": 3135.42,
+      "texto": "Ah, a ver, ¿qué sabe vos?",
+      "avg_logprob": -0.4349859795351138,
+      "no_speech_prob": 0.40496882796287537
+    },
+    {
+      "inicio": 3135.42,
+      "fin": 3137.42,
+      "texto": "Un poco y nada.",
+      "avg_logprob": -0.4349859795351138,
+      "no_speech_prob": 0.40496882796287537
+    },
+    {
+      "inicio": 3137.42,
+      "fin": 3147.42,
+      "texto": "Claro, entonces por eso, en romano no lo están haciendo, no lo explotan con sentido para llevar el mal como supuestamente lo hacían.",
+      "avg_logprob": -0.5475320699738293,
+      "no_speech_prob": 0.4976939260959625
+    },
+    {
+      "inicio": 3147.42,
+      "fin": 3149.42,
+      "texto": "Sí, tú lo haces gracias a él.",
+      "avg_logprob": -0.5475320699738293,
+      "no_speech_prob": 0.4976939260959625
+    },
+    {
+      "inicio": 3151.42,
+      "fin": 3160.42,
+      "texto": "O sea, posiblemente todo el pueblo de Romanos aceptó por Karagli y Shazad, pero son los que posiblemente sepan.",
+      "avg_logprob": -0.5475320699738293,
+      "no_speech_prob": 0.4976939260959625
+    },
+    {
+      "inicio": 3160.42,
+      "fin": 3167.42,
+      "texto": "Dugo que lo vacan mal o con un sentido para hacerlo para malo.",
+      "avg_logprob": -0.4747823735317552,
+      "no_speech_prob": 0.4785347580909729
+    },
+    {
+      "inicio": 3167.42,
+      "fin": 3174.42,
+      "texto": "Lo usan porque es una piedra que tiene valor y que nada, no termina por sí.",
+      "avg_logprob": -0.4747823735317552,
+      "no_speech_prob": 0.4785347580909729
+    },
+    {
+      "inicio": 3174.42,
+      "fin": 3177.42,
+      "texto": "Por eso.",
+      "avg_logprob": -0.4747823735317552,
+      "no_speech_prob": 0.4785347580909729
+    },
+    {
+      "inicio": 3177.42,
+      "fin": 3184.42,
+      "texto": "Bueno, ahí no sé si les contió quiénes son los sobrellados en sí.",
+      "avg_logprob": -0.4747823735317552,
+      "no_speech_prob": 0.4785347580909729
+    },
+    {
+      "inicio": 3184.42,
+      "fin": 3189.42,
+      "texto": "Hablamos un poco sobre ellos, pero bueno.",
+      "avg_logprob": -0.4747823735317552,
+      "no_speech_prob": 0.4785347580909729
+    },
+    {
+      "inicio": 3189.42,
+      "fin": 3192.82,
+      "texto": "Era una acuerda, una civilización muy antigua,",
+      "avg_logprob": -0.5195282624692333,
+      "no_speech_prob": 0.4469115436077118
+    },
+    {
+      "inicio": 3192.82,
+      "fin": 3200.42,
+      "texto": "de conocimientos extraordinarias, de que la unidad que estuvieron es una unidad aureliana.",
+      "avg_logprob": -0.5195282624692333,
+      "no_speech_prob": 0.4469115436077118
+    },
+    {
+      "inicio": 3200.42,
+      "fin": 3205.42,
+      "texto": "Ellos escribieron, construyeron y dejaron sistemas capaces de seguir funcionando",
+      "avg_logprob": -0.5195282624692333,
+      "no_speech_prob": 0.4469115436077118
+    },
+    {
+      "inicio": 3205.42,
+      "fin": 3209.42,
+      "texto": "mucho después de quienes lo hicieron.",
+      "avg_logprob": -0.5195282624692333,
+      "no_speech_prob": 0.4469115436077118
+    },
+    {
+      "inicio": 3209.42,
+      "fin": 3212.42,
+      "texto": "Mi importante es entender que intentaban preservar,",
+      "avg_logprob": -0.5195282624692333,
+      "no_speech_prob": 0.4469115436077118
+    },
+    {
+      "inicio": 3212.42,
+      "fin": 3216.42,
+      "texto": "pero quejían conocimiento no simplemente de nosotros.",
+      "avg_logprob": -0.5195282624692333,
+      "no_speech_prob": 0.4469115436077118
+    },
+    {
+      "inicio": 3216.42,
+      "fin": 3231.2,
+      "texto": "Entonces, eso es algo muy interesante, esta ruina tiene más de probablemente miles de",
+      "avg_logprob": -0.4500348741809527,
+      "no_speech_prob": 0.33730608224868774
+    },
+    {
+      "inicio": 3231.2,
+      "fin": 3237.44,
+      "texto": "años y todavía la mayoría de las cosas están conectados y las cosas funcionan igual.",
+      "avg_logprob": -0.4500348741809527,
+      "no_speech_prob": 0.33730608224868774
+    },
+    {
+      "inicio": 3237.44,
+      "fin": 3238.44,
+      "texto": "¿Cómo?",
+      "avg_logprob": -0.4500348741809527,
+      "no_speech_prob": 0.33730608224868774
+    },
+    {
+      "inicio": 3238.44,
+      "fin": 3239.44,
+      "texto": "No tengo las memorias.",
+      "avg_logprob": -0.4500348741809527,
+      "no_speech_prob": 0.33730608224868774
+    },
+    {
+      "inicio": 3239.44,
+      "fin": 3240.44,
+      "texto": "No bien.",
+      "avg_logprob": -0.4500348741809527,
+      "no_speech_prob": 0.33730608224868774
+    },
+    {
+      "inicio": 3240.44,
+      "fin": 3246.44,
+      "texto": "Pero tenían sí un conocimiento muy avanzado.",
+      "avg_logprob": -0.4500348741809527,
+      "no_speech_prob": 0.33730608224868774
+    },
+    {
+      "inicio": 3246.44,
+      "fin": 3256.12,
+      "texto": "pero bueno, cada civilización tenía sus cuestiones, si llegaron a estar o ya no hay",
+      "avg_logprob": -0.5232299321318326,
+      "no_speech_prob": 0.8300477862358093
+    },
+    {
+      "inicio": 3256.12,
+      "fin": 3263.56,
+      "texto": "presencia agrogeriana, algo pasó, quizás entender por qué pasó, ha sido que hizo una",
+      "avg_logprob": -0.5232299321318326,
+      "no_speech_prob": 0.8300477862358093
+    },
+    {
+      "inicio": 3263.56,
+      "fin": 3277.75,
+      "texto": "decisión consciente de ellos o se fue diluyendo con ceras o igual tiempo, de hecho esas tres",
+      "avg_logprob": -0.5232299321318326,
+      "no_speech_prob": 0.8300477862358093
+    },
+    {
+      "inicio": 3277.75,
+      "fin": 3284.05,
+      "texto": "las opciones son las más, pienso yo, las más cuarenta. Por lo menos con las ramas",
+      "avg_logprob": -0.5183936667768922,
+      "no_speech_prob": 0.39979270100593567
+    },
+    {
+      "inicio": 3284.05,
+      "fin": 3294.28,
+      "texto": "que son en línea, digamos, puras, si se quiere decir, de los sobrevianos, quizás otras",
+      "avg_logprob": -0.5183936667768922,
+      "no_speech_prob": 0.39979270100593567
+    },
+    {
+      "inicio": 3294.28,
+      "fin": 3299.96,
+      "texto": "ramas, no sé si es de las diferentes, pero sí, con otras.",
+      "avg_logprob": -0.5183936667768922,
+      "no_speech_prob": 0.39979270100593567
+    }
+  ]
+}

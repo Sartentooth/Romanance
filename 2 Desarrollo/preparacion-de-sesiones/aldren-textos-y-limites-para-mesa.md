@@ -1,6 +1,6 @@
 # Aldren — textos y límites para la conversación con Rheem
 
-**Versión:** 0.1 · **Fecha:** 09/11/2026 · **Estado:** PREPARACIÓN DE MESA. Redacción propuesta a pedido del autor; no son diálogos ya pronunciados ni revelaciones obligatorias.
+**Versión:** 0.2 · **Fecha:** 04/12/2026 · **Estado:** PREPARACIÓN DE MESA. Redacción propuesta a pedido del autor; no son diálogos ya pronunciados ni revelaciones obligatorias.
 
 Fuente de contenido: [preparación recibida](./01_Sesion_Aldren_Cierre_Arco_I_Para_Codex.md). [Decisión A y reserva de revisión histórica](./decision-a-santuario-aetherion-2026-11-09.md).
 
@@ -100,7 +100,7 @@ No continuar este intercambio suponiendo respuestas que los jugadores aún no di
 >
 > —Una marca es una pista. Antes de darle un nombre a quienes la usan, necesitamos algo más que su forma.
 
-**Reservar:** nombre, fundador, doctrina, operaciones e historia del Culto Lunar. No afirmar que Aldren conoce personalmente a los atacantes ni que todas las amenazas pertenecen a esa organización.
+**No sabe:** Aldren desconoce la existencia del Culto Lunar como organización. No aporta su nombre, fundador, doctrina, operaciones ni historia porque no los conoce; en este punto no está ocultando una respuesta. Tampoco identifica personalmente a los atacantes ni atribuye todas las amenazas a una misma organización.
 
 ## Sobre el complejo y el pedido de ayuda
 
@@ -134,10 +134,17 @@ No continuar este intercambio suponiendo respuestas que los jugadores aún no di
 
 No afirmar que Aldren leyó esas placas, conoce su contenido o que Lorren es aureliano o cultista. Halden queda como pista, sin imponer el viaje. Su regreso a Romanance y el transporte del informe gremial de Elián siguen siendo posibilidades: no se escriben aquí como promesas obligatorias.
 
+## Decisión del 04/12/2026: descubrimiento futuro del Culto
+
+El autor confirma que **Aldren no conoce la organización**. Puede descubrirla junto con Rheem. Una reacción de sorpresa de alguien sabio y bien informado es la referencia de tono; no se establece una traición concreta o una escena ya ocurrida.
+
+Que esto motive a Rheem a quedarse con él para investigar y abra futuras ramas es una posibilidad de aventura, no una decisión de la party ni una duración de estancia fijada. Pudo sospechar algo superficial es una idea abierta: no se inventan contactos, nombres o pistas previas que ya hubiese reconocido.
+
 ## Lo que Aldren desconoce al empezar
 
 | Asunto | Tratamiento en mesa |
 |---|---|
+| Existencia del Culto Lunar como organización | Desconocimiento confirmado el 04/12/2026; no hay una identidad conocida que simplemente calle. |
 | Resolución reciente de Morvath, destrucción de libros y restauración de Levit | Se entera si Rheem se lo cuenta. No anticipar una reacción informada. |
 | Expedición de Rheem, juramento, nichos y visiones concretas | Conoce el legado, pero no estuvo con ellos; necesita el relato. |
 | Emboscada y ataque del campamento | No conoce esa operación; no identifica autores sin información. |
@@ -148,7 +155,7 @@ No afirmar que Aldren leyó esas placas, conoce su contenido o que Lorren es aur
 
 | Falta de información en las fuentes | Límite para escribir a Aldren |
 |---|---|
-| Cuánto sabe exactamente del Culto como organización | No afirmar que lo conoce por completo ni que jamás oyó hablar de él. Para esta sesión reserva su identidad e historia. |
+| Este punto quedó resuelto el 04/12/2026 | Aldren no conoce la existencia del Culto Lunar como organización. Se retira la ambigüedad anterior entre desconocerlo y reservar su identidad. |
 | Detalle completo de su conocimiento del Silente y el Sellado | Está aprobado que su saber es profundo; no inventar hechos que pudiera recitar. Reservar lo que excede el contenido disponible. |
 | Si visitó un santuario, cuándo asumió la custodia o qué ceremonia hizo | No darle recuerdos personales ni testimonios presenciales. |
 | Qué sabe por separado de Aetherion, Aurelion o las placas de Lorren | Escuchar primero. No fabricar encuentros, estudios o relaciones previas. |

@@ -1,0 +1,594 @@
+{
+  "inicio": 5100.0,
+  "fin": 5313.3535,
+  "segmentos": [
+    {
+      "inicio": 5100.27,
+      "fin": 5107.67,
+      "texto": "Tiempo libre y tiempo muerto para ir trabajando en sus trasfondos y...",
+      "avg_logprob": -0.5791187350814407,
+      "no_speech_prob": 0.1384476125240326
+    },
+    {
+      "inicio": 5107.67,
+      "fin": 5113.67,
+      "texto": "¿Es fuerte? Aldren es fuerte y cierra. ¿Lo viste, Piner?",
+      "avg_logprob": -0.5791187350814407,
+      "no_speech_prob": 0.1384476125240326
+    },
+    {
+      "inicio": 5113.67,
+      "fin": 5118.67,
+      "texto": "No. Es un bendéumos capaz. Probablemente.",
+      "avg_logprob": -0.5791187350814407,
+      "no_speech_prob": 0.1384476125240326
+    },
+    {
+      "inicio": 5121.17,
+      "fin": 5123.67,
+      "texto": "Yo no me quiero ir a pelar con alguien ahora.",
+      "avg_logprob": -0.5791187350814407,
+      "no_speech_prob": 0.1384476125240326
+    },
+    {
+      "inicio": 5123.67,
+      "fin": 5125.67,
+      "texto": "Es una aventurera, o sea...",
+      "avg_logprob": -0.6534674576858976,
+      "no_speech_prob": 0.16611827909946442
+    },
+    {
+      "inicio": 5127.11,
+      "fin": 5132.19,
+      "texto": "Hazó muchos años viajando, así que se sabe depender, eso es seguro.",
+      "avg_logprob": -0.6534674576858976,
+      "no_speech_prob": 0.16611827909946442
+    },
+    {
+      "inicio": 5132.19,
+      "fin": 5133.71,
+      "texto": "Sí, claro.",
+      "avg_logprob": -0.6534674576858976,
+      "no_speech_prob": 0.16611827909946442
+    },
+    {
+      "inicio": 5133.71,
+      "fin": 5134.59,
+      "texto": "Sí.",
+      "avg_logprob": -0.6534674576858976,
+      "no_speech_prob": 0.16611827909946442
+    },
+    {
+      "inicio": 5134.59,
+      "fin": 5135.91,
+      "texto": "Consulta.",
+      "avg_logprob": -0.6534674576858976,
+      "no_speech_prob": 0.16611827909946442
+    },
+    {
+      "inicio": 5135.91,
+      "fin": 5138.99,
+      "texto": "De azúcar personal, ya llegamos a ir excluyendo nosotros.",
+      "avg_logprob": -0.6534674576858976,
+      "no_speech_prob": 0.16611827909946442
+    },
+    {
+      "inicio": 5138.99,
+      "fin": 5142.34,
+      "texto": "Cómo no distalvas.",
+      "avg_logprob": -0.6534674576858976,
+      "no_speech_prob": 0.16611827909946442
+    },
+    {
+      "inicio": 5142.34,
+      "fin": 5143.94,
+      "texto": "Y sí, porque ya somos niños grandes.",
+      "avg_logprob": -0.6534674576858976,
+      "no_speech_prob": 0.16611827909946442
+    },
+    {
+      "inicio": 5143.94,
+      "fin": 5144.78,
+      "texto": "Corosas.",
+      "avg_logprob": -0.6534674576858976,
+      "no_speech_prob": 0.16611827909946442
+    },
+    {
+      "inicio": 5144.78,
+      "fin": 5146.5,
+      "texto": "¿No lo vas a hacer de lo mismo?",
+      "avg_logprob": -0.6534674576858976,
+      "no_speech_prob": 0.16611827909946442
+    },
+    {
+      "inicio": 5146.5,
+      "fin": 5148.26,
+      "texto": "No.",
+      "avg_logprob": -0.6534674576858976,
+      "no_speech_prob": 0.16611827909946442
+    },
+    {
+      "inicio": 5148.26,
+      "fin": 5148.78,
+      "texto": "Bueno...",
+      "avg_logprob": -0.6534674576858976,
+      "no_speech_prob": 0.16611827909946442
+    },
+    {
+      "inicio": 5148.78,
+      "fin": 5152.26,
+      "texto": "Hay cosas del personal que tenemos que decir nosotros mismos.",
+      "avg_logprob": -0.6534674576858976,
+      "no_speech_prob": 0.16611827909946442
+    },
+    {
+      "inicio": 5152.26,
+      "fin": 5153.46,
+      "texto": "Bueno, está bien.",
+      "avg_logprob": -0.6534674576858976,
+      "no_speech_prob": 0.16611827909946442
+    },
+    {
+      "inicio": 5153.46,
+      "fin": 5158.46,
+      "texto": "Pero vos no lo vas a hacer ni un show ni un show, o sea, va a ser con el show y el pop.",
+      "avg_logprob": -0.5037259428589432,
+      "no_speech_prob": 0.10122296959161758
+    },
+    {
+      "inicio": 5158.46,
+      "fin": 5159.46,
+      "texto": "Papá.",
+      "avg_logprob": -0.5037259428589432,
+      "no_speech_prob": 0.10122296959161758
+    },
+    {
+      "inicio": 5159.46,
+      "fin": 5163.46,
+      "texto": "Si vos le mandes lo que quieres, ¿esto es legal o es ilegal?",
+      "avg_logprob": -0.5037259428589432,
+      "no_speech_prob": 0.10122296959161758
+    },
+    {
+      "inicio": 5163.46,
+      "fin": 5165.46,
+      "texto": "Mmm, acá le voy a meter el legal.",
+      "avg_logprob": -0.5037259428589432,
+      "no_speech_prob": 0.10122296959161758
+    },
+    {
+      "inicio": 5165.46,
+      "fin": 5166.46,
+      "texto": "Es ilegal.",
+      "avg_logprob": -0.5037259428589432,
+      "no_speech_prob": 0.10122296959161758
+    },
+    {
+      "inicio": 5166.46,
+      "fin": 5172.46,
+      "texto": "Pase que, después de las cosas que tienes, tienes que tener ciertas condiciones para que las vas a hacer.",
+      "avg_logprob": -0.5037259428589432,
+      "no_speech_prob": 0.10122296959161758
+    },
+    {
+      "inicio": 5172.46,
+      "fin": 5174.46,
+      "texto": "Bueno, voy a hacer un pacto de mañaco.",
+      "avg_logprob": -0.5037259428589432,
+      "no_speech_prob": 0.10122296959161758
+    },
+    {
+      "inicio": 5174.46,
+      "fin": 5178.46,
+      "texto": "Y bueno, el show a nivel 3, los niveles son fáciles.",
+      "avg_logprob": -0.5037259428589432,
+      "no_speech_prob": 0.10122296959161758
+    },
+    {
+      "inicio": 5178.46,
+      "fin": 5181.74,
+      "texto": "Es el hígino 12, 2 marísimas.",
+      "avg_logprob": -0.6170207862854004,
+      "no_speech_prob": 0.31473293900489807
+    },
+    {
+      "inicio": 5181.74,
+      "fin": 5184.34,
+      "texto": "Y 2 puntos de característica.",
+      "avg_logprob": -0.6170207862854004,
+      "no_speech_prob": 0.31473293900489807
+    },
+    {
+      "inicio": 5184.34,
+      "fin": 5185.34,
+      "texto": "Por eso lo que...",
+      "avg_logprob": -0.6170207862854004,
+      "no_speech_prob": 0.31473293900489807
+    },
+    {
+      "inicio": 5185.34,
+      "fin": 5191.1,
+      "texto": "Eso no depende de los que estuvieran en el 4, ganan un punto de la característica y",
+      "avg_logprob": -0.6170207862854004,
+      "no_speech_prob": 0.31473293900489807
+    },
+    {
+      "inicio": 5191.1,
+      "fin": 5196.74,
+      "texto": "tienen que ver si la clase les da alguna cosa más por lo general, suben...",
+      "avg_logprob": -0.6170207862854004,
+      "no_speech_prob": 0.31473293900489807
+    },
+    {
+      "inicio": 5196.74,
+      "fin": 5199.54,
+      "texto": "No, ese lo tiene, el 2 es la característica.",
+      "avg_logprob": -0.6170207862854004,
+      "no_speech_prob": 0.31473293900489807
+    },
+    {
+      "inicio": 5199.54,
+      "fin": 5200.54,
+      "texto": "A mí también.",
+      "avg_logprob": -0.6170207862854004,
+      "no_speech_prob": 0.31473293900489807
+    },
+    {
+      "inicio": 5200.54,
+      "fin": 5201.54,
+      "texto": "Ya vas a decirme.",
+      "avg_logprob": -0.6170207862854004,
+      "no_speech_prob": 0.31473293900489807
+    },
+    {
+      "inicio": 5201.54,
+      "fin": 5202.54,
+      "texto": "Marísima.",
+      "avg_logprob": -0.6170207862854004,
+      "no_speech_prob": 0.31473293900489807
+    },
+    {
+      "inicio": 5202.54,
+      "fin": 5205.94,
+      "texto": "Y puedo tener más, como jubros, pero...",
+      "avg_logprob": -0.6170207862854004,
+      "no_speech_prob": 0.31473293900489807
+    },
+    {
+      "inicio": 5205.94,
+      "fin": 5209.94,
+      "texto": "Sí, la vista de esa crece.",
+      "avg_logprob": -0.554860902312618,
+      "no_speech_prob": 0.5253088474273682
+    },
+    {
+      "inicio": 5209.94,
+      "fin": 5210.94,
+      "texto": "Sí.",
+      "avg_logprob": -0.554860902312618,
+      "no_speech_prob": 0.5253088474273682
+    },
+    {
+      "inicio": 5210.94,
+      "fin": 5216.64,
+      "texto": "Eh, yo...",
+      "avg_logprob": -0.554860902312618,
+      "no_speech_prob": 0.5253088474273682
+    },
+    {
+      "inicio": 5216.64,
+      "fin": 5218.64,
+      "texto": "Y bueno, me voy a ir a esto.",
+      "avg_logprob": -0.554860902312618,
+      "no_speech_prob": 0.5253088474273682
+    },
+    {
+      "inicio": 5218.64,
+      "fin": 5222.64,
+      "texto": "Si quieres hacerlo ahora, porque a mí es nivel 3 y...",
+      "avg_logprob": -0.554860902312618,
+      "no_speech_prob": 0.5253088474273682
+    },
+    {
+      "inicio": 5222.64,
+      "fin": 5223.64,
+      "texto": "Soy complicada.",
+      "avg_logprob": -0.554860902312618,
+      "no_speech_prob": 0.5253088474273682
+    },
+    {
+      "inicio": 5223.64,
+      "fin": 5224.64,
+      "texto": "No, si me quieres, me quiero.",
+      "avg_logprob": -0.554860902312618,
+      "no_speech_prob": 0.5253088474273682
+    },
+    {
+      "inicio": 5224.64,
+      "fin": 5225.64,
+      "texto": "¿Tú pidás el?",
+      "avg_logprob": -0.554860902312618,
+      "no_speech_prob": 0.5253088474273682
+    },
+    {
+      "inicio": 5225.64,
+      "fin": 5226.64,
+      "texto": "Eh...",
+      "avg_logprob": -0.554860902312618,
+      "no_speech_prob": 0.5253088474273682
+    },
+    {
+      "inicio": 5226.64,
+      "fin": 5228.64,
+      "texto": "Le decís el nombre.",
+      "avg_logprob": -0.554860902312618,
+      "no_speech_prob": 0.5253088474273682
+    },
+    {
+      "inicio": 5228.64,
+      "fin": 5229.64,
+      "texto": "Y listo.",
+      "avg_logprob": -0.554860902312618,
+      "no_speech_prob": 0.5253088474273682
+    },
+    {
+      "inicio": 5229.64,
+      "fin": 5231.64,
+      "texto": "Bueno, de moñaca.",
+      "avg_logprob": -0.554860902312618,
+      "no_speech_prob": 0.5253088474273682
+    },
+    {
+      "inicio": 5231.64,
+      "fin": 5232.64,
+      "texto": "Bueno, de moñaco.",
+      "avg_logprob": -0.554860902312618,
+      "no_speech_prob": 0.5253088474273682
+    },
+    {
+      "inicio": 5232.64,
+      "fin": 5233.64,
+      "texto": "Pato de moñaco.",
+      "avg_logprob": -0.554860902312618,
+      "no_speech_prob": 0.5253088474273682
+    },
+    {
+      "inicio": 5233.64,
+      "fin": 5234.64,
+      "texto": "Vaisito a hacer...",
+      "avg_logprob": -0.554860902312618,
+      "no_speech_prob": 0.5253088474273682
+    },
+    {
+      "inicio": 5234.64,
+      "fin": 5236.64,
+      "texto": "Pato de moñaco, ya fue.",
+      "avg_logprob": -0.554860902312618,
+      "no_speech_prob": 0.5253088474273682
+    },
+    {
+      "inicio": 5236.64,
+      "fin": 5241.1,
+      "texto": "Lo estoy leyendo.",
+      "avg_logprob": -0.554860902312618,
+      "no_speech_prob": 0.5253088474273682
+    },
+    {
+      "inicio": 5241.1,
+      "fin": 5244.34,
+      "texto": "Pero esta muy interesante, tener hechizas ya preparados",
+      "avg_logprob": -0.5577160542405496,
+      "no_speech_prob": 0.34819817543029785
+    },
+    {
+      "inicio": 5244.34,
+      "fin": 5245.34,
+      "texto": "A ver, salme, suba la vida",
+      "avg_logprob": -0.5577160542405496,
+      "no_speech_prob": 0.34819817543029785
+    },
+    {
+      "inicio": 5245.34,
+      "fin": 5249.34,
+      "texto": "Eh, consulta, siempre hemos habido con esto",
+      "avg_logprob": -0.5577160542405496,
+      "no_speech_prob": 0.34819817543029785
+    },
+    {
+      "inicio": 5249.34,
+      "fin": 5250.34,
+      "texto": "Vale",
+      "avg_logprob": -0.5577160542405496,
+      "no_speech_prob": 0.34819817543029785
+    },
+    {
+      "inicio": 5250.34,
+      "fin": 5254.34,
+      "texto": "Y así me cambié la vida, ya soy el nivel 4",
+      "avg_logprob": -0.5577160542405496,
+      "no_speech_prob": 0.34819817543029785
+    },
+    {
+      "inicio": 5254.34,
+      "fin": 5255.34,
+      "texto": "Qué próximo",
+      "avg_logprob": -0.5577160542405496,
+      "no_speech_prob": 0.34819817543029785
+    },
+    {
+      "inicio": 5255.34,
+      "fin": 5256.34,
+      "texto": "7",
+      "avg_logprob": -0.5577160542405496,
+      "no_speech_prob": 0.34819817543029785
+    },
+    {
+      "inicio": 5256.34,
+      "fin": 5257.34,
+      "texto": "Yo a poder a morir, ¿eh?",
+      "avg_logprob": -0.5577160542405496,
+      "no_speech_prob": 0.34819817543029785
+    },
+    {
+      "inicio": 5257.34,
+      "fin": 5258.34,
+      "texto": "No, no, si",
+      "avg_logprob": -0.5577160542405496,
+      "no_speech_prob": 0.34819817543029785
+    },
+    {
+      "inicio": 5258.34,
+      "fin": 5259.34,
+      "texto": "Ah",
+      "avg_logprob": -0.5577160542405496,
+      "no_speech_prob": 0.34819817543029785
+    },
+    {
+      "inicio": 5259.34,
+      "fin": 5265.34,
+      "texto": "Pero para la vida, es un de 10, o sea, hagáis de un de 10",
+      "avg_logprob": -0.5577160542405496,
+      "no_speech_prob": 0.34819817543029785
+    },
+    {
+      "inicio": 5265.34,
+      "fin": 5266.34,
+      "texto": "Eh...",
+      "avg_logprob": -0.5577160542405496,
+      "no_speech_prob": 0.34819817543029785
+    },
+    {
+      "inicio": 5266.34,
+      "fin": 5268.34,
+      "texto": "Si, yo les había dado el máximo",
+      "avg_logprob": -0.5577160542405496,
+      "no_speech_prob": 0.34819817543029785
+    },
+    {
+      "inicio": 5268.34,
+      "fin": 5269.34,
+      "texto": "Si",
+      "avg_logprob": -0.5577160542405496,
+      "no_speech_prob": 0.34819817543029785
+    },
+    {
+      "inicio": 5269.34,
+      "fin": 5272.06,
+      "texto": "El de 10 más constitución.",
+      "avg_logprob": -0.46388025660263865,
+      "no_speech_prob": 0.25421199202537537
+    },
+    {
+      "inicio": 5272.06,
+      "fin": 5274.66,
+      "texto": "Yo tengo un de 8, más de 2.",
+      "avg_logprob": -0.46388025660263865,
+      "no_speech_prob": 0.25421199202537537
+    },
+    {
+      "inicio": 5274.66,
+      "fin": 5277.42,
+      "texto": "Por eso, 2, 12.",
+      "avg_logprob": -0.46388025660263865,
+      "no_speech_prob": 0.25421199202537537
+    },
+    {
+      "inicio": 5277.42,
+      "fin": 5278.86,
+      "texto": "Un de 12.",
+      "avg_logprob": -0.46388025660263865,
+      "no_speech_prob": 0.25421199202537537
+    },
+    {
+      "inicio": 5278.86,
+      "fin": 5281.66,
+      "texto": "Sí, el máximo sumarte.",
+      "avg_logprob": -0.46388025660263865,
+      "no_speech_prob": 0.25421199202537537
+    },
+    {
+      "inicio": 5281.66,
+      "fin": 5283.22,
+      "texto": "Ah, es el máximo.",
+      "avg_logprob": -0.46388025660263865,
+      "no_speech_prob": 0.25421199202537537
+    },
+    {
+      "inicio": 5283.22,
+      "fin": 5291.3,
+      "texto": "Yo le doy el máximo, porque haces y en el lado te sale un nudo con un 2 y te querés matar, son 3 puntos y 12.",
+      "avg_logprob": -0.46388025660263865,
+      "no_speech_prob": 0.25421199202537537
+    },
+    {
+      "inicio": 5291.3,
+      "fin": 5292.58,
+      "texto": "11 más.",
+      "avg_logprob": -0.46388025660263865,
+      "no_speech_prob": 0.25421199202537537
+    },
+    {
+      "inicio": 5292.58,
+      "fin": 5294.38,
+      "texto": "Ah, yo la hice así en todos los antes.",
+      "avg_logprob": -0.46388025660263865,
+      "no_speech_prob": 0.25421199202537537
+    },
+    {
+      "inicio": 5294.38,
+      "fin": 5296.5,
+      "texto": "Pero cuándo es el máximo, cuándo es lo 12?",
+      "avg_logprob": -0.46388025660263865,
+      "no_speech_prob": 0.25421199202537537
+    },
+    {
+      "inicio": 5296.5,
+      "fin": 5297.86,
+      "texto": "Pero no es 8.",
+      "avg_logprob": -0.46388025660263865,
+      "no_speech_prob": 0.25421199202537537
+    },
+    {
+      "inicio": 5297.86,
+      "fin": 5301.26,
+      "texto": "O sea, si te lo quieren girar, es de las dos posiciones.",
+      "avg_logprob": -0.6018364716179764,
+      "no_speech_prob": 0.2483120560646057
+    },
+    {
+      "inicio": 5301.26,
+      "fin": 5303.76,
+      "texto": "¡Ah! Entonces siempre le hice mal.",
+      "avg_logprob": -0.6018364716179764,
+      "no_speech_prob": 0.2483120560646057
+    },
+    {
+      "inicio": 5303.76,
+      "fin": 5305.26,
+      "texto": "¿Por qué?",
+      "avg_logprob": -0.6018364716179764,
+      "no_speech_prob": 0.2483120560646057
+    },
+    {
+      "inicio": 5305.26,
+      "fin": 5310.61,
+      "texto": "Porque yo no la había girado de constitución antes, entonces tendría 28 horas.",
+      "avg_logprob": -0.6018364716179764,
+      "no_speech_prob": 0.2483120560646057
+    },
+    {
+      "inicio": 5310.61,
+      "fin": 5311.61,
+      "texto": "¡Mueve! Bueno...",
+      "avg_logprob": -0.6018364716179764,
+      "no_speech_prob": 0.2483120560646057
+    },
+    {
+      "inicio": 5311.61,
+      "fin": 5313.61,
+      "texto": "¡Muestro nivel 2! ¡Ocho!",
+      "avg_logprob": -0.6018364716179764,
+      "no_speech_prob": 0.2483120560646057
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "fecha_analisis": "2026-12-06",
+  "archivos": [
+    {
+      "archivo": "pensamientos de kvothe-corwin.ogg",
+      "duracion_segundos": 132.153,
+      "audio_procesado_segundos": 132.154,
+      "segmentos": 23,
+      "sha256_fuente": "a6fea082ebc6a481038769d8af507ff29e02f712e83e5b3a67cac7c639791f04",
+      "original_verificado_intacto": true,
+      "desborde_final_marcas_asr_segundos": 0
+    },
+    {
+      "archivo": "sesion ruinas y aldren posterior al combate.ogg",
+      "duracion_segundos": 5313.3665,
+      "audio_procesado_segundos": 5313.354,
+      "segmentos": 1453,
+      "sha256_fuente": "5b055bc7ceb194f1da134b60814a6d548dd3c684391671bebb29e0e686615626",
+      "original_verificado_intacto": true,
+      "desborde_final_marcas_asr_segundos": 0.243
+    }
+  ],
+  "segmentos_totales": 1476,
+  "enlaces_verificados": 24,
+  "ventanas_de_evidencia": 26,
+  "sha256_informe": "4a1f108f0220ee647fe249b81b5db618d856423dbb30320ee24eaeeb1d02eb6a",
+  "canon_activo_modificado": false,
+  "metodo": "Lectura completa de ambas transcripciones locales, cotejo con preparación y canon; no diarización ni reconstrucción ciega de escenas omitidas.",
+  "pendiente": "Notas del autor y asignación exacta de fecha a cada archivo."
+}

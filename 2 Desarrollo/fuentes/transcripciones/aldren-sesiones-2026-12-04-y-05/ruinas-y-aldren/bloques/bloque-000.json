@@ -1,0 +1,573 @@
+{
+  "inicio": 0.0,
+  "fin": 300.0,
+  "segmentos": [
+    {
+      "inicio": 0.0,
+      "fin": 2.0,
+      "texto": "No está tocado.",
+      "avg_logprob": -0.35548492022386685,
+      "no_speech_prob": 0.5118346214294434
+    },
+    {
+      "inicio": 2.0,
+      "fin": 4.0,
+      "texto": "No está tocado.",
+      "avg_logprob": -0.35548492022386685,
+      "no_speech_prob": 0.5118346214294434
+    },
+    {
+      "inicio": 4.0,
+      "fin": 6.0,
+      "texto": "No está tocado.",
+      "avg_logprob": -0.35548492022386685,
+      "no_speech_prob": 0.5118346214294434
+    },
+    {
+      "inicio": 6.0,
+      "fin": 8.0,
+      "texto": "¿Sí?",
+      "avg_logprob": -0.35548492022386685,
+      "no_speech_prob": 0.5118346214294434
+    },
+    {
+      "inicio": 8.0,
+      "fin": 10.0,
+      "texto": "¿Tipo, lo apagas y sigue?",
+      "avg_logprob": -0.35548492022386685,
+      "no_speech_prob": 0.5118346214294434
+    },
+    {
+      "inicio": 10.0,
+      "fin": 12.0,
+      "texto": "Pero escuchá.",
+      "avg_logprob": -0.35548492022386685,
+      "no_speech_prob": 0.5118346214294434
+    },
+    {
+      "inicio": 12.0,
+      "fin": 14.0,
+      "texto": "Porque nosotros juramos",
+      "avg_logprob": -0.35548492022386685,
+      "no_speech_prob": 0.5118346214294434
+    },
+    {
+      "inicio": 14.0,
+      "fin": 16.0,
+      "texto": "porque los juramentos, tipo, si se rompían",
+      "avg_logprob": -0.35548492022386685,
+      "no_speech_prob": 0.5118346214294434
+    },
+    {
+      "inicio": 16.0,
+      "fin": 18.0,
+      "texto": "se destruían las vidas",
+      "avg_logprob": -0.35548492022386685,
+      "no_speech_prob": 0.5118346214294434
+    },
+    {
+      "inicio": 18.0,
+      "fin": 20.0,
+      "texto": "porque la base eran los juramentos",
+      "avg_logprob": -0.35548492022386685,
+      "no_speech_prob": 0.5118346214294434
+    },
+    {
+      "inicio": 20.0,
+      "fin": 22.0,
+      "texto": "y los Aurelianos no fueron",
+      "avg_logprob": -0.35548492022386685,
+      "no_speech_prob": 0.5118346214294434
+    },
+    {
+      "inicio": 22.0,
+      "fin": 24.0,
+      "texto": "aniquilados porque sí.",
+      "avg_logprob": -0.35548492022386685,
+      "no_speech_prob": 0.5118346214294434
+    },
+    {
+      "inicio": 24.0,
+      "fin": 26.0,
+      "texto": "Pero, ¿cómo sabemos que los Aurelianos",
+      "avg_logprob": -0.35548492022386685,
+      "no_speech_prob": 0.5118346214294434
+    },
+    {
+      "inicio": 26.0,
+      "fin": 28.0,
+      "texto": "fueron aniquilados?",
+      "avg_logprob": -0.35548492022386685,
+      "no_speech_prob": 0.5118346214294434
+    },
+    {
+      "inicio": 28.0,
+      "fin": 30.0,
+      "texto": "¿Por qué estas son sus ruinas?",
+      "avg_logprob": -0.4609297995766004,
+      "no_speech_prob": 0.7435174584388733
+    },
+    {
+      "inicio": 31.0,
+      "fin": 34.0,
+      "texto": "Por eso, por eso, es una teoría como vos decís",
+      "avg_logprob": -0.4609297995766004,
+      "no_speech_prob": 0.7435174584388733
+    },
+    {
+      "inicio": 34.0,
+      "fin": 36.0,
+      "texto": "Estos solo son ruinas",
+      "avg_logprob": -0.4609297995766004,
+      "no_speech_prob": 0.7435174584388733
+    },
+    {
+      "inicio": 36.0,
+      "fin": 38.0,
+      "texto": "Tal vez en algún...",
+      "avg_logprob": -0.4609297995766004,
+      "no_speech_prob": 0.7435174584388733
+    },
+    {
+      "inicio": 38.0,
+      "fin": 43.0,
+      "texto": "Puedes ponerte a pensar, esto de los solínenos no fue de cubierto hace tanto tiempo",
+      "avg_logprob": -0.4609297995766004,
+      "no_speech_prob": 0.7435174584388733
+    },
+    {
+      "inicio": 43.0,
+      "fin": 46.0,
+      "texto": "¿Cuánto tendrá de cubierto? La decisión esta...",
+      "avg_logprob": -0.4609297995766004,
+      "no_speech_prob": 0.7435174584388733
+    },
+    {
+      "inicio": 46.0,
+      "fin": 48.0,
+      "texto": "Menos de 200 años",
+      "avg_logprob": -0.4609297995766004,
+      "no_speech_prob": 0.7435174584388733
+    },
+    {
+      "inicio": 48.0,
+      "fin": 50.0,
+      "texto": "¡Andres!",
+      "avg_logprob": -0.4609297995766004,
+      "no_speech_prob": 0.7435174584388733
+    },
+    {
+      "inicio": 50.0,
+      "fin": 52.0,
+      "texto": "¡Andres!",
+      "avg_logprob": -0.4609297995766004,
+      "no_speech_prob": 0.7435174584388733
+    },
+    {
+      "inicio": 52.0,
+      "fin": 57.0,
+      "texto": "Si lo piensan bien, tal vez como en su momento",
+      "avg_logprob": -0.4609297995766004,
+      "no_speech_prob": 0.7435174584388733
+    },
+    {
+      "inicio": 57.0,
+      "fin": 64.8,
+      "texto": "ellos no fueron encontrados porque vemos esto que hay registros de tal vez dos mil años de años",
+      "avg_logprob": -0.37954356871983586,
+      "no_speech_prob": 0.6826939582824707
+    },
+    {
+      "inicio": 64.8,
+      "fin": 75.32,
+      "texto": "de ellos existiendo piensen esto los abrilheamos hasta donde por lo menos tenemos en cuenta",
+      "avg_logprob": -0.37954356871983586,
+      "no_speech_prob": 0.6826939582824707
+    },
+    {
+      "inicio": 75.32,
+      "fin": 85.0,
+      "texto": "son una civilización recientemente descubría no deben tener descubierto más de 300 años por eso",
+      "avg_logprob": -0.37954356871983586,
+      "no_speech_prob": 0.6826939582824707
+    },
+    {
+      "inicio": 85.0,
+      "fin": 93.0,
+      "texto": "Pero pensalo, estos chabones hasta donde tenemos en cuenta, la civilización puede estar construida hasta hace más de 2.000 años tal vez.",
+      "avg_logprob": -0.28458941777547203,
+      "no_speech_prob": 0.4858536422252655
+    },
+    {
+      "inicio": 93.0,
+      "fin": 106.0,
+      "texto": "Si lo pensas bien, nadie en ese periodo de 1.700 años los encontró, tal vez y solo tal vez sigan ahí, solo que todavía no los encontramos.",
+      "avg_logprob": -0.28458941777547203,
+      "no_speech_prob": 0.4858536422252655
+    },
+    {
+      "inicio": 106.0,
+      "fin": 118.0,
+      "texto": "Y en algún momento, si no somos nosotros, en mil años alguien descubrirá ruinas de estos tiempos, sobre tiempos perecederos, y a ver, ¿tenés razón?",
+      "avg_logprob": -0.27682040488278425,
+      "no_speech_prob": 0.5224131345748901
+    },
+    {
+      "inicio": 118.0,
+      "fin": 122.0,
+      "texto": "No sé cuántos lianos y nadie sabía.",
+      "avg_logprob": -0.27682040488278425,
+      "no_speech_prob": 0.5224131345748901
+    },
+    {
+      "inicio": 122.0,
+      "fin": 125.0,
+      "texto": "¿Se acuerdan lo que dijo Carac? ¿Se acuerdan lo que dijo Carac?",
+      "avg_logprob": -0.27682040488278425,
+      "no_speech_prob": 0.5224131345748901
+    },
+    {
+      "inicio": 125.0,
+      "fin": 127.0,
+      "texto": "Escuchen, escuchen, escuchen. ¿Se acuerdan lo que dijo Carac?",
+      "avg_logprob": -0.27682040488278425,
+      "no_speech_prob": 0.5224131345748901
+    },
+    {
+      "inicio": 127.0,
+      "fin": 134.0,
+      "texto": "Me dijo, Che, vayan y descubran por qué la piedra, si están poderosa, porque fue escondida.",
+      "avg_logprob": -0.27682040488278425,
+      "no_speech_prob": 0.5224131345748901
+    },
+    {
+      "inicio": 134.0,
+      "fin": 140.7,
+      "texto": "Y si realmente los aurelianos se escondieron, igual oscurel...",
+      "avg_logprob": -0.4612732868302952,
+      "no_speech_prob": 0.32551589608192444
+    },
+    {
+      "inicio": 140.7,
+      "fin": 142.2,
+      "texto": "Ahí estás, pensando en lo mismo.",
+      "avg_logprob": -0.4612732868302952,
+      "no_speech_prob": 0.32551589608192444
+    },
+    {
+      "inicio": 142.2,
+      "fin": 146.8,
+      "texto": "Oco, porque el golen se autoidentificó como aureliano.",
+      "avg_logprob": -0.4612732868302952,
+      "no_speech_prob": 0.32551589608192444
+    },
+    {
+      "inicio": 146.8,
+      "fin": 149.7,
+      "texto": "Bué, autoidentificoteria.",
+      "avg_logprob": -0.4612732868302952,
+      "no_speech_prob": 0.32551589608192444
+    },
+    {
+      "inicio": 149.7,
+      "fin": 153.3,
+      "texto": "Para mí, va con la mano como dice Co.",
+      "avg_logprob": -0.4612732868302952,
+      "no_speech_prob": 0.32551589608192444
+    },
+    {
+      "inicio": 153.3,
+      "fin": 155.4,
+      "texto": "Si, identificó como aureliano, sí.",
+      "avg_logprob": -0.4612732868302952,
+      "no_speech_prob": 0.32551589608192444
+    },
+    {
+      "inicio": 155.4,
+      "fin": 157.8,
+      "texto": "Yo me puedo identificar aureliano.",
+      "avg_logprob": -0.4612732868302952,
+      "no_speech_prob": 0.32551589608192444
+    },
+    {
+      "inicio": 157.8,
+      "fin": 160.2,
+      "texto": "Yo me puedo identificar aureliano.",
+      "avg_logprob": -0.4612732868302952,
+      "no_speech_prob": 0.32551589608192444
+    },
+    {
+      "inicio": 160.2,
+      "fin": 163.1,
+      "texto": "Sí, pero los aurelianos ya no están.",
+      "avg_logprob": -0.4612732868302952,
+      "no_speech_prob": 0.32551589608192444
+    },
+    {
+      "inicio": 163.1,
+      "fin": 167.46,
+      "texto": "El único aureliano que nosotros conocemos es el Golem.",
+      "avg_logprob": -0.5541565851731733,
+      "no_speech_prob": 0.39579540491104126
+    },
+    {
+      "inicio": 167.46,
+      "fin": 168.86,
+      "texto": "Pago, si le preguntamos.",
+      "avg_logprob": -0.5541565851731733,
+      "no_speech_prob": 0.39579540491104126
+    },
+    {
+      "inicio": 168.86,
+      "fin": 170.06,
+      "texto": "Pero igual le no va a decir nada.",
+      "avg_logprob": -0.5541565851731733,
+      "no_speech_prob": 0.39579540491104126
+    },
+    {
+      "inicio": 170.06,
+      "fin": 171.22,
+      "texto": "Volver ahí no es partir.",
+      "avg_logprob": -0.5541565851731733,
+      "no_speech_prob": 0.39579540491104126
+    },
+    {
+      "inicio": 171.22,
+      "fin": 172.62,
+      "texto": "Ah, la palancita.",
+      "avg_logprob": -0.5541565851731733,
+      "no_speech_prob": 0.39579540491104126
+    },
+    {
+      "inicio": 172.62,
+      "fin": 174.7,
+      "texto": "A ver, para, es fortible, pero se puede murir.",
+      "avg_logprob": -0.5541565851731733,
+      "no_speech_prob": 0.39579540491104126
+    },
+    {
+      "inicio": 174.7,
+      "fin": 179.06,
+      "texto": "No es partir, no es estar en las notas o al ver.",
+      "avg_logprob": -0.5541565851731733,
+      "no_speech_prob": 0.39579540491104126
+    },
+    {
+      "inicio": 179.06,
+      "fin": 180.7,
+      "texto": "Gracias, vos sos de mi cabeza.",
+      "avg_logprob": -0.5541565851731733,
+      "no_speech_prob": 0.39579540491104126
+    },
+    {
+      "inicio": 180.7,
+      "fin": 181.86,
+      "texto": "¿Por qué estás en el reino yo?",
+      "avg_logprob": -0.5541565851731733,
+      "no_speech_prob": 0.39579540491104126
+    },
+    {
+      "inicio": 181.86,
+      "fin": 182.58,
+      "texto": "No.",
+      "avg_logprob": -0.5541565851731733,
+      "no_speech_prob": 0.39579540491104126
+    },
+    {
+      "inicio": 182.58,
+      "fin": 183.3,
+      "texto": "Oítele a ver.",
+      "avg_logprob": -0.5541565851731733,
+      "no_speech_prob": 0.39579540491104126
+    },
+    {
+      "inicio": 183.3,
+      "fin": 185.1,
+      "texto": "No te gustan los precipicios.",
+      "avg_logprob": -0.5541565851731733,
+      "no_speech_prob": 0.39579540491104126
+    },
+    {
+      "inicio": 185.1,
+      "fin": 186.9,
+      "texto": "No te gustan los precipicios.",
+      "avg_logprob": -0.5541565851731733,
+      "no_speech_prob": 0.39579540491104126
+    },
+    {
+      "inicio": 186.9,
+      "fin": 191.38,
+      "texto": "Entonces, o para mí, los aurelianos rompieron los",
+      "avg_logprob": -0.5541565851731733,
+      "no_speech_prob": 0.39579540491104126
+    },
+    {
+      "inicio": 191.38,
+      "fin": 197.7,
+      "texto": "juramento y los pocos que quedaron hicieron otros juramentos con el golem que eran como",
+      "avg_logprob": -0.3004618199623149,
+      "no_speech_prob": 0.6829273700714111
+    },
+    {
+      "inicio": 197.7,
+      "fin": 204.4,
+      "texto": "su única herramienta y porque hay hablar del libro este de astros que también se fueron",
+      "avg_logprob": -0.3004618199623149,
+      "no_speech_prob": 0.6829273700714111
+    },
+    {
+      "inicio": 204.4,
+      "fin": 209.76,
+      "texto": "rompiendo porque ellos cometen el error de estudiar a la luna con un cuerpo celeste en",
+      "avg_logprob": -0.3004618199623149,
+      "no_speech_prob": 0.6829273700714111
+    },
+    {
+      "inicio": 209.76,
+      "fin": 217.4,
+      "texto": "vez de como algo más como dice con un cronómetro tal vez ellos estaban en su interior de",
+      "avg_logprob": -0.3004618199623149,
+      "no_speech_prob": 0.6829273700714111
+    },
+    {
+      "inicio": 217.4,
+      "fin": 224.32,
+      "texto": "civilizaciones estaban rompiendo sus juramentos, como corrupción, como maldad, entonces eso",
+      "avg_logprob": -0.48196925604638974,
+      "no_speech_prob": 0.5571910738945007
+    },
+    {
+      "inicio": 224.32,
+      "fin": 225.96,
+      "texto": "hizo que la ciudad se destruyase.",
+      "avg_logprob": -0.48196925604638974,
+      "no_speech_prob": 0.5571910738945007
+    },
+    {
+      "inicio": 225.96,
+      "fin": 231.24,
+      "texto": "Si en realidad lo que destruyó en la ciudad fueron cristales, también eso me refiero, los",
+      "avg_logprob": -0.48196925604638974,
+      "no_speech_prob": 0.5571910738945007
+    },
+    {
+      "inicio": 231.24,
+      "fin": 233.24,
+      "texto": "cristales destruyó en la ciudad.",
+      "avg_logprob": -0.48196925604638974,
+      "no_speech_prob": 0.5571910738945007
+    },
+    {
+      "inicio": 233.24,
+      "fin": 238.84,
+      "texto": "Ahora, piénsalo así, tomando lo que dijo Elian, que cristales, los cristales razones,",
+      "avg_logprob": -0.48196925604638974,
+      "no_speech_prob": 0.5571910738945007
+    },
+    {
+      "inicio": 238.84,
+      "fin": 239.84,
+      "texto": "de la Argentina.",
+      "avg_logprob": -0.48196925604638974,
+      "no_speech_prob": 0.5571910738945007
+    },
+    {
+      "inicio": 239.84,
+      "fin": 243.16,
+      "texto": "Que la ciudad romana se explotó en la Argentina.",
+      "avg_logprob": -0.48196925604638974,
+      "no_speech_prob": 0.5571910738945007
+    },
+    {
+      "inicio": 243.16,
+      "fin": 250.16,
+      "texto": "Por eso, pensadlo, estos chavones estaban, por lo menos el gole que conocimos, estaba",
+      "avg_logprob": -0.2776163932012052,
+      "no_speech_prob": 0.5707955956459045
+    },
+    {
+      "inicio": 250.16,
+      "fin": 256.28,
+      "texto": "protegiendo el cristal, o sea que el cristal, ante todo además de ser poderoso, además",
+      "avg_logprob": -0.2776163932012052,
+      "no_speech_prob": 0.5707955956459045
+    },
+    {
+      "inicio": 256.28,
+      "fin": 264.36,
+      "texto": "de ser poderoso y beneficioso, puede serlo de la manera negativa, lo que significa que",
+      "avg_logprob": -0.2776163932012052,
+      "no_speech_prob": 0.5707955956459045
+    },
+    {
+      "inicio": 264.36,
+      "fin": 272.08,
+      "texto": "tal vez en su momento los aurillanos explotaron tanto este mineral que empezó a fragmentar",
+      "avg_logprob": -0.2776163932012052,
+      "no_speech_prob": 0.5707955956459045
+    },
+    {
+      "inicio": 272.08,
+      "fin": 277.68,
+      "texto": "la luna, o sea, empezó a que la luna en vez de ser un cuerpo celeste funcionara como testigo",
+      "avg_logprob": -0.24552348082604475,
+      "no_speech_prob": 0.7226101160049438
+    },
+    {
+      "inicio": 277.68,
+      "fin": 281.36,
+      "texto": "lo que empezó a funcionar como un cronómetro del final de la civilización.",
+      "avg_logprob": -0.24552348082604475,
+      "no_speech_prob": 0.7226101160049438
+    },
+    {
+      "inicio": 281.36,
+      "fin": 283.64,
+      "texto": "Sí, fue cuando rompieron los juramentos.",
+      "avg_logprob": -0.24552348082604475,
+      "no_speech_prob": 0.7226101160049438
+    },
+    {
+      "inicio": 283.64,
+      "fin": 284.64,
+      "texto": "Exacto.",
+      "avg_logprob": -0.24552348082604475,
+      "no_speech_prob": 0.7226101160049438
+    },
+    {
+      "inicio": 284.64,
+      "fin": 288.68,
+      "texto": "O sea, que la explotación del mineral lleva al romper los juramentos lo que lleva a",
+      "avg_logprob": -0.24552348082604475,
+      "no_speech_prob": 0.7226101160049438
+    },
+    {
+      "inicio": 288.68,
+      "fin": 293.12,
+      "texto": "que la luna que sirva como un testigo termine siendo un cronómetro de la catástrofe",
+      "avg_logprob": -0.24552348082604475,
+      "no_speech_prob": 0.7226101160049438
+    },
+    {
+      "inicio": 293.12,
+      "fin": 295.96,
+      "texto": "que tiene fin y acaba con una civilización.",
+      "avg_logprob": -0.24552348082604475,
+      "no_speech_prob": 0.7226101160049438
+    },
+    {
+      "inicio": 295.96,
+      "fin": 299.64,
+      "texto": "Y justamente por eso están protegiendo el cristal.",
+      "avg_logprob": -0.24552348082604475,
+      "no_speech_prob": 0.7226101160049438
+    },
+    {
+      "inicio": 299.64,
+      "fin": 301.64,
+      "texto": "¡Suscríbete!",
+      "avg_logprob": -0.7854188740253448,
+      "no_speech_prob": 0.6142250895500183
+    }
+  ]
+}

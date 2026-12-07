@@ -1,0 +1,454 @@
+{
+  "inicio": 2400.0,
+  "fin": 2700.0,
+  "segmentos": [
+    {
+      "inicio": 2400.0,
+      "fin": 2407.0,
+      "texto": "Que como los descendientes que dejo en que vos te conocimiento, después no.",
+      "avg_logprob": -0.49589977369588967,
+      "no_speech_prob": 0.4596386253833771
+    },
+    {
+      "inicio": 2407.0,
+      "fin": 2417.0,
+      "texto": "Pero si alguien sabe de ese saber o algo, bueno, eso es siempre. Es más que al armante.",
+      "avg_logprob": -0.49589977369588967,
+      "no_speech_prob": 0.4596386253833771
+    },
+    {
+      "inicio": 2417.0,
+      "fin": 2428.68,
+      "texto": "Hay que averiguar por qué, o qué es lo que está pasando con todo esto.",
+      "avg_logprob": -0.49589977369588967,
+      "no_speech_prob": 0.4596386253833771
+    },
+    {
+      "inicio": 2428.68,
+      "fin": 2435.68,
+      "texto": "Tendría hacer una nueva pista, una nueva cosa que podrías decir, chicos, vayan por aquí.",
+      "avg_logprob": -0.4163903585738606,
+      "no_speech_prob": 0.531274139881134
+    },
+    {
+      "inicio": 2435.68,
+      "fin": 2437.68,
+      "texto": "Que controlen la orden de los biletecarios.",
+      "avg_logprob": -0.4163903585738606,
+      "no_speech_prob": 0.531274139881134
+    },
+    {
+      "inicio": 2439.68,
+      "fin": 2442.68,
+      "texto": "Saberías por dónde empezar a buscar algo.",
+      "avg_logprob": -0.4163903585738606,
+      "no_speech_prob": 0.531274139881134
+    },
+    {
+      "inicio": 2443.68,
+      "fin": 2444.68,
+      "texto": "Pistas.",
+      "avg_logprob": -0.4163903585738606,
+      "no_speech_prob": 0.531274139881134
+    },
+    {
+      "inicio": 2446.68,
+      "fin": 2447.68,
+      "texto": "La verdad que no.",
+      "avg_logprob": -0.4163903585738606,
+      "no_speech_prob": 0.531274139881134
+    },
+    {
+      "inicio": 2451.08,
+      "fin": 2452.08,
+      "texto": "Nada.",
+      "avg_logprob": -0.4163903585738606,
+      "no_speech_prob": 0.531274139881134
+    },
+    {
+      "inicio": 2452.08,
+      "fin": 2456.08,
+      "texto": "Y si están intentando reconstruir la orden de los biletecarios, los que nos atacaron de bosque.",
+      "avg_logprob": -0.4163903585738606,
+      "no_speech_prob": 0.531274139881134
+    },
+    {
+      "inicio": 2457.08,
+      "fin": 2458.08,
+      "texto": "Y podrían no atacar ya.",
+      "avg_logprob": -0.4163903585738606,
+      "no_speech_prob": 0.531274139881134
+    },
+    {
+      "inicio": 2458.08,
+      "fin": 2472.08,
+      "texto": "Bueno, podría llegar a ser, y ya con el mismo nombre, pero en cierto día de relación con la luna y con el cristal y con algún conocimiento que no es bueno le salga.",
+      "avg_logprob": -0.4379217993645441,
+      "no_speech_prob": 0.2441510260105133
+    },
+    {
+      "inicio": 2472.08,
+      "fin": 2479.06,
+      "texto": "Podría ser una buena suposición, no sería algo para descartar.",
+      "avg_logprob": -0.4379217993645441,
+      "no_speech_prob": 0.2441510260105133
+    },
+    {
+      "inicio": 2479.06,
+      "fin": 2485.06,
+      "texto": "Pero bueno, contestando la primera pregunta que hicieron sobre cuanto a la orden,",
+      "avg_logprob": -0.4379217993645441,
+      "no_speech_prob": 0.2441510260105133
+    },
+    {
+      "inicio": 2485.06,
+      "fin": 2493.06,
+      "texto": "Este era una institución antigua dedicada al conocimiento, no era de gremio actual y de bibliotecarios,",
+      "avg_logprob": -0.319776102720973,
+      "no_speech_prob": 0.6284332275390625
+    },
+    {
+      "inicio": 2493.06,
+      "fin": 2502.06,
+      "texto": "y no tiene nada que ver con el gremio de bibliotecarios romanados, aunque comporta un parte del nombre y la vocación por el saber.",
+      "avg_logprob": -0.319776102720973,
+      "no_speech_prob": 0.6284332275390625
+    },
+    {
+      "inicio": 2502.06,
+      "fin": 2506.06,
+      "texto": "La orden terminó destruida en el año 100 de Romanas.",
+      "avg_logprob": -0.319776102720973,
+      "no_speech_prob": 0.6284332275390625
+    },
+    {
+      "inicio": 2506.06,
+      "fin": 2512.06,
+      "texto": "Es decir, que a Morval, al tiempo que ustedes me contaron, que fue hace un año atrás,",
+      "avg_logprob": -0.40731262213715885,
+      "no_speech_prob": 0.4321853816509247
+    },
+    {
+      "inicio": 2512.06,
+      "fin": 2518.06,
+      "texto": "que entendí bien, llegaba más de 300 años como lich.",
+      "avg_logprob": -0.40731262213715885,
+      "no_speech_prob": 0.4321853816509247
+    },
+    {
+      "inicio": 2518.06,
+      "fin": 2523.94,
+      "texto": "Pregunta, ¿Quién era el líder de esta orden?",
+      "avg_logprob": -0.40731262213715885,
+      "no_speech_prob": 0.4321853816509247
+    },
+    {
+      "inicio": 2523.94,
+      "fin": 2526.94,
+      "texto": "Para hacer el roman al que fue, ¿pro?",
+      "avg_logprob": -0.40731262213715885,
+      "no_speech_prob": 0.4321853816509247
+    },
+    {
+      "inicio": 2526.94,
+      "fin": 2528.94,
+      "texto": "La orden milotecarias.",
+      "avg_logprob": -0.40731262213715885,
+      "no_speech_prob": 0.4321853816509247
+    },
+    {
+      "inicio": 2528.94,
+      "fin": 2530.94,
+      "texto": "Pero cuando se destruyó.",
+      "avg_logprob": -0.40731262213715885,
+      "no_speech_prob": 0.4321853816509247
+    },
+    {
+      "inicio": 2530.94,
+      "fin": 2533.94,
+      "texto": "Morval la destruyó en el año 100 de roman.",
+      "avg_logprob": -0.40731262213715885,
+      "no_speech_prob": 0.4321853816509247
+    },
+    {
+      "inicio": 2533.94,
+      "fin": 2540.94,
+      "texto": "No sé quién era el líder, después de dos. Eso lo pueden averiguar de ropa seguramente.",
+      "avg_logprob": -0.5010202863942022,
+      "no_speech_prob": 0.4620712101459503
+    },
+    {
+      "inicio": 2540.94,
+      "fin": 2542.94,
+      "texto": "¿Eso no sabe que siga vivo?",
+      "avg_logprob": -0.5010202863942022,
+      "no_speech_prob": 0.4620712101459503
+    },
+    {
+      "inicio": 2542.94,
+      "fin": 2545.94,
+      "texto": "No, artículo en maradón.",
+      "avg_logprob": -0.5010202863942022,
+      "no_speech_prob": 0.4620712101459503
+    },
+    {
+      "inicio": 2545.94,
+      "fin": 2547.94,
+      "texto": "¿Sigue el líder?",
+      "avg_logprob": -0.5010202863942022,
+      "no_speech_prob": 0.4620712101459503
+    },
+    {
+      "inicio": 2547.94,
+      "fin": 2549.94,
+      "texto": "Historia...",
+      "avg_logprob": -0.5010202863942022,
+      "no_speech_prob": 0.4620712101459503
+    },
+    {
+      "inicio": 2549.94,
+      "fin": 2553.94,
+      "texto": "¿Cómo Morbat lo mató siendo no más fuerte?",
+      "avg_logprob": -0.5010202863942022,
+      "no_speech_prob": 0.4620712101459503
+    },
+    {
+      "inicio": 2553.94,
+      "fin": 2554.94,
+      "texto": "Era el lich.",
+      "avg_logprob": -0.5010202863942022,
+      "no_speech_prob": 0.4620712101459503
+    },
+    {
+      "inicio": 2554.94,
+      "fin": 2557.94,
+      "texto": "Era un lich. Era un saludo poderoso.",
+      "avg_logprob": -0.5010202863942022,
+      "no_speech_prob": 0.4620712101459503
+    },
+    {
+      "inicio": 2557.94,
+      "fin": 2559.94,
+      "texto": "Morbat era un mago.",
+      "avg_logprob": -0.5010202863942022,
+      "no_speech_prob": 0.4620712101459503
+    },
+    {
+      "inicio": 2559.94,
+      "fin": 2562.94,
+      "texto": "Tenía mucho conocimiento.",
+      "avg_logprob": -0.5010202863942022,
+      "no_speech_prob": 0.4620712101459503
+    },
+    {
+      "inicio": 2562.94,
+      "fin": 2570.02,
+      "texto": "pasó años estudiando más de 20 años estudiando cosas que sus padres no",
+      "avg_logprob": -0.4361112935073448,
+      "no_speech_prob": 0.6382326483726501
+    },
+    {
+      "inicio": 2570.02,
+      "fin": 2578.56,
+      "texto": "entendieron y él sí entonces evidentemente él perdió muchas cosas por la",
+      "avg_logprob": -0.4361112935073448,
+      "no_speech_prob": 0.6382326483726501
+    },
+    {
+      "inicio": 2578.56,
+      "fin": 2584.22,
+      "texto": "decisión de tomó",
+      "avg_logprob": -0.4361112935073448,
+      "no_speech_prob": 0.6382326483726501
+    },
+    {
+      "inicio": 2584.22,
+      "fin": 2592.14,
+      "texto": "lo supongo yo voy a imaginar que debemos quizás mucho de la paz que tenemos",
+      "avg_logprob": -0.4361112935073448,
+      "no_speech_prob": 0.6382326483726501
+    },
+    {
+      "inicio": 2592.14,
+      "fin": 2600.14,
+      "texto": "ahora a esa decisión que él tomó, o sea el cristal, lo hizo todo por este cristal?",
+      "avg_logprob": -0.384480239034773,
+      "no_speech_prob": 0.7337344288825989
+    },
+    {
+      "inicio": 2600.14,
+      "fin": 2608.14,
+      "texto": "No sabes, no sabemos en realidad, lo hizo para protegerle un conocimiento al que no era bueno que salga la luz.",
+      "avg_logprob": -0.384480239034773,
+      "no_speech_prob": 0.7337344288825989
+    },
+    {
+      "inicio": 2608.14,
+      "fin": 2615.02,
+      "texto": "¿Por qué no se van a librar patas? ¿Por qué no se van a matar?",
+      "avg_logprob": -0.384480239034773,
+      "no_speech_prob": 0.7337344288825989
+    },
+    {
+      "inicio": 2615.02,
+      "fin": 2623.02,
+      "texto": "Así que esto pasó, la orden fue destruida en el año 100, así que esto pasó hace 300 cipicos de años atrás.",
+      "avg_logprob": -0.384480239034773,
+      "no_speech_prob": 0.7337344288825989
+    },
+    {
+      "inicio": 2623.02,
+      "fin": 2633.73,
+      "texto": "Y, evidentemente, bueno, Borbat, al liberar a ustedes y al destruir esos libros,",
+      "avg_logprob": -0.5017688399867007,
+      "no_speech_prob": 0.49862927198410034
+    },
+    {
+      "inicio": 2633.73,
+      "fin": 2646.73,
+      "texto": "por lo menos su ciclo, su importancia en estas cosas, aparentemente quedaron sueltas, por lo menos su parte terminada,",
+      "avg_logprob": -0.5017688399867007,
+      "no_speech_prob": 0.49862927198410034
+    },
+    {
+      "inicio": 2646.73,
+      "fin": 2660.65,
+      "texto": "su eterna vigilancia, por decirlo de una manera.",
+      "avg_logprob": -0.5017688399867007,
+      "no_speech_prob": 0.49862927198410034
+    },
+    {
+      "inicio": 2660.65,
+      "fin": 2663.85,
+      "texto": "O sea que ahora es otro al que veis, ¿no?",
+      "avg_logprob": -0.6473736010099712,
+      "no_speech_prob": 0.3300097584724426
+    },
+    {
+      "inicio": 2663.85,
+      "fin": 2664.85,
+      "texto": "Mi sim.",
+      "avg_logprob": -0.6473736010099712,
+      "no_speech_prob": 0.3300097584724426
+    },
+    {
+      "inicio": 2664.85,
+      "fin": 2665.65,
+      "texto": "A ver.",
+      "avg_logprob": -0.6473736010099712,
+      "no_speech_prob": 0.3300097584724426
+    },
+    {
+      "inicio": 2665.65,
+      "fin": 2667.45,
+      "texto": "Somos la última línea que pensé.",
+      "avg_logprob": -0.6473736010099712,
+      "no_speech_prob": 0.3300097584724426
+    },
+    {
+      "inicio": 2667.45,
+      "fin": 2670.39,
+      "texto": "Ah, qué linda.",
+      "avg_logprob": -0.6473736010099712,
+      "no_speech_prob": 0.3300097584724426
+    },
+    {
+      "inicio": 2670.39,
+      "fin": 2673.59,
+      "texto": "Bueno, eh, siguiendo.",
+      "avg_logprob": -0.6473736010099712,
+      "no_speech_prob": 0.3300097584724426
+    },
+    {
+      "inicio": 2673.59,
+      "fin": 2675.09,
+      "texto": "Bueno, la línea geogandológica.",
+      "avg_logprob": -0.6473736010099712,
+      "no_speech_prob": 0.3300097584724426
+    },
+    {
+      "inicio": 2675.09,
+      "fin": 2679.49,
+      "texto": "¿Qué sabe sobre el héroe del quinto curaventa?",
+      "avg_logprob": -0.6473736010099712,
+      "no_speech_prob": 0.3300097584724426
+    },
+    {
+      "inicio": 2679.49,
+      "fin": 2681.39,
+      "texto": "¿A qué sabe?",
+      "avg_logprob": -0.6473736010099712,
+      "no_speech_prob": 0.3300097584724426
+    },
+    {
+      "inicio": 2681.39,
+      "fin": 2682.39,
+      "texto": "Prácticamente.",
+      "avg_logprob": -0.6473736010099712,
+      "no_speech_prob": 0.3300097584724426
+    },
+    {
+      "inicio": 2682.39,
+      "fin": 2683.49,
+      "texto": "Somos otros.",
+      "avg_logprob": -0.6473736010099712,
+      "no_speech_prob": 0.3300097584724426
+    },
+    {
+      "inicio": 2683.49,
+      "fin": 2685.29,
+      "texto": "Es que, bueno...",
+      "avg_logprob": -0.6473736010099712,
+      "no_speech_prob": 0.3300097584724426
+    },
+    {
+      "inicio": 2685.29,
+      "fin": 2686.49,
+      "texto": "Mira ahí, capo.",
+      "avg_logprob": -0.6473736010099712,
+      "no_speech_prob": 0.3300097584724426
+    },
+    {
+      "inicio": 2686.49,
+      "fin": 2689.79,
+      "texto": "Cuatro calles, uno de los cuerdas.",
+      "avg_logprob": -0.6473736010099712,
+      "no_speech_prob": 0.3300097584724426
+    },
+    {
+      "inicio": 2689.79,
+      "fin": 2691.79,
+      "texto": "Bueno, vamos a hacer el que te acuerda de ver más.",
+      "avg_logprob": -0.7055258530836839,
+      "no_speech_prob": 0.12923432886600494
+    },
+    {
+      "inicio": 2691.79,
+      "fin": 2693.29,
+      "texto": "Eso me ha decidido.",
+      "avg_logprob": -0.7055258530836839,
+      "no_speech_prob": 0.12923432886600494
+    },
+    {
+      "inicio": 2693.29,
+      "fin": 2694.29,
+      "texto": "Si, es el que te acuerda de ver más.",
+      "avg_logprob": -0.7055258530836839,
+      "no_speech_prob": 0.12923432886600494
+    },
+    {
+      "inicio": 2694.29,
+      "fin": 2697.29,
+      "texto": "¿Puedo transformarme en esta... no sé?",
+      "avg_logprob": -0.7055258530836839,
+      "no_speech_prob": 0.12923432886600494
+    },
+    {
+      "inicio": 2697.29,
+      "fin": 2699.79,
+      "texto": "Si, puedo transformarme en una...",
+      "avg_logprob": -0.7055258530836839,
+      "no_speech_prob": 0.12923432886600494
+    }
+  ]
+}

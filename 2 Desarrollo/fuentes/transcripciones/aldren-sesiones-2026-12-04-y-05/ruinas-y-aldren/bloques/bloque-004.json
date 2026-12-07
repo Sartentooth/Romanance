@@ -1,0 +1,426 @@
+{
+  "inicio": 1200.0,
+  "fin": 1500.0,
+  "segmentos": [
+    {
+      "inicio": 1200.0,
+      "fin": 1206.0,
+      "texto": "Tenía Prosperidad. Por eso nos tratábamos de curirizando sobre los juramentos y qué pasaba.",
+      "avg_logprob": -0.4167388820877442,
+      "no_speech_prob": 0.5884599685668945
+    },
+    {
+      "inicio": 1207.0,
+      "fin": 1214.0,
+      "texto": "Bueno, mi compañero Cobb se acercó también al cristal y lo que vio fue una visión.",
+      "avg_logprob": -0.4167388820877442,
+      "no_speech_prob": 0.5884599685668945
+    },
+    {
+      "inicio": 1215.0,
+      "fin": 1217.0,
+      "texto": "¿No se lo vieron todos?",
+      "avg_logprob": -0.4167388820877442,
+      "no_speech_prob": 0.5884599685668945
+    },
+    {
+      "inicio": 1217.0,
+      "fin": 1221.0,
+      "texto": "Sí, pero lo jugó en el cristal, lo vimos en el cristal.",
+      "avg_logprob": -0.4167388820877442,
+      "no_speech_prob": 0.5884599685668945
+    },
+    {
+      "inicio": 1221.0,
+      "fin": 1224.0,
+      "texto": "Sí, pero eso fue después de que hicieron ustedes el juramento.",
+      "avg_logprob": -0.4167388820877442,
+      "no_speech_prob": 0.5884599685668945
+    },
+    {
+      "inicio": 1224.0,
+      "fin": 1232.96,
+      "texto": "Nosotros juramos guardar los juramentos y algo que yo tengo una duda que tal vez vos sabrás",
+      "avg_logprob": -0.33330570567737927,
+      "no_speech_prob": 0.6611368060112
+    },
+    {
+      "inicio": 1232.96,
+      "fin": 1240.96,
+      "texto": "que en una de las tumbas habían cinco tumbas cuatro estarán selladas una abierta y esa abierta",
+      "avg_logprob": -0.33330570567737927,
+      "no_speech_prob": 0.6611368060112
+    },
+    {
+      "inicio": 1240.96,
+      "fin": 1247.32,
+      "texto": "esperaba el heredón no sé si vos sabes qué intuye o algo anotate esa pregunta",
+      "avg_logprob": -0.33330570567737927,
+      "no_speech_prob": 0.6611368060112
+    },
+    {
+      "inicio": 1247.32,
+      "fin": 1255.8,
+      "texto": "Bueno, nosotros juramos proteger estos juramentos y perseverarlos, hasta el día de hoy los",
+      "avg_logprob": -0.40450091163317364,
+      "no_speech_prob": 0.6621634364128113
+    },
+    {
+      "inicio": 1255.8,
+      "fin": 1261.48,
+      "texto": "nos hicimos haciendo, le pegaban el jubilado, pero eso juraba.",
+      "avg_logprob": -0.6137550129340246,
+      "no_speech_prob": 0.4399767518043518
+    },
+    {
+      "inicio": 1261.48,
+      "fin": 1262.92,
+      "texto": "Elián, Elián.",
+      "avg_logprob": -0.6137550129340246,
+      "no_speech_prob": 0.4399767518043518
+    },
+    {
+      "inicio": 1262.92,
+      "fin": 1271.0,
+      "texto": "Cuando juraron mantener esos mismos valores, con los cuales,",
+      "avg_logprob": -0.6137550129340246,
+      "no_speech_prob": 0.4399767518043518
+    },
+    {
+      "inicio": 1271.0,
+      "fin": 1276.6,
+      "texto": "y me imagino que son los mismos con los cuales se juntó Romanans,",
+      "avg_logprob": -0.6137550129340246,
+      "no_speech_prob": 0.4399767518043518
+    },
+    {
+      "inicio": 1276.6,
+      "fin": 1282.6,
+      "texto": "que más sin entender la magnitud de lo que estaban haciendo",
+      "avg_logprob": -0.6137550129340246,
+      "no_speech_prob": 0.4399767518043518
+    },
+    {
+      "inicio": 1282.6,
+      "fin": 1291.6,
+      "texto": "que ustedes juraron en forma voluntaria de preservar esos valores, ¿es correcto?",
+      "avg_logprob": -0.4970875941870505,
+      "no_speech_prob": 0.6361939907073975
+    },
+    {
+      "inicio": 1291.6,
+      "fin": 1292.6,
+      "texto": "Sí.",
+      "avg_logprob": -0.4970875941870505,
+      "no_speech_prob": 0.6361939907073975
+    },
+    {
+      "inicio": 1292.6,
+      "fin": 1298.6,
+      "texto": "Pero ese día también en el cristal que estaba en el centro, este briliano autoparcillo",
+      "avg_logprob": -0.4970875941870505,
+      "no_speech_prob": 0.6361939907073975
+    },
+    {
+      "inicio": 1298.6,
+      "fin": 1303.6,
+      "texto": "te lo estáis perdiendo, pero la fuimos y lo asoció en el cristal.",
+      "avg_logprob": -0.4970875941870505,
+      "no_speech_prob": 0.6361939907073975
+    },
+    {
+      "inicio": 1303.6,
+      "fin": 1306.6,
+      "texto": "No, no lo asoció, lo vio.",
+      "avg_logprob": -0.4970875941870505,
+      "no_speech_prob": 0.6361939907073975
+    },
+    {
+      "inicio": 1306.6,
+      "fin": 1311.6,
+      "texto": "Apareció como un rostro y la sensación que todo le dio es que fueron vistas.",
+      "avg_logprob": -0.4970875941870505,
+      "no_speech_prob": 0.6361939907073975
+    },
+    {
+      "inicio": 1311.6,
+      "fin": 1319.26,
+      "texto": "que fueron vistos. Algo tomo conciencia de que ustedes estaban. Bueno y después de eso tuvimos",
+      "avg_logprob": -0.2967851040394683,
+      "no_speech_prob": 0.49369320273399353
+    },
+    {
+      "inicio": 1319.26,
+      "fin": 1325.9,
+      "texto": "una visión en el cristal que era como los fundadores de Romanance que no sabemos quiénes",
+      "avg_logprob": -0.2967851040394683,
+      "no_speech_prob": 0.49369320273399353
+    },
+    {
+      "inicio": 1325.9,
+      "fin": 1333.78,
+      "texto": "son, podemos reconocer e intubir algunas caras pero no sabemos y bueno y esto que comentó mi",
+      "avg_logprob": -0.2967851040394683,
+      "no_speech_prob": 0.49369320273399353
+    },
+    {
+      "inicio": 1333.78,
+      "fin": 1341.66,
+      "texto": "compañero, que vimos un rostro en el cristal. Bueno, después de eso tuvimos como un año",
+      "avg_logprob": -0.34894455671310426,
+      "no_speech_prob": 0.2976892590522766
+    },
+    {
+      "inicio": 1341.66,
+      "fin": 1356.78,
+      "texto": "tranqui, pasó el festival de romanas, tuviste que haber ido, fue muy divertido, pero lo más",
+      "avg_logprob": -0.34894455671310426,
+      "no_speech_prob": 0.2976892590522766
+    },
+    {
+      "inicio": 1356.78,
+      "fin": 1363.08,
+      "texto": "importante de eso porque tuvimos una visión de bueno antes de salir a la",
+      "avg_logprob": -0.1834799356576873,
+      "no_speech_prob": 0.6153258681297302
+    },
+    {
+      "inicio": 1363.08,
+      "fin": 1369.34,
+      "texto": "montaña del cristal de las ruinas vimos un fragmento de una luna rota también y",
+      "avg_logprob": -0.1834799356576873,
+      "no_speech_prob": 0.6153258681297302
+    },
+    {
+      "inicio": 1369.34,
+      "fin": 1372.78,
+      "texto": "acá en el festival también se repitió una luna pero estaba mucho más",
+      "avg_logprob": -0.1834799356576873,
+      "no_speech_prob": 0.6153258681297302
+    },
+    {
+      "inicio": 1372.78,
+      "fin": 1383.69,
+      "texto": "desgarrada bueno y todo eso nos condujo a que fuimos a ayudar a",
+      "avg_logprob": -0.1834799356576873,
+      "no_speech_prob": 0.6153258681297302
+    },
+    {
+      "inicio": 1383.69,
+      "fin": 1385.69,
+      "texto": "Enements",
+      "avg_logprob": -0.44618135617103105,
+      "no_speech_prob": 0.4414184093475342
+    },
+    {
+      "inicio": 1385.69,
+      "fin": 1387.69,
+      "texto": "No, estén",
+      "avg_logprob": -0.44618135617103105,
+      "no_speech_prob": 0.4414184093475342
+    },
+    {
+      "inicio": 1387.69,
+      "fin": 1389.69,
+      "texto": "Elfa",
+      "avg_logprob": -0.44618135617103105,
+      "no_speech_prob": 0.4414184093475342
+    },
+    {
+      "inicio": 1389.69,
+      "fin": 1391.69,
+      "texto": "No, no, no",
+      "avg_logprob": -0.44618135617103105,
+      "no_speech_prob": 0.4414184093475342
+    },
+    {
+      "inicio": 1391.69,
+      "fin": 1393.69,
+      "texto": "Gracias",
+      "avg_logprob": -0.44618135617103105,
+      "no_speech_prob": 0.4414184093475342
+    },
+    {
+      "inicio": 1397.69,
+      "fin": 1399.69,
+      "texto": "Y bueno, le fue más a ayudar",
+      "avg_logprob": -0.44618135617103105,
+      "no_speech_prob": 0.4414184093475342
+    },
+    {
+      "inicio": 1399.69,
+      "fin": 1401.69,
+      "texto": "Y en un bosque",
+      "avg_logprob": -0.44618135617103105,
+      "no_speech_prob": 0.4414184093475342
+    },
+    {
+      "inicio": 1401.69,
+      "fin": 1403.69,
+      "texto": "cerca de Arromanas nos atacó",
+      "avg_logprob": -0.44618135617103105,
+      "no_speech_prob": 0.4414184093475342
+    },
+    {
+      "inicio": 1403.69,
+      "fin": 1405.69,
+      "texto": "un grupo de gente",
+      "avg_logprob": -0.44618135617103105,
+      "no_speech_prob": 0.4414184093475342
+    },
+    {
+      "inicio": 1405.69,
+      "fin": 1407.69,
+      "texto": "que era como una secta",
+      "avg_logprob": -0.44618135617103105,
+      "no_speech_prob": 0.4414184093475342
+    },
+    {
+      "inicio": 1407.69,
+      "fin": 1409.69,
+      "texto": "que al final",
+      "avg_logprob": -0.44618135617103105,
+      "no_speech_prob": 0.4414184093475342
+    },
+    {
+      "inicio": 1409.69,
+      "fin": 1411.69,
+      "texto": "nos terminaron comentando",
+      "avg_logprob": -0.44618135617103105,
+      "no_speech_prob": 0.4414184093475342
+    },
+    {
+      "inicio": 1411.69,
+      "fin": 1423.37,
+      "texto": "que podían, que tenían símbolos raros, nosotros intuimos con Carcac, que podían que podían",
+      "avg_logprob": -0.47877085629181987,
+      "no_speech_prob": 0.3471129238605499
+    },
+    {
+      "inicio": 1423.37,
+      "fin": 1431.49,
+      "texto": "intuir a una secta de Morbath, pero no hay nada seguro. Pero como estos secretos fueron",
+      "avg_logprob": -0.47877085629181987,
+      "no_speech_prob": 0.3471129238605499
+    },
+    {
+      "inicio": 1431.49,
+      "fin": 1436.57,
+      "texto": "codificados por mucho tiempo pues que sí. También algo que pasó, me rebó, estaba",
+      "avg_logprob": -0.47877085629181987,
+      "no_speech_prob": 0.3471129238605499
+    },
+    {
+      "inicio": 1436.57,
+      "fin": 1445.09,
+      "texto": "en el hospital, matan una fiesta alfica, fui y Portugal fue un buen ciudadano y hablé con",
+      "avg_logprob": -0.3876579773646814,
+      "no_speech_prob": 0.5229970812797546
+    },
+    {
+      "inicio": 1445.09,
+      "fin": 1451.17,
+      "texto": "un farolcito y toco un cristal y termine teniendo también una visión de la patita.",
+      "avg_logprob": -0.3876579773646814,
+      "no_speech_prob": 0.5229970812797546
+    },
+    {
+      "inicio": 1451.17,
+      "fin": 1459.73,
+      "texto": "Bueno, y después de esto fuimos a lo de encarga y nos contó esto de la orden de los bibliotecarios",
+      "avg_logprob": -0.3876579773646814,
+      "no_speech_prob": 0.5229970812797546
+    },
+    {
+      "inicio": 1459.73,
+      "fin": 1465.73,
+      "texto": "y nos mandó con vos para que nos puedas ayudar a entender y si hay que proteger algo",
+      "avg_logprob": -0.3876579773646814,
+      "no_speech_prob": 0.5229970812797546
+    },
+    {
+      "inicio": 1465.73,
+      "fin": 1469.17,
+      "texto": "hay que lo tenemos que hacer porque nosotros juramos proteger estos",
+      "avg_logprob": -0.6139208779980739,
+      "no_speech_prob": 0.31388160586357117
+    },
+    {
+      "inicio": 1469.17,
+      "fin": 1475.17,
+      "texto": "juramentos y si están en peligro hay que hacerlo",
+      "avg_logprob": -0.6139208779980739,
+      "no_speech_prob": 0.31388160586357117
+    },
+    {
+      "inicio": 1475.17,
+      "fin": 1479.88,
+      "texto": "y esa es la historia",
+      "avg_logprob": -0.6139208779980739,
+      "no_speech_prob": 0.31388160586357117
+    },
+    {
+      "inicio": 1479.88,
+      "fin": 1482.88,
+      "texto": "¿Capa no sabrá que adobar lo que hay?",
+      "avg_logprob": -0.6139208779980739,
+      "no_speech_prob": 0.31388160586357117
+    },
+    {
+      "inicio": 1482.88,
+      "fin": 1484.88,
+      "texto": "es el resumen",
+      "avg_logprob": -0.6139208779980739,
+      "no_speech_prob": 0.31388160586357117
+    },
+    {
+      "inicio": 1484.88,
+      "fin": 1486.88,
+      "texto": "tenés resumen en 10 minutos",
+      "avg_logprob": -0.6139208779980739,
+      "no_speech_prob": 0.31388160586357117
+    },
+    {
+      "inicio": 1486.88,
+      "fin": 1489.88,
+      "texto": "si no, así lo...",
+      "avg_logprob": -0.6139208779980739,
+      "no_speech_prob": 0.31388160586357117
+    },
+    {
+      "inicio": 1489.88,
+      "fin": 1490.88,
+      "texto": "así bueno",
+      "avg_logprob": -0.6139208779980739,
+      "no_speech_prob": 0.31388160586357117
+    },
+    {
+      "inicio": 1490.88,
+      "fin": 1491.88,
+      "texto": "y se cae prontamente",
+      "avg_logprob": -0.6139208779980739,
+      "no_speech_prob": 0.31388160586357117
+    },
+    {
+      "inicio": 1491.88,
+      "fin": 1494.88,
+      "texto": "o sea por concreto",
+      "avg_logprob": -0.6139208779980739,
+      "no_speech_prob": 0.31388160586357117
+    },
+    {
+      "inicio": 1494.88,
+      "fin": 1497.88,
+      "texto": "Creo que hagan pasado muchas situaciones.",
+      "avg_logprob": -0.8705117739737034,
+      "no_speech_prob": 0.2635841369628906
+    },
+    {
+      "inicio": 1497.88,
+      "fin": 1499.88,
+      "texto": "Gracias.",
+      "avg_logprob": -0.8705117739737034,
+      "no_speech_prob": 0.2635841369628906
+    }
+  ]
+}

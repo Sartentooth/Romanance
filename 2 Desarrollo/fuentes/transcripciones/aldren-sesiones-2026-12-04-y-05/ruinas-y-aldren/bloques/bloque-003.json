@@ -1,0 +1,538 @@
+{
+  "inicio": 900.0,
+  "fin": 1200.0,
+  "segmentos": [
+    {
+      "inicio": 900.0,
+      "fin": 902.0,
+      "texto": "Depend.",
+      "avg_logprob": -0.4671455182871976,
+      "no_speech_prob": 0.3421010971069336
+    },
+    {
+      "inicio": 904.0,
+      "fin": 910.0,
+      "texto": "Sí, primero os gustaría saber por qué los mando ahora que tenemos tiempo.",
+      "avg_logprob": -0.4671455182871976,
+      "no_speech_prob": 0.3421010971069336
+    },
+    {
+      "inicio": 910.0,
+      "fin": 912.0,
+      "texto": "Orden de bibliotecarios.",
+      "avg_logprob": -0.4671455182871976,
+      "no_speech_prob": 0.3421010971069336
+    },
+    {
+      "inicio": 912.0,
+      "fin": 916.0,
+      "texto": "Ah, no, listo, no. Dos palabras, Tirochón.",
+      "avg_logprob": -0.4671455182871976,
+      "no_speech_prob": 0.3421010971069336
+    },
+    {
+      "inicio": 916.0,
+      "fin": 918.0,
+      "texto": "Es que básicamente los mando por eso.",
+      "avg_logprob": -0.4671455182871976,
+      "no_speech_prob": 0.3421010971069336
+    },
+    {
+      "inicio": 918.0,
+      "fin": 924.0,
+      "texto": "Bueno, tú te has mencionado que Kharag los mando, me gustaría saber por qué los mando.",
+      "avg_logprob": -0.4671455182871976,
+      "no_speech_prob": 0.3421010971069336
+    },
+    {
+      "inicio": 924.0,
+      "fin": 929.0,
+      "texto": "porque es raro que me mande gente, hace mucho que no hablo con él",
+      "avg_logprob": -0.5106719317061178,
+      "no_speech_prob": 0.5556665062904358
+    },
+    {
+      "inicio": 929.0,
+      "fin": 933.0,
+      "texto": "supongo que la mando por esta zona porque...",
+      "avg_logprob": -0.5106719317061178,
+      "no_speech_prob": 0.5556665062904358
+    },
+    {
+      "inicio": 933.0,
+      "fin": 937.0,
+      "texto": "la última vez que nos vimos o que hicimos en contacto",
+      "avg_logprob": -0.5106719317061178,
+      "no_speech_prob": 0.5556665062904358
+    },
+    {
+      "inicio": 937.0,
+      "fin": 940.0,
+      "texto": "le había comentado que manda por el camino",
+      "avg_logprob": -0.5106719317061178,
+      "no_speech_prob": 0.5556665062904358
+    },
+    {
+      "inicio": 940.0,
+      "fin": 944.0,
+      "texto": "que él no sabía la inserción de donde yo estaba",
+      "avg_logprob": -0.5106719317061178,
+      "no_speech_prob": 0.5556665062904358
+    },
+    {
+      "inicio": 945.0,
+      "fin": 950.0,
+      "texto": "bueno básicamente, carajo, cuando para preguntarte",
+      "avg_logprob": -0.5106719317061178,
+      "no_speech_prob": 0.5556665062904358
+    },
+    {
+      "inicio": 950.0,
+      "fin": 952.0,
+      "texto": "sobre la orden de los militecarios.",
+      "avg_logprob": -0.2990614391142322,
+      "no_speech_prob": 0.7607877254486084
+    },
+    {
+      "inicio": 952.0,
+      "fin": 955.0,
+      "texto": "O sea, él nos habló, solamente nos dijo el nombre,",
+      "avg_logprob": -0.2990614391142322,
+      "no_speech_prob": 0.7607877254486084
+    },
+    {
+      "inicio": 955.0,
+      "fin": 958.0,
+      "texto": "pero nos dijo que vos podrías saber de ese tema",
+      "avg_logprob": -0.2990614391142322,
+      "no_speech_prob": 0.7607877254486084
+    },
+    {
+      "inicio": 958.0,
+      "fin": 960.0,
+      "texto": "y que nos podrías explicar sobre eso.",
+      "avg_logprob": -0.2990614391142322,
+      "no_speech_prob": 0.7607877254486084
+    },
+    {
+      "inicio": 960.0,
+      "fin": 961.0,
+      "texto": "Sí.",
+      "avg_logprob": -0.2990614391142322,
+      "no_speech_prob": 0.7607877254486084
+    },
+    {
+      "inicio": 961.0,
+      "fin": 962.0,
+      "texto": "Y sobre...",
+      "avg_logprob": -0.2990614391142322,
+      "no_speech_prob": 0.7607877254486084
+    },
+    {
+      "inicio": 962.0,
+      "fin": 965.0,
+      "texto": "O sea, todas las cosas que te explicamos anteriormente",
+      "avg_logprob": -0.2990614391142322,
+      "no_speech_prob": 0.7607877254486084
+    },
+    {
+      "inicio": 965.0,
+      "fin": 967.0,
+      "texto": "en lo que nos llevó a hablar con Carag",
+      "avg_logprob": -0.2990614391142322,
+      "no_speech_prob": 0.7607877254486084
+    },
+    {
+      "inicio": 967.0,
+      "fin": 970.0,
+      "texto": "y que él nos diga sobre la orden de los militecarios.",
+      "avg_logprob": -0.2990614391142322,
+      "no_speech_prob": 0.7607877254486084
+    },
+    {
+      "inicio": 970.0,
+      "fin": 972.0,
+      "texto": "No me acuerdo de que me dijera anterior,",
+      "avg_logprob": -0.2990614391142322,
+      "no_speech_prob": 0.7607877254486084
+    },
+    {
+      "inicio": 972.0,
+      "fin": 973.0,
+      "texto": "pero sí, lo hablo.",
+      "avg_logprob": -0.2990614391142322,
+      "no_speech_prob": 0.7607877254486084
+    },
+    {
+      "inicio": 973.0,
+      "fin": 974.0,
+      "texto": "Sobre...",
+      "avg_logprob": -0.2990614391142322,
+      "no_speech_prob": 0.7607877254486084
+    },
+    {
+      "inicio": 975.0,
+      "fin": 976.0,
+      "texto": "Muesco.",
+      "avg_logprob": -0.2990614391142322,
+      "no_speech_prob": 0.7607877254486084
+    },
+    {
+      "inicio": 976.0,
+      "fin": 977.0,
+      "texto": "Sobre la piedra...",
+      "avg_logprob": -0.2990614391142322,
+      "no_speech_prob": 0.7607877254486084
+    },
+    {
+      "inicio": 977.0,
+      "fin": 979.0,
+      "texto": "Sobre nuestra historia.",
+      "avg_logprob": -0.2990614391142322,
+      "no_speech_prob": 0.7607877254486084
+    },
+    {
+      "inicio": 979.0,
+      "fin": 986.0,
+      "texto": "y demás. Yo tengo lo que pasa en Rómanos, de las visiones y eso.",
+      "avg_logprob": -0.5507921796095999,
+      "no_speech_prob": 0.5861122012138367
+    },
+    {
+      "inicio": 986.0,
+      "fin": 988.0,
+      "texto": "¿El Morbat?",
+      "avg_logprob": -0.5507921796095999,
+      "no_speech_prob": 0.5861122012138367
+    },
+    {
+      "inicio": 988.0,
+      "fin": 989.0,
+      "texto": "Sí.",
+      "avg_logprob": -0.5507921796095999,
+      "no_speech_prob": 0.5861122012138367
+    },
+    {
+      "inicio": 989.0,
+      "fin": 993.0,
+      "texto": "Bueno, vamos a hacer una cosa. Cuéntenme bien desde el principio.",
+      "avg_logprob": -0.5507921796095999,
+      "no_speech_prob": 0.5861122012138367
+    },
+    {
+      "inicio": 993.0,
+      "fin": 995.0,
+      "texto": "¿Eliana?",
+      "avg_logprob": -0.5507921796095999,
+      "no_speech_prob": 0.5861122012138367
+    },
+    {
+      "inicio": 995.0,
+      "fin": 996.0,
+      "texto": "¡Qué guau!",
+      "avg_logprob": -0.5507921796095999,
+      "no_speech_prob": 0.5861122012138367
+    },
+    {
+      "inicio": 996.0,
+      "fin": 999.0,
+      "texto": "A este paso me lo beso de la memoria.",
+      "avg_logprob": -0.5507921796095999,
+      "no_speech_prob": 0.5861122012138367
+    },
+    {
+      "inicio": 999.0,
+      "fin": 1000.0,
+      "texto": "Bueno.",
+      "avg_logprob": -0.5507921796095999,
+      "no_speech_prob": 0.5861122012138367
+    },
+    {
+      "inicio": 1000.0,
+      "fin": 1003.0,
+      "texto": "¿Las días resúmenos? O sea, la información...",
+      "avg_logprob": -0.5507921796095999,
+      "no_speech_prob": 0.5861122012138367
+    },
+    {
+      "inicio": 1003.0,
+      "fin": 1005.0,
+      "texto": "Sí, sí, la info está acá.",
+      "avg_logprob": -0.5507921796095999,
+      "no_speech_prob": 0.5861122012138367
+    },
+    {
+      "inicio": 1005.0,
+      "fin": 1010.0,
+      "texto": "Bueno, muchas veces la carrera de la noche estaba ahí, pero bueno, Aldrena estaba haciendo sus cosas así que...",
+      "avg_logprob": -0.44607894122600555,
+      "no_speech_prob": 0.43726566433906555
+    },
+    {
+      "inicio": 1011.0,
+      "fin": 1012.0,
+      "texto": "Bueno, Aldrena.",
+      "avg_logprob": -0.44607894122600555,
+      "no_speech_prob": 0.43726566433906555
+    },
+    {
+      "inicio": 1012.0,
+      "fin": 1017.0,
+      "texto": "Nosotros comenzamos esta aventura.",
+      "avg_logprob": -0.44607894122600555,
+      "no_speech_prob": 0.43726566433906555
+    },
+    {
+      "inicio": 1018.0,
+      "fin": 1021.0,
+      "texto": "Levit, que es nuestra aldea, donde pertenecemos.",
+      "avg_logprob": -0.44607894122600555,
+      "no_speech_prob": 0.43726566433906555
+    },
+    {
+      "inicio": 1021.0,
+      "fin": 1024.0,
+      "texto": "Esa yo y Pushka, que ya está ahí dormiendo, bueno...",
+      "avg_logprob": -0.44607894122600555,
+      "no_speech_prob": 0.43726566433906555
+    },
+    {
+      "inicio": 1024.0,
+      "fin": 1025.0,
+      "texto": "No, no, no.",
+      "avg_logprob": -0.44607894122600555,
+      "no_speech_prob": 0.43726566433906555
+    },
+    {
+      "inicio": 1025.0,
+      "fin": 1026.0,
+      "texto": "Sí, sí, no.",
+      "avg_logprob": -0.44607894122600555,
+      "no_speech_prob": 0.43726566433906555
+    },
+    {
+      "inicio": 1026.0,
+      "fin": 1027.0,
+      "texto": "Voy a venir de las montañas acá del mar.",
+      "avg_logprob": -0.44607894122600555,
+      "no_speech_prob": 0.43726566433906555
+    },
+    {
+      "inicio": 1027.0,
+      "fin": 1028.0,
+      "texto": "Bueno, ellos empezaron con...",
+      "avg_logprob": -0.44607894122600555,
+      "no_speech_prob": 0.43726566433906555
+    },
+    {
+      "inicio": 1028.0,
+      "fin": 1029.0,
+      "texto": "Vamos a visitar.",
+      "avg_logprob": -0.44607894122600555,
+      "no_speech_prob": 0.43726566433906555
+    },
+    {
+      "inicio": 1029.0,
+      "fin": 1032.0,
+      "texto": "Chico, vas a visitar a mi familia.",
+      "avg_logprob": -0.44607894122600555,
+      "no_speech_prob": 0.43726566433906555
+    },
+    {
+      "inicio": 1032.0,
+      "fin": 1039.76,
+      "texto": "encontramos esta aldea destruida porque descubrimos un medallón que lo tiene a mi",
+      "avg_logprob": -0.4886176060227787,
+      "no_speech_prob": 0.4886775314807892
+    },
+    {
+      "inicio": 1039.76,
+      "fin": 1042.88,
+      "texto": "compañía si lo quieres ver que te alejamos",
+      "avg_logprob": -0.4886176060227787,
+      "no_speech_prob": 0.4886775314807892
+    },
+    {
+      "inicio": 1042.88,
+      "fin": 1047.2,
+      "texto": "dejamos el medallón",
+      "avg_logprob": -0.4886176060227787,
+      "no_speech_prob": 0.4886775314807892
+    },
+    {
+      "inicio": 1047.2,
+      "fin": 1050.0,
+      "texto": "después lo quedo de vuelta",
+      "avg_logprob": -0.4886176060227787,
+      "no_speech_prob": 0.4886775314807892
+    },
+    {
+      "inicio": 1050.0,
+      "fin": 1052.0,
+      "texto": "muy bien, gracias",
+      "avg_logprob": -0.4886176060227787,
+      "no_speech_prob": 0.4886775314807892
+    },
+    {
+      "inicio": 1056.0,
+      "fin": 1060.0,
+      "texto": "lo encontramos en medio de la plaza",
+      "avg_logprob": -0.4886176060227787,
+      "no_speech_prob": 0.4886775314807892
+    },
+    {
+      "inicio": 1060.0,
+      "fin": 1063.0,
+      "texto": "y la fuente estaba",
+      "avg_logprob": -0.5082627788918918,
+      "no_speech_prob": 0.5470513701438904
+    },
+    {
+      "inicio": 1067.0,
+      "fin": 1072.0,
+      "texto": "y esto pasó, nos fuimos a la ciudad",
+      "avg_logprob": -0.5082627788918918,
+      "no_speech_prob": 0.5470513701438904
+    },
+    {
+      "inicio": 1072.0,
+      "fin": 1077.0,
+      "texto": "el bibliotecario nos salió un poco con la traducción",
+      "avg_logprob": -0.5082627788918918,
+      "no_speech_prob": 0.5470513701438904
+    },
+    {
+      "inicio": 1077.0,
+      "fin": 1080.0,
+      "texto": "y bueno, las descripciones...",
+      "avg_logprob": -0.5082627788918918,
+      "no_speech_prob": 0.5470513701438904
+    },
+    {
+      "inicio": 1083.57,
+      "fin": 1085.57,
+      "texto": "y esto no, sí",
+      "avg_logprob": -0.5082627788918918,
+      "no_speech_prob": 0.5470513701438904
+    },
+    {
+      "inicio": 1088.57,
+      "fin": 1090.57,
+      "texto": "sí más o menos",
+      "avg_logprob": -0.5082627788918918,
+      "no_speech_prob": 0.5470513701438904
+    },
+    {
+      "inicio": 1090.57,
+      "fin": 1101.57,
+      "texto": "Bueno, pudimos traducir el Meallon y nos llevó hacia la tumba de Morbath, donde él estaba.",
+      "avg_logprob": -0.3294370774179697,
+      "no_speech_prob": 0.22852221131324768
+    },
+    {
+      "inicio": 1101.57,
+      "fin": 1111.57,
+      "texto": "Bueno, él no nos atacó bastante amigable, porque nosotros no nos habíamos medido con lo secreto que le estaba custodiando,",
+      "avg_logprob": -0.3294370774179697,
+      "no_speech_prob": 0.22852221131324768
+    },
+    {
+      "inicio": 1111.57,
+      "fin": 1115.57,
+      "texto": "pero sí queríamos recuperar a la gente de nuestro pueblo.",
+      "avg_logprob": -0.3294370774179697,
+      "no_speech_prob": 0.22852221131324768
+    },
+    {
+      "inicio": 1115.57,
+      "fin": 1123.73,
+      "texto": "Lo que pasó fue que hablamos con él, lo liberamos, quemamos los registros antiguos",
+      "avg_logprob": -0.21921486407518387,
+      "no_speech_prob": 0.29966679215431213
+    },
+    {
+      "inicio": 1123.73,
+      "fin": 1131.41,
+      "texto": "y secretos y él a cambio revivió o trajo nuevo a la gente que había",
+      "avg_logprob": -0.21921486407518387,
+      "no_speech_prob": 0.29966679215431213
+    },
+    {
+      "inicio": 1131.41,
+      "fin": 1137.05,
+      "texto": "fallecido, menos a la familia que estaba investigando estos secretos.",
+      "avg_logprob": -0.21921486407518387,
+      "no_speech_prob": 0.29966679215431213
+    },
+    {
+      "inicio": 1137.05,
+      "fin": 1144.53,
+      "texto": "Después lo que pasó fue que cuando estamos poniendo una misión con mis",
+      "avg_logprob": -0.21921486407518387,
+      "no_speech_prob": 0.29966679215431213
+    },
+    {
+      "inicio": 1144.53,
+      "fin": 1151.77,
+      "texto": "compañeros y en medio de un bosque encontramos una tablilla similar a la que estaba acá abajo",
+      "avg_logprob": -0.3244213847777782,
+      "no_speech_prob": 0.5093957185745239
+    },
+    {
+      "inicio": 1152.77,
+      "fin": 1162.37,
+      "texto": "que esta tablilla nos condució a una de las ruinas de los aurealos, aurealianos",
+      "avg_logprob": -0.3244213847777782,
+      "no_speech_prob": 0.5093957185745239
+    },
+    {
+      "inicio": 1163.89,
+      "fin": 1171.25,
+      "texto": "y acá entre muchas cosas encontramos a un golem que se autoparcibía como aurealianos",
+      "avg_logprob": -0.3244213847777782,
+      "no_speech_prob": 0.5093957185745239
+    },
+    {
+      "inicio": 1171.25,
+      "fin": 1173.73,
+      "texto": "Científico. Científico.",
+      "avg_logprob": -0.32662536251929497,
+      "no_speech_prob": 0.11651362478733063
+    },
+    {
+      "inicio": 1173.73,
+      "fin": 1174.73,
+      "texto": "Aureliano.",
+      "avg_logprob": -0.32662536251929497,
+      "no_speech_prob": 0.11651362478733063
+    },
+    {
+      "inicio": 1174.73,
+      "fin": 1183.57,
+      "texto": "Y este aureliano protegía dos cosas, que era un cristal, era muy grande para, a diferencia",
+      "avg_logprob": -0.32662536251929497,
+      "no_speech_prob": 0.11651362478733063
+    },
+    {
+      "inicio": 1183.57,
+      "fin": 1192.05,
+      "texto": "de los cristales pequeños que estaban acá abajo, y los juramentos. Estos juramentos",
+      "avg_logprob": -0.32662536251929497,
+      "no_speech_prob": 0.11651362478733063
+    },
+    {
+      "inicio": 1192.05,
+      "fin": 1198.33,
+      "texto": "hablaban de perseverar, de si vos los cuidabas y los protegías, la ciudad donde estaba",
+      "avg_logprob": -0.32662536251929497,
+      "no_speech_prob": 0.11651362478733063
+    },
+    {
+      "inicio": 1198.33,
+      "fin": 1200.01,
+      "texto": "fundamentada.",
+      "avg_logprob": -0.8130293587843577,
+      "no_speech_prob": 0.2767450213432312
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "nombre_archivo": "sesion ruinas y aldren posterior al combate.ogg",
+  "fuente": "D:\\Sarten\\Proyectos\\Desarrollo Romanance\\Romanance\\2 Desarrollo\\fuentes\\audios\\sesion ruinas y aldren posterior al combate.ogg",
+  "bytes": 12542365,
+  "sha256_fuente": "5b055bc7ceb194f1da134b60814a6d548dd3c684391671bebb29e0e686615626",
+  "duracion_segundos": 5313.3665,
+  "modelo": "small",
+  "motor": "faster-whisper",
+  "idioma": "es",
+  "diarizacion": false,
+  "completada": true,
+  "bloque_segundos": 300,
+  "bloques_completados": 18,
+  "audio_procesado_segundos": 5313.354,
+  "estado": "COMPLETA; AUTOMÁTICA SIN COTEJAR",
+  "tiempo_proceso_total_segundos": 610.4,
+  "segmentos": 1453
+}

@@ -1,6 +1,6 @@
 # Cinco santuarios y custodios — registro reservado
 
-**Versión documental:** 1.3 · **Fecha:** 2026-11-09 · **Estado:** CANON EN CONSOLIDACIÓN.
+**Versión documental:** 1.4 · **Fecha:** 2026-12-04 · **Estado:** CANON EN CONSOLIDACIÓN.
 
 **Solo para el Director.** El sistema comprende **cinco fragmentos rituales de un cristal pentagonal original**, vinculado a cinco santuarios separados. Los cristales ordinarios no pertenecen al sistema ni transmiten memoria del Silente. La distribución física precisa y la relación de cada fragmento con los corazones de los constructos no están resueltas.
 
@@ -35,7 +35,7 @@ La fractura lunar se ve por revelación, manifestación o contacto con el sello;
 - **Rheem:** lo vivido, la palabra Aureliano, palabras del Guardián y alusión privada; no el sistema verdadero completo.
 - **Jarsag:** estuvo en el santuario; el 1 Canon oficial previo delimita su experiencia sin hacerlo fundador.
 - **Kharag y Deren:** investigación/historia, con alcances distintos. Se conservan las limitaciones de sus fichas; no se les asigna visión lunar ni conocimiento automático de los cinco enclaves. Deren sigue sin conocimiento acreditado del vínculo profundo Silente/mineral según su ficha.
-- **Aldren:** décadas de estudio; posible visita a un sello no ratificada.
+- **Aldren:** décadas de estudio; posible visita a un sello no ratificada. **No conoce la existencia del Culto Lunar como organización**, por decisión del autor del 04/12/2026. No se deduce ese conocimiento de su responsabilidad de custodio.
 - **Morvath:** conocimiento por su trayectoria; ya fue liberado de su anclaje.
 
 Jarsag y Kharag siguen sin conocer el Culto Lunar. Los Aurelianos aislados no tienen participación conocida en él; que probablemente lo ignoren no equivale a certeza probada. La percepción lunar de cultistas sigue abierta.

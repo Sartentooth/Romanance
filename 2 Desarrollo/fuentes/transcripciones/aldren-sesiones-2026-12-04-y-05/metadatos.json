@@ -1,0 +1,29 @@
+{
+  "estado": "TRANSCRIPCIONES Y ANÁLISIS PRELIMINAR COMPLETOS; PENDIENTE COTEJO CON NOTAS DEL AUTOR",
+  "completada": true,
+  "sesiones_segun_autor": [
+    "2026-12-04",
+    "2026-12-05"
+  ],
+  "asignacion_de_fecha_a_cada_archivo": "NO FIJADA; se esperan notas del autor",
+  "modelo": "small",
+  "motor": "faster-whisper local CPU int8",
+  "diarizacion": false,
+  "contexto_asr_solo_nombres": "Romanance, Rheem, Aldren el Precavido, Kharag, Jarsag, Deren, Morvath, Lunargenta, Aurelianos, Corwin, Kvothe, Jantry, Elemence, Elián, Anic, Pushka, Spriggan, Lorren, Halden, Levit, Aetherion, Aurelion Vaelthar.",
+  "archivos": [
+    {
+      "carpeta": "pensamientos-corwin",
+      "archivo": "pensamientos de kvothe-corwin.ogg",
+      "duracion_segundos": 132.153,
+      "completada": true
+    },
+    {
+      "carpeta": "ruinas-y-aldren",
+      "archivo": "sesion ruinas y aldren posterior al combate.ogg",
+      "duracion_segundos": 5313.3665,
+      "completada": true
+    }
+  ],
+  "tiempo_proceso_total_segundos": 610.5,
+  "informe_preliminar": "2 Desarrollo/preparacion-de-sesiones/revision-audios-2026-12-04-y-05/INFORME-PRELIMINAR.md"
+}

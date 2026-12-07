@@ -1,0 +1,38 @@
+{
+  "fecha": "2026-12-04",
+  "decision": "Aldren desconoce el Culto Lunar como organización. Sospechas superficiales y descubrimiento con Rheem son posibilidades, sin hechos o traiciones nuevos fijados.",
+  "archivos": [
+    {
+      "archivo": "1 Canon oficial/pnjs/pnjs-principales.md",
+      "sha256_previo": "e1868121badf2718e4c15c66cdf5b2a75f6ce942ceb0f2dd633b70d11171b6ef",
+      "sha256_actual": "73468de6f3a7bb5a687278d453d394034368f9ecc4e982b900f27dc4966de2d3"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/custodia-de-romanance.md",
+      "sha256_previo": "74853b64d1d77392557b2327ffe6b23b02fa70f817814fa32b404784fd63aea5",
+      "sha256_actual": "0953682f75db5582c03cbff9519c7687823eb7fc135b743c0ee58c2ead2b8f19"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/cinco-santuarios-y-custodios.md",
+      "sha256_previo": "cefc6f7b1f700f8214599e39bbec41cb112135fef23be3269ef22a3cd0ceee49",
+      "sha256_actual": "04e6c07c263f232d46453f7dba2861c8ba6385240aedde498530ebeffd649a64"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/aldren-textos-y-limites-para-mesa.md",
+      "sha256_previo": "a3937818e8d8bdb4d4ca5d704f48c733c7c25f2b3e28e860440029f1567a003e",
+      "sha256_actual": "23aa52e2bb40d20713a46d26889c95cc87d96ddb3fd3a19a35c8c13cfa85fef3"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/aldren-preguntas-y-respuestas-para-mesa-2026-12-04-v0.2.txt",
+      "reemplaza_para_consulta": "2 Desarrollo/preparacion-de-sesiones/aldren-preguntas-y-respuestas-para-mesa-2026-12-04.txt",
+      "motivo": "Windows impidió sobrescribir el TXT previo; se conserva y se crea versión actualizada.",
+      "sha256_previo": "d329557254a779df630b1ea858c20507df9c8d0fba7ef93c10db6f7357178aca",
+      "sha256_actual": "efbf2c249a9d73c2cbe6e6c74c832873599af19f6be49bad4fc0c6f1f4f662dc"
+    },
+    {
+      "archivo": "1 Canon oficial/INDICE_CANON.md",
+      "sha256_previo": "a869b84ab7a27d29327c7fcf132f800b030fe93a5410e63f57c792340e31bf57",
+      "sha256_actual": "75bf73cd58558dd36b6fc311790a6c1d1d700182003aa6f24ccb0b7b2db6593c"
+    }
+  ]
+}

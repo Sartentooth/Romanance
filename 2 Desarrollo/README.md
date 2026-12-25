@@ -2,6 +2,7 @@
 
 Herramientas y materiales de trabajo. La ubicación no revoca decisiones aprobadas: los reglamentos conservan su versión y estado de testing; las propuestas siguen siendo propuestas.
 
+- [Contenido para consolidar](<contenido para consolidar/>): bandeja de entrada de nuevas entregas. [Funcionamiento y revisión diaria](<gestion-documental/bandeja-de-consolidacion.md>).
 - [Herramientas de campaña](<herramientas-campana/README.md>)
 - [Aplicaciones web y mobile](<aplicaciones-web-y-mobile/README.md>)
 - [Preparación de sesiones](<preparacion-de-sesiones/README.md>)

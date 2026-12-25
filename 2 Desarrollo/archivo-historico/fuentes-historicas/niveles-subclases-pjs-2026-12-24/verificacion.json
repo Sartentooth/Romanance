@@ -1,0 +1,95 @@
+{
+  "fecha": "2026-12-24",
+  "procedencia": "Lista individual del autor en este chat",
+  "estado_actual": [
+    [
+      "Corwin / Kov (antes Kvothe)",
+      "Guerrero",
+      "Maestro del Combate",
+      "3",
+      "En juego"
+    ],
+    [
+      "Elemence (antes Jantry)",
+      "Pícaro",
+      "Asesino",
+      "4",
+      "En juego"
+    ],
+    [
+      "Elián",
+      "Paladín",
+      "Juramento de Entrega",
+      "4",
+      "En juego"
+    ],
+    [
+      "Anic",
+      "Brujo",
+      "Patrón Infernal",
+      "3",
+      "En juego"
+    ],
+    [
+      "Nylpushka Kovacs / Pushka",
+      "Explorador",
+      "Acechador de la Penumbra",
+      "4",
+      "En juego"
+    ],
+    [
+      "Arryn",
+      "Hechicera",
+      "Pendiente; el autor la comunicará al subir a 4",
+      "Sin confirmar",
+      "Subida a 4 pendiente"
+    ],
+    [
+      "Spriggan",
+      "Paladín",
+      "Pendiente; el autor la comunicará al subir a 4",
+      "2",
+      "Subida a 4 pendiente"
+    ],
+    [
+      "Kornelius",
+      "Brujo enano",
+      "No comunicada",
+      "1",
+      "Fuera del país; se sumará cuando regrese"
+    ],
+    [
+      "Maximus",
+      "Clérigo",
+      "No comunicada",
+      "1",
+      "Fuera del país; se sumará cuando regrese"
+    ],
+    [
+      "Patricio / Pato",
+      "Pícaro",
+      "Asesino",
+      "3",
+      "Nivel y subclase confirmados"
+    ]
+  ],
+  "archivos": [
+    {
+      "archivo": "1 Canon oficial/lore/trasfondos-personajes-jugadores.md",
+      "sha256_previo": "eb7f5bfd09754650b2159c81edd0e06fedbfc74064a5c64ffdb9a47796f91e16",
+      "sha256_final": "90b37ebdf9f9e19cf59a08b9deda8d078178c853432f8aa0d23a36ae7c815cd6"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/estado-personajes-jugadores.md",
+      "sha256_previo": "4645d3656447985108ca47f1c38e2f003f39dab52bd4d551d1f0993cf698d053",
+      "sha256_final": "bb7e5eeac953bbd5f520773ed6f9675997714bc751473ea1d7816c02ca3b2678"
+    },
+    {
+      "archivo": "1 Canon oficial/INDICE_CANON.md",
+      "sha256_previo": "398052f55634a529a09089fa960f513b6fb42406d31d603b3ee02bde1aadb0d7",
+      "sha256_final": "ccd8abc4fb588254cb8132bbccf941732b560700b9512cbe0c9460ff9adfeea2"
+    }
+  ],
+  "pdf_modificados": false,
+  "commits_push": false
+}

@@ -1,0 +1,25 @@
+Romanance — revisión 13: paralelismo de aleros y posición horizontal del farol.
+Estado: para devolución del autor. Originales preservados.
+Herramienta: ImageGen integrada.
+La línea del punto 1 debe seguir la inclinación de la del punto 2; la interpretación horizontal de la revisión 12 queda superada. Farol: desplazamiento mínimo horizontal para alinearlo con el eje de la fuente, conservando altura y tamaño solicitados.
+La primera salida desplazó demasiado el farol y no igualó suficientemente la inclinación del alero. Se efectuó una segunda pasada localizada. La imagen final se guarda en la serie histórica; la fecha de la carpeta no indica la fecha de esta revisión.
+Imagen: 2 Desarrollo/arte/exploraciones/2026-11-01/romanance/romanance-entorno-revision-13.png
+
+PROMPT INICIAL
+PRECISE TWO-AREA EDIT. Image1 is the clean image to edit. Image2 is the SAME image with green numbered markers and a screenshot interface, used ONLY to locate the requested changes. Return image1 full original landscape canvas without any markers, numbers, screenshot UI, black borders or text. Preserve composition, all buildings except the small correction specified, all people, tree, style, light, colors, woven standard and bridge unchanged.
+
+1) Marker 1 identifies the LOWER tiled eave of the cream facade immediately LEFT of the rounded corner building (currently a horizontal red-tile ledge at about x45%-59%, y33%). Marker 2 identifies the UPPER tiled roof eave on SAME facade, which slopes UP TOWARD THE RIGHT. Correct ONLY lower eave 1 so that it is PARALLEL to upper eave 2: both straight lines must have precisely the same visual inclination, rising toward the right. The lower eave must NOT be horizontal. Copy the slope of the existing upper eave without changing upper eave. The lower line currently runs about (45%,33%) to (59%,33%); adjust it to run approximately (45%,37%) to (59%,28%) or the exact matching slope observed in the upper edge. Make only the minimal adjoining tiles/plaster junction adjustment needed for coherent architecture, leave all other facade elements and building scale unchanged. This is correcting the lower edge's perspective to match its upper parallel edge, not changing camera or remodeling the building.
+
+2) Marker 3 identifies floating lantern. Shift this exact lantern VERY SLIGHTLY LEFT ONLY, about 0.5%-0.6% of image width (~8-10 pixels in the supplied 1672px-wide image), until its center aligns vertically with fountain central shaft. Keep its current vertical position, height above fountain, size, silhouette, lighting, turquoise glass, glow and softness IDENTICAL. Do not raise or lower, enlarge or shrink lantern. Do not move fountain. Fill the tiny vacated area seamlessly.
+
+All other details remain as close as possible to image1. No added people or objects; no color grading, no crop, no restyle.
+
+AJUSTE LOCALIZADO
+Two MICRO corrections to supplied image only. Keep every unrelated detail unchanged, no overall regeneration.
+
+A. LOWER TERRACOTTA EAVE immediately left of cream rounded corner tower: it now slopes upward right but not steeply enough. UPPER eave on same facade is the correct reference and MUST remain unchanged. Make LOWER eave EXACTLY PARALLEL to upper eave by increasing its upward-right inclination a little. Approximate image coordinates in 1672x941 supplied image: keep lower eave LEFT end near (744,335); its RIGHT end where it meets rounded building should rise to about (988,240), NOT its current (988,270). This yields the same inclination as upper eave. Make just that small tiled ledge and its immediate plaster/plant junction correction. Preserve windows, balconies and tower as much as possible. Do not make lower line horizontal; both eaves must be straight parallel sloping lines in screen space.
+
+B. Floating lantern has moved a bit TOO FAR LEFT. Move the existing lantern about 14 pixels to the RIGHT (0.8% image width), to x approximately 32.9% image width, centered DIRECTLY above the fountain's central vertical shaft. No vertical movement and absolutely no size or design change. Keep current generous air gap above fountain. Correct tiny vacated background naturally.
+
+No other edits: same framing, color, style, people, tree, storefronts, standard, metal-and-glass gallery, fountain shape and location, mountains and lighting. No text or annotations.
+

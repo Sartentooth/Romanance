@@ -1,0 +1,30 @@
+{
+  "fecha": "2026-12-08",
+  "fuente": "2 Desarrollo\\preparacion-de-sesiones\\Romanance_Anic_y_Vardes_Para_Codex.md",
+  "sha256_fuente": "1d460de7cca07c6e28e1e4733121d8ea5b80f2afb80c86fa65486c864233f003",
+  "archivos": [
+    {
+      "archivo": "1 Canon oficial/plots-y-subplots/anic-y-vardes.md",
+      "sha256_previo": null,
+      "sha256_final": "aa57ddaf2dde4d142cb2ba22251d798dfa1ed2899cf9d650603498352473dd01"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/trasfondos-personajes-jugadores.md",
+      "sha256_previo": "8fc9c08b1d9f05c381378b1848b0cc084a622449c04b48ab1f74d19028d9c738",
+      "sha256_final": "9f614939fed7b52920f1ef47aca9dbec360fa883ea14b8294ec5fa7ef6e8f301"
+    },
+    {
+      "archivo": "1 Canon oficial/INDICE_CANON.md",
+      "sha256_previo": "ab3ed4f8aeb5ead3bd3024ca531813ef81ad2fb89b1c927519d8dff4a0b298f2",
+      "sha256_final": "f431e6bbdb6a1a2bd576eb2d81a41688a44820b237747cccd8139509dbb5371d"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/README.md",
+      "sha256_previo": "02e14353d8211df0fe668cca03218f76325cfa8f1b0d151eb50d07ece0529570",
+      "sha256_final": "41a86ef325cb8fa789c9697214e12ce75b6c9d123662393a0f1bdf9ba9a104b6"
+    }
+  ],
+  "fuente_preservada": true,
+  "escena_declarada_jugada": false,
+  "corrupcion_aprobada": false
+}

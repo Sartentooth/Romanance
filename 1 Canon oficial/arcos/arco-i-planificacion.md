@@ -1,6 +1,6 @@
 # Arco I — planificación y precedencia
 
-**Versión documental:** 1.2 · **Fecha:** 2026-10-31 · **Estado:** EN DESARROLLO; planificación separada de los hechos jugados.
+**Versión documental:** 1.3 · **Fecha:** 2026-12-07 · **Estado:** EN DESARROLLO; planificación separada de los hechos jugados.
 
 ## Dirección vigente
 
@@ -10,7 +10,7 @@ Los Fundadores se descubren como historia dentro del Arco I; no son otro arco in
 
 | Bloque | Qué está respaldado | Qué no se da por ocurrido |
 |---|---|---|
-| Emboscada e investigación local | [Sesión 1](<../oneshots/arco-i-sesion-1-emboscada.md>) y [regreso/investigación](<../plots-y-subplots/arco-i-registro-y-pendientes.md>). Kharag dio el nombre de Aldren. | La identificación de la Orden era objetivo de diseño y **no ocurrió** en sesión 2. |
+| Emboscada e investigación local | [Sesión 1](<../oneshots/arco-i-sesion-1-emboscada.md>) y [regreso/investigación](<../plots-y-subplots/arco-i-registro-y-pendientes.md>). Kharag dio el nombre de Aldren. | Kharag mencionó el nombre de la Orden, sin explicar su historia ni identificar formalmente el medallón; precisión posterior recogida en el registro. |
 | Preparación y viaje hacia Aldren | Preparación de viaje completada y recorrido del 23/10 jugado según el autor; [análisis del playtest](<../../2 Desarrollo/herramientas-campana/viajes/playtest-2026-10-23/ANALISIS_PLAYTEST_VIAJE_2026-10-23.md>). | Confirmación 6A del autor: encontraron a Aldren y terminaron con su presentación, sin revelar todavía los misterios. [Hechos confirmados](<../oneshots/viaje-rheem-2026-10-23.md>). Diálogo literal, inventarios y PX no se certifican desde el análisis automático. |
 | Continuación de la investigación | Aldren es puente hacia información; ubicación C aprobada para el encuentro, tierra adentro cerca de Dramyler Fork / Werhije Serpentine, sobre Varsak Trail. | El texto antiguo de ubicación A/C «pendiente» quedó superado. No se fija que el lugar de origen de Aldren sea la opción A. |
 | Santuarios y línea Halden/Marren | Hay [propuestas reservadas del autor](<../../2 Desarrollo/ideas-nuevas/terenor-hipotesis-reservadas.md>), a retomar según Aldren y Rheem. | El diseño antiguo situaba un Segundo Santuario/ciudad subterránea como clímax inmediato del Arco I. La revisión posterior lo mantiene tentativo: no se impone ubicación, dungeon, numeración, posesión por el Culto ni cierre del arco. |
@@ -42,3 +42,7 @@ Respuesta futura del Vigía, mecanismo del Voto, incidente de Deren, revelacione
 ## Santuarios — precedencia del 29/10/2026
 
 Cinco santuarios separados ya están confirmados como sistema; siguen sin cerrar sus posiciones concretas salvo los vínculos expresos. «Segundo santuario» no demuestra ordinal dos ni Aldenor. La existencia del sistema no fija el clímax del arco o un dungeon. [Registro reservado](<../lore/cinco-santuarios-y-custodios.md>). La estructura real continúa desconocida para Rheem; no se adelantan revelaciones de Aldren.
+
+## Continuación tras las sesiones del 04 y 05/12/2026
+
+El [registro jugado](<../oneshots/ruinas-y-aldren-2026-12-04-y-05.md>) reemplaza la preparación del combate, criptograma y conversación en los puntos confirmados. La dirección siguiente contempla colaborar con Aldren, estudiar los hallazgos, aprender aureliano, investigar el boquete y proteger las ruinas, y después pasar a la aldea pesquera. Aldren acompañará al grupo por un tiempo. [Preparación vigente de continuidad](<../../2 Desarrollo/preparacion-de-sesiones/aldren-continuidad-tras-sesiones-2026-12-04-y-05.md>); duración, resultados y destinos posteriores abiertos.

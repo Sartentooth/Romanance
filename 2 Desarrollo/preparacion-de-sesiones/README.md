@@ -12,4 +12,14 @@ Los textos preparados no acreditan que cada encuentro, diálogo o recompensa hay
 
 ## Audios de diciembre
 
-[Análisis preliminar de los audios del 4 y 5 de diciembre](./revision-audios-2026-12-04-y-05/INFORME-PRELIMINAR.md): conversación con Aldren, teorías de la party y continuación prevista; pendiente de cotejo con las notas del autor.
+[Análisis preliminar de los audios del 4 y 5 de diciembre](./revision-audios-2026-12-04-y-05/INFORME-PRELIMINAR.md): conversación con Aldren, teorías de la party y continuación prevista; cotejado con la entrega del autor del 07/12; se conserva como análisis preliminar histórico.
+
+## Continuidad de diciembre
+
+- [Notas originales del autor](<./Romanance_Sesiones_2026-12-04_y_05_Aldren_Ruinas_Para_Codex.md>).
+- [Registro de hechos y conocimiento](<../../1 Canon oficial/oneshots/ruinas-y-aldren-2026-12-04-y-05.md>).
+- [Preparación de los pasos siguientes](<./aldren-continuidad-tras-sesiones-2026-12-04-y-05.md>).
+
+## Anic y su pacto
+
+[Entrega del autor y primer reclamo](<./Romanance_Anic_y_Vardes_Para_Codex.md>): escena elegida, aún sin jugar; marcador de corrupción y valor inicial pendientes de cierre. [Pacto y regla de Bendición del Oscuro confirmados](<../../1 Canon oficial/plots-y-subplots/anic-y-vardes.md>), separados de las propuestas.

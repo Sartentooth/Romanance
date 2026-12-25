@@ -1,0 +1,97 @@
+{
+  "fecha": "2026-12-24",
+  "fuentes": [
+    {
+      "personaje": "Anic",
+      "origen": "D:\\Sarten\\Juegos de Rol\\D&D 5.5e - Romanance\\Romanance\\Cronicas de Rheem\\OneShot - Cronicas de Rheem\\PJ\\Anic - Anil.pdf",
+      "destino": "2 Desarrollo\\fuentes\\documentos-originales\\Anic_hoja-base_nivel-1.pdf",
+      "sha256": "320c916d195cb0cb193286219e3a6b2d9057088d62afbf6fa6e39400db288643",
+      "nivel_en_pdf": 1,
+      "paginas": 4,
+      "estado": "BASE HISTÓRICA DESACTUALIZADA"
+    },
+    {
+      "personaje": "Arryn",
+      "origen": "D:\\Sarten\\Juegos de Rol\\D&D 5.5e - Romanance\\Romanance\\Cronicas de Rheem\\OneShot - Cronicas de Rheem\\PJ\\Arryn_Hoja Personaje.pdf",
+      "destino": "2 Desarrollo\\fuentes\\documentos-originales\\Arryn_hoja-base_nivel-1.pdf",
+      "sha256": "ff9ad17fcfa08c4f5356031ec6e29bd217b336c55dde1d2e0b1be248753fc8e7",
+      "nivel_en_pdf": 1,
+      "paginas": 5,
+      "estado": "BASE HISTÓRICA DESACTUALIZADA"
+    },
+    {
+      "personaje": "Elián",
+      "origen": "D:\\Sarten\\Juegos de Rol\\D&D 5.5e - Romanance\\Romanance\\Cronicas de Rheem\\OneShot - Cronicas de Rheem\\PJ\\Elian - Jeremias.pdf",
+      "destino": "2 Desarrollo\\fuentes\\documentos-originales\\Elian_hoja-base_nivel-1.pdf",
+      "sha256": "1862718bc8aa321ced2af01d9c3ba9a8e0511b53c2e23a268487a44a65cdcd6c",
+      "nivel_en_pdf": 1,
+      "paginas": 5,
+      "estado": "BASE HISTÓRICA DESACTUALIZADA"
+    },
+    {
+      "personaje": "Elemence",
+      "origen": "D:\\Sarten\\Juegos de Rol\\D&D 5.5e - Romanance\\Romanance\\Cronicas de Rheem\\OneShot - Cronicas de Rheem\\PJ\\Jantry - Serena.pdf",
+      "destino": "2 Desarrollo\\fuentes\\documentos-originales\\Elemence_Jantry_hoja-base_nivel-1.pdf",
+      "sha256": "fa5c64c15918eff9a448ab9b0f75b17a5162e9e0bec0cc4e30cd128303061af1",
+      "nivel_en_pdf": 1,
+      "paginas": 5,
+      "estado": "BASE HISTÓRICA DESACTUALIZADA"
+    },
+    {
+      "personaje": "Kornelius",
+      "origen": "D:\\Sarten\\Juegos de Rol\\D&D 5.5e - Romanance\\Romanance\\Cronicas de Rheem\\OneShot - Cronicas de Rheem\\PJ\\Kornelius - Ivan.pdf",
+      "destino": "2 Desarrollo\\fuentes\\documentos-originales\\Kornelius_hoja-base_nivel-1.pdf",
+      "sha256": "c88a935f336de6bb1613a60c895deecd8abe960459c007aeb30e7987444396d0",
+      "nivel_en_pdf": 1,
+      "paginas": 4,
+      "estado": "BASE HISTÓRICA DESACTUALIZADA"
+    },
+    {
+      "personaje": "Maximus",
+      "origen": "D:\\Sarten\\Juegos de Rol\\D&D 5.5e - Romanance\\Romanance\\Cronicas de Rheem\\OneShot - Cronicas de Rheem\\PJ\\Maximus - Aaron.pdf",
+      "destino": "2 Desarrollo\\fuentes\\documentos-originales\\Maximus_hoja-base_nivel-1.pdf",
+      "sha256": "ecb1c40f78b3ca70fa6a983882b78afd012d9f3cadf0fec7449b07a98e7a72dd",
+      "nivel_en_pdf": 1,
+      "paginas": 4,
+      "estado": "BASE HISTÓRICA DESACTUALIZADA"
+    },
+    {
+      "personaje": "Spriggan",
+      "origen": "D:\\Sarten\\Juegos de Rol\\D&D 5.5e - Romanance\\Romanance\\Cronicas de Rheem\\OneShot - Cronicas de Rheem\\PJ\\Spriggan - Juani.pdf",
+      "destino": "2 Desarrollo\\fuentes\\documentos-originales\\Spriggan_hoja-base_nivel-2.pdf",
+      "sha256": "62d832718dfceb8d0b23b3f4640b5b412346d788625367b63027c52213f2461e",
+      "nivel_en_pdf": 2,
+      "paginas": 22,
+      "estado": "BASE HISTÓRICA DESACTUALIZADA"
+    }
+  ],
+  "archivos": [
+    {
+      "archivo": "2 Desarrollo/gestion-documental/estado-personajes-jugadores.md",
+      "sha256_previo": null,
+      "sha256_final": "4645d3656447985108ca47f1c38e2f003f39dab52bd4d551d1f0993cf698d053"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/trasfondos-personajes-jugadores.md",
+      "sha256_previo": "c52b009cd53340a96b81f2b14b36249802c8857ec9be33c47b255bfc84242871",
+      "sha256_final": "eb7f5bfd09754650b2159c81edd0e06fedbfc74064a5c64ffdb9a47796f91e16"
+    },
+    {
+      "archivo": "1 Canon oficial/INDICE_CANON.md",
+      "sha256_previo": "fd8e4405b669524318cdfbb0f15998fd7242e23fe6865fe19abd119ecd0dc857",
+      "sha256_final": "398052f55634a529a09089fa960f513b6fb42406d31d603b3ee02bde1aadb0d7"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/RECEPCION_HOJAS_BASE_PJS_2026-12-24.md",
+      "sha256_previo": null,
+      "sha256_final": "c21c76215e32927d910af5a542a1fde09c27b2b68e795818e741c200cc289c7f"
+    }
+  ],
+  "originales_externos_preservados": true,
+  "pdf_modificados": false,
+  "hoja_corwin": "PENDIENTE",
+  "hoja_pato": "PENDIENTE",
+  "commits_push": false,
+  "enlaces_revisados": 116,
+  "enlaces_rotos": []
+}

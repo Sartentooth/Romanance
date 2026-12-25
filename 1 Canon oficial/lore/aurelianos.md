@@ -147,7 +147,7 @@ El conocimiento era sagrado, pero nunca absoluto. Toda revelación requería pre
 
 ---
 
-La lengua hablada y su gramática no están desarrolladas por completo. El chat de escritura aprobó un sistema gráfico por sustitución del español, con 30 glifos y geometría de referencia en el SVG. Esto no elimina el léxico documentado ni lo convierte en una gramática terminada. Véanse [la base gráfica consolidada](<alfabeto-aureliano.md>) y [su dirección visual](<../arte/escritura-aureliana.md>). Por decisión del autor del 2026-10-10, se cierra el alcance actual conservando escritura y léxico. La lengua hablada y la posible distinción entre registro ritual y lengua base se difieren; las referencias de sonoridad y escritura conceptual quedan registradas en el alfabeto como dirección futura, sin implementar reglas.
+La lengua hablada y su gramática no están desarrolladas por completo. El chat de escritura aprobó un sistema gráfico por sustitución del español, con 30 glifos y geometría de referencia en el SVG. Esto no elimina el léxico documentado ni lo convierte en una gramática terminada. Véanse [la base gráfica consolidada](<alfabeto-aureliano.md>) y [su dirección visual](<alfabeto-aureliano.md>). Por decisión del autor del 2026-10-10, se cierra el alcance actual conservando escritura y léxico. La lengua hablada y la posible distinción entre registro ritual y lengua base se difieren; las referencias de sonoridad y escritura conceptual quedan registradas en el alfabeto como dirección futura, sin implementar reglas.
 
 # V. Arquitectura
 

@@ -12,7 +12,7 @@ SC02 queda resuelto **para esta referencia del alfabeto**: ya hay una imagen loc
 
 ## Observación visual
 
-Se observaron directamente la imagen aportada y el [preview original](<../../../1 Canon oficial/arte/escritura-aureliana/Alfabeto_Aureliano_preview.png>). En la imagen ornamental, el glifo **V** tiene tres trazos interiores; en el preview y el [SVG normativo](<../../../1 Canon oficial/arte/escritura-aureliana/Alfabeto_Aureliano.svg>) tiene dos. La referencia normativa de V documenta 0° y 60°.
+Se observaron directamente la imagen aportada y el [preview original](<../../archivo-historico/fuentes-historicas/escritura-2026-12-21/recursos/Alfabeto_Aureliano_preview.png>). En la imagen ornamental, el glifo **V** tiene tres trazos interiores; en el preview y el [SVG normativo](<../../archivo-historico/fuentes-historicas/escritura-2026-12-21/recursos/Alfabeto_Aureliano.svg>) tiene dos. La referencia normativa de V documenta 0° y 60°.
 
 El consolidado ya establece la precedencia del SVG: la imagen se conserva como **base estética**, no como sustituto geométrico. La futura versión ornamental debe respetar los dos trazos originales. No se modificaron imágenes ni se realizó una auditoría exhaustiva de los 30 glifos.
 

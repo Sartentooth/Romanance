@@ -21,3 +21,15 @@ La incorporación al canon requiere una decisión explícita del autor sobre el 
 ## Estructura vigente — 31/10/2026
 
 `1 Canon oficial/` contiene canon, mapa, arte aprobado y módulo de Preludio. `2 Desarrollo/` contiene herramientas, aplicaciones, preparación, propuestas, fuentes, gestión documental e historial. Respetar el estado de cada documento: la organización no aprueba propuestas ni convierte preparación en hechos jugados. Consultar las instrucciones de ideas-nuevas al entrar en ese espacio. `para-borrar/` es material prescindible separado, no archivo histórico. No realizar commits ni push sin orden expresa.
+
+## Bandeja de contenido para consolidar — 25/12/2026
+
+`2 Desarrollo/contenido para consolidar/` es la entrada única para nuevas entregas del autor. Su incorporación allí autoriza el cotejo, la consolidación documental y el traslado al destino correspondiente, sin pedir autorización de nuevo por esas tareas. El autor también puede avisar para procesar una entrega antes de la revisión diaria.
+
+Mantener los estados del material: una propuesta sigue siendo propuesta, la preparación no es un hecho jugado y el material de referencia no aprueba lore ni mecánicas. Aplicar decisiones expresas y precedencia; no inventar información para completar huecos.
+
+Antes de mover una fuente, verificar cobertura, preservar su contenido y las versiones reemplazadas, actualizar referencias e índice cuando corresponda y comprobar el traslado. Los originales van a fuentes o archivo histórico según su función; el canon y las herramientas van a sus carpetas existentes. No borrar duplicados ni editar imágenes o mapas por iniciativa propia.
+
+La bandeja debe quedar vacía de lo ya consolidado. No guardar allí índices, informes, README ni temporales: la guía está en `2 Desarrollo/gestion-documental/bandeja-de-consolidacion.md`. Si hay una contradicción sustantiva o falta una decisión necesaria, conservar el material afectado en la bandeja y consultar; continuar lo independiente. No vaciarla a costa de perder una pendiente.
+
+La revisión diaria está programada a las 18:00 de Buenos Aires en este chat. Revisar git status y evitar interferir con archivos en edición/copia o cambios de otros chats. Si no hay novedades, no generar documentos ni avisos. Comunicar consolidaciones completadas y bloqueos nuevos; no repetir una misma duda sin cambios. No realizar commits, push ni publicaciones.

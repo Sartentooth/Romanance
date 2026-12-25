@@ -41,4 +41,4 @@ El [alfabeto activo](<../../../1 Canon oficial/lore/alfabeto-aureliano.md>), v1.
 
 El cierre documental no declara terminado el acabado ornamental, la TTF ni el transliterador. Esos trabajos se difieren expresamente; sus pendientes técnicos y referencias siguen preservados. La diferencia gráfica de V se resuelve por la precedencia ya aprobada del SVG, sin editar la imagen.
 
-[Manifiesto](<../../../1 Canon oficial/INDICE_CANON.md>) · [Dirección visual](<../../../1 Canon oficial/arte/escritura-aureliana.md>) · [Registro técnico](<../../archivo-historico/fuentes-historicas/escritura-2026-10-10/revision-transliterador.json>).
+[Manifiesto](<../../../1 Canon oficial/INDICE_CANON.md>) · [Dirección visual](<../../../1 Canon oficial/lore/alfabeto-aureliano.md>) · [Registro técnico](<../../archivo-historico/fuentes-historicas/escritura-2026-10-10/revision-transliterador.json>).

@@ -121,7 +121,7 @@ Los estudios distinguen telas de caída ligera, tejidos de mayor cuerpo para man
 
 Los motivos decorativos combinan **curvas continuas, líneas paralelas y formas escalonadas**. Se concentran en bandas, en lugar de cubrir toda la superficie con signos.
 
-Estos dibujos son ornamentación exploratoria. No constituyen letras aurelianas ni tienen significados fijados. Cuando se incorpore escritura, deberá respetarse la [geometría normativa del alfabeto](<../escritura-aureliana.md>).
+Estos dibujos son ornamentación exploratoria. No constituyen letras aurelianas ni tienen significados fijados. Cuando se incorpore escritura, deberá respetarse la [geometría normativa del alfabeto](<../../lore/alfabeto-aureliano.md>).
 
 No se definieron todavía las fibras, sus nombres, los tintes, los procesos de fabricación o los lugares de producción. La apariencia de un tejido en la lámina no determina por sí sola su composición.
 

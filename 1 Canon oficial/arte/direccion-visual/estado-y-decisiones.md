@@ -1,5 +1,7 @@
 # Lumenor — estado de la dirección visual
 
+**Vardes — retrato aprobado expresamente por el autor:** [imagen 01](<../personajes/vardes/vardes-el-acreedor-retrato-01.png>). Es la apariencia con la que se muestra ante Anic. La verdadera forma demoníaca sigue sin revelarse y no se fija por esta pieza; su desarrollo no bloquea el cierre de esta imagen. [Procedencia y alcance](<../../plots-y-subplots/anic-y-vardes.md#apariencia-ante-anic--aprobación-visual-del-autor>).
+
 **Romanance — identidad textil aprobada el 01/11/2026:** [revisión 02](<../simbolos/romanance/romanance-estandartes-tabardo-02.png>), confirmada por el autor con «aprobadisimo». Farol como símbolo central tejido, épica gaucha/sudamericana, blanco y celeste con guardas bordó y oro claro, dos estandartes y tabardo. [Dirección vigente y alcance](<romanance-heraldica.md>). Prevalece sobre el sello circular de la prueba 01, sin aprobar por arrastre su bandera horizontal ni asignar usos institucionales no definidos.
 
 **Romanance — encargo heráldico del 01/11/2026:** el autor define para bandera celeste y blanco, detalles oro claro y construcción tipo telar, y solicita rediseñar el escudo previo según el lore y el enfoque artístico vigentes. [Propuesta 01 y antecedentes](<../../../2 Desarrollo/arte/prompts-y-revisiones/2026-11-01/heraldica-romanance/encargo-y-prompt.md>): farol, puerta y río con aplicaciones en bandera, estandarte y tabardo. Paleta/dirección textil indicadas; nuevo emblema, distribución de campos y aplicaciones todavía pendientes de aprobación. No reemplaza el escudo anterior ni modifica el uniforme de la guardia.
@@ -61,7 +63,7 @@ Esta es la entrada vigente para distinguir decisiones, referencias y propuestas.
 | Tres láminas del 9/10 | Aceptadas como conceptos | Valoración positiva del 14/10 de escenas, edificios y conjunto. No es aprobación final individual de cada rostro, objeto, símbolo o estructura. |
 | Aurelianos azulados | Enfoque bien recibido | «El enfoque aureliano está muy bien, azulados». La ficha permite piel gris azulada o marfil; no se elimina la variante marfil. Lo élfico es una observación a evaluar, no parentesco aprobado. |
 | Lyren / Cónclave | Dirección conceptual aprobada | Perfil compacto, masa pétrea, terrazas y ciudad civil heterogénea según la actualización §14 de la fuente 0.2. [Documento específico](<lyren-y-conclave-zephyr.md>). |
-| Escritura aureliana | Base gráfica y estética aprobadas | Treinta glifos; geometría del SVG prevalece. Azul, bronce/dorado y códice se aceptaron para esa familia; no son estilo obligatorio de todo Lumenor. [Dirección específica](<../escritura-aureliana.md>). |
+| Escritura aureliana | Base gráfica y estética aprobadas | Treinta glifos; geometría del SVG prevalece. Azul, bronce/dorado y códice se aceptaron para esa familia; no son estilo obligatorio de todo Lumenor. [Dirección específica](<../../lore/alfabeto-aureliano.md>). |
 
 ## Personajes: correcciones y controles
 

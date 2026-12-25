@@ -1,0 +1,41 @@
+{
+  "fecha": "2026-12-24",
+  "fuente_pdf": "2 Desarrollo/fuentes/documentos-originales/Trasfondo_Nylpushka_Pushka_Kovacs.pdf",
+  "sha256_pdf": "028395d3babdf4d7dfa2c9c7756cf1323aa837d6e483c1e0f3775d536203fe22",
+  "original_externo_preservado": true,
+  "archivos": [
+    {
+      "archivo": "1 Canon oficial/lore/trasfondos-personajes-jugadores.md",
+      "sha256_previo": "9f614939fed7b52920f1ef47aca9dbec360fa883ea14b8294ec5fa7ef6e8f301",
+      "sha256_final": "5d36888d47dde74caecdc05c660c046a0ec86a196468c589e96a5f5b9962a17f"
+    },
+    {
+      "archivo": "1 Canon oficial/oneshots/arco-i-sesion-1-emboscada.md",
+      "sha256_previo": "0ca9c8f263bfba8b2f7f3a1ebe269c8fdac7b7391b399fbe5b4faee3c27c151c",
+      "sha256_final": "e55430e38ee26aaca55c0b4c2fccfea943c461f67f9b2c8e942dd8b37a5f83f5"
+    },
+    {
+      "archivo": "1 Canon oficial/oneshots/ruinas-y-aldren-2026-12-04-y-05.md",
+      "sha256_previo": "95d2c8c34b770ba6cfe2bbff807f268e5f4864c753e2207a84008d97569e1348",
+      "sha256_final": "0e4e3b29e0010531067c17d1262567ad55a1c14115ac4ad67c621820f4b1e398"
+    },
+    {
+      "archivo": "1 Canon oficial/INDICE_CANON.md",
+      "sha256_previo": "185a8353022c703232dd930d0714da9147431f023500836d6df7882c2ecf94b5",
+      "sha256_final": "7e33812928d410a16dd93696b279e1084b7b0b2a29c2aedfebfd42aae218dab0"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/CONSOLIDACION_NYLPUSHKA_2026-12-24.md",
+      "sha256_previo": null,
+      "sha256_final": "9b76f27933ef41b401c27ca559756c3f436bd13597059147d4fd89bc9e4715ee"
+    }
+  ],
+  "nivel_actual": 4,
+  "subclase": "Cazador — PROVISIONAL",
+  "hoja_personaje": "PENDIENTE",
+  "commits_push": false,
+  "verificacion_enlaces": {
+    "cantidad": 109,
+    "rotos": []
+  }
+}

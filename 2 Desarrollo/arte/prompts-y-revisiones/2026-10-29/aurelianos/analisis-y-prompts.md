@@ -6,7 +6,7 @@
 
 ## Encargo y fuentes
 
-El autor aclara que el siguiente trabajo era la indumentaria, no la arquitectura. Se consulta el [1 Canon oficial aureliano](<../../../../../1 Canon oficial/lore/aurelianos.md>), la [dirección de escritura](<../../../../../1 Canon oficial/arte/escritura-aureliana.md>), el banco de referencias y la carpeta específica [Aurelianos](<../../../referencias/01-personajes/indumentaria-y-textiles/Aurelianos>).
+El autor aclara que el siguiente trabajo era la indumentaria, no la arquitectura. Se consulta el [1 Canon oficial aureliano](<../../../../../1 Canon oficial/lore/aurelianos.md>), la [dirección de escritura](<../../../../../1 Canon oficial/lore/alfabeto-aureliano.md>), el banco de referencias y la carpeta específica [Aurelianos](<../../../referencias/01-personajes/indumentaria-y-textiles/Aurelianos>).
 
 Referencias enviadas: descarga (11), (13) y (12) de esa carpeta, más la [lámina de los Cinco Juramentos](<../../2026-10-28/cinco-juramentos/cinco-juramentos-01.png>). Se estudian también (17) y las decisiones de recepción de referencias. Se aprovechan capas, bandas, paños y volúmenes; no se trasladan zapatillas, cierres modernos, símbolos o textos de las imágenes.
 

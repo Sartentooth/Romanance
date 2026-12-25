@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-25",
+  "archivos": [
+    {
+      "archivo": "AGENTS.md",
+      "sha256_previo": "ccd173b0c145070d2e89e7d0b258c9a42f7e52217db679f5e57eb6c1b7cdbdde",
+      "sha256_final": "0904e7c8214728fd3466f411de4fab4f9df1b08f062be4126058e9ad743347a0"
+    },
+    {
+      "archivo": "2 Desarrollo/README.md",
+      "sha256_previo": "2fe354a1572e820084de5cf3875d14ae6334e9e894ce0effc0d7855ae01c1af8",
+      "sha256_final": "11e1c362fc7330228616400a443d34d9ccc197321af9b0afae3e39b99f83d253"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/bandeja-de-consolidacion.md",
+      "sha256_previo": null,
+      "sha256_final": "f516413811bb6a9a427cfa1bbcf0c0f11b1c4f38473471d89c6d004e8956b997"
+    }
+  ],
+  "automation_id": "fe2d4462-0137-43b5-8869-6949505c8d0b",
+  "horario": "18:00 America/Buenos_Aires"
+}

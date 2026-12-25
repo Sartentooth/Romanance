@@ -1,0 +1,18 @@
+Romanance — revisión 12, edición localizada sobre adjunto del autor.
+Estado: para revisión. Se conserva el archivo previo.
+Herramienta: ImageGen integrada.
+Pedido: línea recta en x49.9%, y30.8%; farol alineado sobre el eje de la fuente, separado aproximadamente una altura humana a esa distancia. Sin otras modificaciones solicitadas.
+Imagen: 2 Desarrollo/arte/exploraciones/2026-11-01/romanance/romanance-entorno-revision-12.png
+La carpeta mantiene la serie histórica; su fecha no indica la fecha de esta nueva revisión.
+
+PROMPT
+LOCAL EDIT ONLY of the supplied image. Keep exact canvas, crop, camera, hand-painted style, illumination, color, all characters, tree, market, banners and all unrelated architectural details unchanged. Two requested corrections, no redesign.
+
+Coordinates are percentages of full image, origin top-left, x increases right and y downward.
+
+1) At x49.9%, y30.8%: fix the architectural line in the tiled-roof/eave and adjoining facade area marked by this coordinate. The line the author points to must be STRAIGHT AND LEVEL rather than a slanted diagonal. Correct that specific horizontal roof/eave/facade contour locally so it reads as a coherent straight horizontal line, and align its immediate tiles/junctions to it. Preserve neighboring windows, building proportions, corner tower, bridge and everything else. Do not rotate/squash the entire image or shift the camera.
+
+2) Floating Gran Farol, located in the vicinity x34.5%, y43.6%: it is too close to fountain and slightly off center. Translate ONLY this lantern UPWARD and slightly sideways to align its geometric center EXACTLY above the fountain central shaft. Determine the fountain shaft center from the image (about x33%); both objects must share precisely the same x-coordinate. Leave CLEAR EMPTY AIR between fountain's TOP FINIAL and the BOTTOM TIP OF LANTERN equal to the apparent height of one ADULT PERSON standing beside that distant fountain, roughly 6-8% of total image height. This means raising lantern by around one background-person height from its present position. Keep its size, compact physical form, turquoise glass, dark metal filigree, soft gold core and distant atmospheric softness unchanged. No pole, chain, connection, beam or giant halo. Reconstruct its old position seamlessly with the existing background. Do NOT move or resize fountain or alter surrounding city.
+
+Do not add text, guides, markers, new people, new objects or decorative effects. Everything outside these two local edits remains as close to original as possible.
+

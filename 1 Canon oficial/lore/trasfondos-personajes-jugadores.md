@@ -1,11 +1,33 @@
 # Trasfondos de Personajes Jugadores — Romanance / Levit
 
-**Versión documental:** 1.8 de consolidación local · **Fecha:** 2026-10-29 · **Estado:** CANON EN CONSOLIDACIÓN.
+**Versión documental:** 1.14 de consolidación local · **Fecha:** 2026-12-24 · **Estado:** CANON EN CONSOLIDACIÓN.
 
 **Procedencia:** [trasfondos_personajes_romanance.md](<../../2 Desarrollo/archivo-historico/fuentes-historicas/consolidados-2026-10-14/trasfondos_personajes_romanance.md>). Fuente conservada íntegra en su ruta original. Esta edición aplica la aclaración directa del autor sobre Jantry y Elián; no fija fechas de nacimiento ni etapas nuevas del viaje.
 
 [Manifiesto](<../INDICE_CANON.md>) · [Registro de consolidación](<../../2 Desarrollo/gestion-documental/fase-1/CONSOLIDACION_TANDA_2.md>).
 
+
+## Niveles actuales y actualizaciones pendientes — 24/12/2026
+
+La actualización individual del autor sustituye la generalización anterior de «todos nivel 4 salvo Anic y Corwin». Estado confirmado el 24/12/2026:
+
+| Personaje | Clase | Subclase | Nivel actual | Situación |
+|---|---|---|---|---|
+| Corwin / Kov (antes Kvothe) | Guerrero | Maestro del Combate | 3 | En juego |
+| Elemence (antes Jantry) | Pícaro | Asesino | 4 | En juego |
+| Elián | Paladín | Juramento de Entrega | 4 | En juego |
+| Anic | Brujo | Patrón Infernal | 3 | En juego |
+| Nylpushka Kovacs / Pushka | Explorador | Acechador de la Penumbra | 4 | En juego |
+| Arryn | Hechicera | Pendiente; el autor la comunicará al subir a 4 | Sin confirmar | Subida a 4 pendiente |
+| Spriggan | Paladín | Pendiente; el autor la comunicará al subir a 4 | 2 | Subida a 4 pendiente |
+| Kornelius | Brujo enano | No comunicada | 1 | Fuera del país; se sumará cuando regrese |
+| Maximus | Clérigo | No comunicada | 1 | Fuera del país; se sumará cuando regrese |
+| Patricio / Pato | Pícaro | Asesino | 3 | Nivel y subclase confirmados |
+
+Arryn no recibe nivel actual por inferencia desde su hoja antigua. El autor confirmará su subclase y la de Spriggan cuando los ponga al día a nivel 4. El retorno de Maximus no declara resuelta ni reemplazada la línea del Heredero: sigue en suspenso hasta su regreso efectivo y desarrollo en mesa.
+Los niveles de las crónicas y hojas anteriores conservan su alcance histórico. No se recalculan PG, atributos, dotes, equipo o conjuros automáticamente. La hoja antigua de Nylpushka está recibida; su actualización mecánica a nivel 4 sigue pendiente; Acechador de la Penumbra está confirmado. [Avatares incorporados](<../arte/personajes/avatares-pjs.md>).
+
+**Hojas de base recibidas:** Anic, Arryn, Elián, Elemence (archivo Jantry), Kornelius y Maximus a nivel 1, Spriggan a nivel 2 y Nylpushka a nivel 3. El autor confirma que están desactualizadas. Se preservan como fuentes, sin sustituir los niveles ni el canon actuales; faltan las de Corwin y Patricio/Pato. [Registro único de historias, hojas y actualizaciones pendientes](<../../2 Desarrollo/gestion-documental/estado-personajes-jugadores.md>).
 
 Documento de 1 Canon oficial consolidado preparado para la campaña de Romanance.
 Versión en limpio basada en las historias revisadas junto al director de juego.
@@ -23,7 +45,7 @@ Levit es una villa pequeña de alrededor de 900 habitantes, ubicada a 3 días de
 ## Datos básicos
 
 - Raza: Humano
-- Clase: Guerrero
+- Clase: Guerrero — Maestro del Combate; nivel actual 3.
 - Residencia: Levit
 - Profesión civil: Luthier y artesano constructor de instrumentos
 - Situación económica: Modesta pero estable
@@ -84,6 +106,11 @@ Anic abandonó su hogar incapaz de seguir viviendo donde todo le recordaba a Lyr
 
 No busca fama ni poder. Solo intenta aprender a vivir con la culpa de no haber podido proteger a la persona que amaba.
 
+**Pacto y motivación actual — 08/12/2026:** al aceptar aquella fuerza prometió servir a la entidad y liberarla cuando tuviera oportunidad. A nivel 3 eligió Patrón Infernal. Hoy quiere que Rheem pueda refugiarse en él y demostrar que puede proteger a sus amigos. Su miedo a la indefensión puede llevarlo a justificar actos extremos; las respuestas de Anil sobre sacrificios, almas o cesión del cuerpo describen dilemas hipotéticos, no acciones realizadas.
+
+**Reservado al Director:** la entidad es **Vardes, el Acreedor**; Anic conocerá ese nombre en una escena futura, aún no jugada. Procedencia planar y modo de liberarlo abiertos. [Pacto, regla de mesa y límites](<../plots-y-subplots/anic-y-vardes.md>); la propuesta de corrupción sigue pendiente de cierre.
+
+
 ## Situación económica
 
 Trabaja como peón, cantero y ayudante de construcción. Cobra jornales cuando hay obra disponible y todavía no posee una casa propia adecuada para un goliath adulto.
@@ -102,7 +129,7 @@ Trabaja como peón, cantero y ayudante de construcción. Cobra jornales cuando h
 ## Datos básicos
 
 - Raza: Alto elfo
-- Clase: Paladín (Legal Bueno)
+- Clase: Paladín — Juramento de Entrega; nivel actual 4. Alineamiento: Legal Bueno.
 - Edad: 200 años
 - Llegada a Levit: 429 D.R., unos días antes que Jantry
 - Residencia: Levit
@@ -151,7 +178,7 @@ Reside en una casa cómoda situada en las cercanías del bosque de Levit. Recibe
 - Alias anterior: Jantry Emberflame; nombre real: Janne Glowbend. Cambia de nombre periódicamente para dificultar que la encuentren los elfos.
 - Edad: 17–18 años (rango vigente confirmado por el autor)
 - Raza: Humana
-- Clase: Pícaro (Asesino)
+- Clase: Pícaro (Asesino); nivel actual 4.
 - Origen: Berk, en el Gran Oeste de Terenor, entre Kelen, Khalan y Marren
 - Llegada a Levit: 429 D.R.
 - Residencia: Levit (biblioteca)
@@ -244,6 +271,70 @@ Itinerante — no tiene residencia fija en Romanance/Levit todavía. Provisiones
 
 ---
 
+# Nylpushka «Pushka» Kovacs — Cazador y Escriba
+
+## Datos básicos
+
+- Especie: Humano.
+- Clase: Explorador.
+- Nivel actual: **4**, confirmado por el autor el 24/12/2026. No se retrotrae a sus primeras sesiones, cuyas fuentes lo registraban a nivel 3.
+- Subclase actual: **Acechador de la Penumbra**, confirmada por el autor tras revisar la hoja antigua. La mención provisional de Cazador fue un recuerdo equivocado y queda descartada.
+- Alineamiento: Legal bueno.
+- Trasfondo: Escriba, según la portada del relato. Sus beneficios mecánicos quedan por verificar con la hoja.
+- Origen y hogar: Levit, donde nació y se crio. Sin edad ni fecha de nacimiento fijadas.
+- Oficios y servicio: Cazador; antiguo guardia de Levit, con tareas de escriba, registros y reportes durante su servicio.
+- Nombre canónico: **Nylpushka Kovacs**, por decisión expresa del autor. «Nyilpuska» es la grafía anterior; Pushka, Pushkas y Puskas son referencias informales al mismo PJ.
+
+## Familia y orígenes
+
+Pushka creció en una familia trabajadora de Levit. Su madre se ocupaba de la casa y su padre era carpintero. Las ventas del taller no siempre alcanzaban para prosperar, de modo que el dinero constituía una preocupación ocasional. Tuvo una infancia tranquila, afectuosa y modesta, sin lujos ni grandes penurias; sus padres procuraron que no le faltara lo esencial y le transmitieron buenos principios.
+
+Desde niño recorrió los bosques cercanos. El juego y la exploración se convirtieron en familiaridad con los senderos, los sonidos y las costumbres de los animales. Esos aprendizajes le permitieron desarrollar el rastreo, la orientación y la supervivencia que después sostendrían su oficio de cazador.
+
+## Konyv y los libros
+
+Su tío **Konyv**, escritor y poeta originario de **Romanance**, lo visitaba con frecuencia. Le enseñó a leer, escribir y apreciar la literatura, y le acercó libros que conseguía en **El Orco Sabio**, de Kharag. La referencia del PDF a «Romance» queda corregida a Romanance por decisión del autor; la descripción de principal ciudad corresponde al mundo conocido por el personaje, no a una jerarquía mundial.
+
+Los libros le permitieron conocer relatos, ideas y lugares más allá de Levit. La literatura y el bosque se complementaron: la naturaleza le enseñaba a observar y las palabras a reflexionar sobre lo observado. El relato lo describe con curiosidad serena y aprecio por el saber escrito, sin presentarlo como un erudito ni fijar una puntuación de Inteligencia.
+
+Konyv queda registrado con ese parentesco y oficio; no se añaden edad, estadísticas, vínculos institucionales ni relación personal con Kharag más allá de la procedencia de los libros.
+
+## Servicio en la guardia y caza
+
+Al llegar a la adultez ingresó en la guardia de Levit. Aprendió combate, vigilancia y disciplina para proteger a sus vecinos. Gracias a su formación escrita también copiaba documentos, llevaba registros, redactaba reportes y organizaba información sobre guardias e incidentes. Trataba esas tareas con paciencia, claridad y responsabilidad, consciente de que un informe incompleto podía causar confusiones.
+
+Paralelamente continuó cazando en los bosques. El arco largo era su herramienta habitual y la cimitarra un recurso para defenderse cuando la distancia dejaba de darle ventaja. Son armas mencionadas por la historia; no se deducen de ellas inventario actual, propiedades, bonificadores o rasgos de clase.
+
+Su vida combinaba protección de la comunidad, tareas de guardia y obtención de sustento del bosque. El relato lo presenta como antiguo guardia al emprender su vida aventurera, sin precisar baja, licencia o fecha de salida del servicio.
+
+## Principios y convicciones
+
+Procura actuar por el bien común, comprender los motivos ajenos y considerar las consecuencias antes de juzgar. Prefiere resolver los problemas sin derramamiento de sangre y rechaza la crueldad o las peleas por afán de imponerse. Entiende, sin embargo, que combatir y a veces matar puede ser necesario para proteger a otros o detener una amenaza.
+
+Considera la fuerza una responsabilidad. Su sentido del deber no lo vuelve infalible: puede equivocarse o actuar por impulso incluso cuando reconoce que sería más prudente no hacerlo.
+
+## Salida de Levit y Rheem
+
+Levit le ofrecía familia, conocidos, trabajo, costumbres y bosques familiares. No partió huyendo de una vida miserable ni porque su hogar hubiera dejado de importarle. Comprendía que aventurarse fuera implicaba abandonar una existencia estable por riesgos sin garantías de regreso.
+
+Aceptó la oportunidad de acompañar a un grupo y emprender una misión lejos de casa. El relato presenta como posibilidades la curiosidad alimentada por los libros, el deseo de servir más allá de Levit o el impulso de aprovechar la ocasión; no fija una de ellas como motivación exclusiva.
+
+El registro de campaña conserva su incorporación con Patricio/Pato para la búsqueda de hierbas de Ethen en el [inicio del Arco I](<../oneshots/arco-i-sesion-1-emboscada.md>). No se inventa otra misión de ingreso ni una fecha exacta de partida. Su historia no establece pérdidas familiares, culpa o un pasado trágico como requisitos para unirse a Rheem.
+
+## Situación económica y social
+
+Proviene de una familia modesta, con sustento ligado al trabajo y sin grandes privaciones. Se formó sirviendo a su comunidad y conoce los bosques de Levit desde niño. Dinero actual, propiedades, vivienda propia, jornales y relación administrativa vigente con la guardia no están fijados.
+
+## Fuente y pendientes de ficha
+
+[Trasfondo original en PDF](<../../2 Desarrollo/fuentes/documentos-originales/Trasfondo_Nylpushka_Pushka_Kovacs.pdf>), preservado íntegro. [Cotejo y cobertura](<../../2 Desarrollo/gestion-documental/fase-1/CONSOLIDACION_NYLPUSHKA_2026-12-24.md>). Nombre y Romanance confirmados por el autor el 24/12/2026, junto con el nivel actual.
+
+**Hoja recibida, desactualizada:** [PDF de nivel 3](<../../2 Desarrollo/fuentes/documentos-originales/Nylpushka_Kovacs_hoja_nivel-3.pdf>), conservado íntegro, con el nombre antiguo de su archivo. Incluye Acechador de la Penumbra, confirmado después por el autor; la mención provisional de Cazador queda corregida. Su nivel actual sigue siendo 4 por decisión del autor. Atributos, competencias, dotes, conjuros, PG, CA y equipo del PDF son referencia histórica, no una ficha de nivel 4 reconstruida. Falta la actualización mecánica a nivel 4; la primera hoja y la subclase ya están recibidas y confirmadas.
+
+---
+
+## Resumen económico y social
+
 | Personaje | Oficio | Nivel económico | Integración social |
 |---|---|---|---|
 | Corwin | Luthier | Modesto estable | Muy alta |
@@ -251,12 +342,13 @@ Itinerante — no tiene residencia fija en Romanance/Levit todavía. Provisiones
 | Elián | Bibliotecario | Cómodo | Alta |
 | Elemence (antes Jantry) | Archivista (bajo alias) | Modesta | Alta en apariencia, doble vida en el fondo |
 | Spriggan | Protector itinerante (sin oficio civil) | Sin residencia fija | Alta por su rol, sin integración económica |
+| Nylpushka Kovacs | Cazador; antiguo guardia y escriba de servicio | Origen familiar modesto; fondos actuales sin fijar | Nativo de Levit, con servicio a su comunidad |
 
 ---
 
 # Temas comunes del grupo
 
-Los cinco personajes consolidados comparten varios ejes narrativos:
+En los trasfondos de Corwin, Anic, Elián, Elemence y Spriggan se registraron estos ejes narrativos; no se aplican por defecto a todos los integrantes de Rheem:
 
 - Pérdida de un hogar o de una figura importante.
 - Abandono voluntario del lugar de origen.
@@ -264,14 +356,14 @@ Los cinco personajes consolidados comparten varios ejes narrativos:
 - Búsqueda de identidad personal.
 - Construcción de una nueva familia en Levit.
 
-Estos elementos justifican de forma orgánica su permanencia en la villa y su disposición a aventurar juntos.
+Estos elementos explican parte de sus vínculos con la villa y su disposición a aventurar juntos. Nylpushka conserva un origen familiar estable y una salida voluntaria, sin asignarle por extensión una pérdida o deuda emocional.
 
 ---
 
 ## Estado del documento
 
 **Versión de la fuente:** 1.6 (historial conservado).
-**Versión documental activa:** 1.5 de consolidación local.
+**Versión documental activa:** 1.14 de consolidación local; el historial siguiente conserva la numeración de las fuentes anteriores.
 **Estado:** CANON EN CONSOLIDACIÓN.
 
 ### Historial de cambios

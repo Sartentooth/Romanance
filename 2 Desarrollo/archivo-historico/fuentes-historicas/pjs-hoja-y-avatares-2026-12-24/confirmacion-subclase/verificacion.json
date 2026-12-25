@@ -1,0 +1,28 @@
+{
+  "fecha": "2026-12-24",
+  "decision": "Acechador de la Penumbra confirmado; Cazador era un recuerdo equivocado",
+  "archivos": [
+    {
+      "archivo": "1 Canon oficial/lore/trasfondos-personajes-jugadores.md",
+      "sha256_previo": "cee15ec445b30c404b94acae0a94f9722372a1b1e204077650eea319ea25a72f",
+      "sha256_final": "c52b009cd53340a96b81f2b14b36249802c8857ec9be33c47b255bfc84242871"
+    },
+    {
+      "archivo": "1 Canon oficial/INDICE_CANON.md",
+      "sha256_previo": "67295d715b3f13710f71027e5b44aee09155dd6016e301d1089c433737379d1e",
+      "sha256_final": "fd8e4405b669524318cdfbb0f15998fd7242e23fe6865fe19abd119ecd0dc857"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/CONSOLIDACION_NYLPUSHKA_2026-12-24.md",
+      "sha256_previo": "94a7d3a5fe7600f893c0e95d03740d144eeb7c77aa10b5e15d639e8e99516d3e",
+      "sha256_final": "f12d32c850c4a78559df3598fe23367dfaf8a6c8701faaf5803e9ed615a985a4"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/RECEPCION_PJS_HOJA_Y_AVATARES_2026-12-24.md",
+      "sha256_previo": "910a5af49581503071e1170c9e67458beabc20f00e6ec76254960c8d8884831b",
+      "sha256_final": "8bbed5d2674686094e620af2187a1ef86cdf2626eeea493c05d110cc26efc314"
+    }
+  ],
+  "nivel_actual": 4,
+  "hoja_nivel_4": "PENDIENTE"
+}

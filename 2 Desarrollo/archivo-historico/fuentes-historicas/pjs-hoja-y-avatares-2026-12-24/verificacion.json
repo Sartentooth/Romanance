@@ -1,0 +1,78 @@
+{
+  "fecha": "2026-12-24",
+  "copias": [
+    {
+      "origen": "D:\\Sarten\\Juegos de Rol\\D&D 5.5e - Romanance\\Romanance\\Cronicas de Rheem\\OneShot - Cronicas de Rheem\\PJ\\Anic - Anil_Golitah brujo sub clase patron infernal.png",
+      "destino": "1 Canon oficial\\arte\\personajes\\anic\\avatar-pj.png",
+      "sha256": "b4210cb41bb15863b714acc26fd3a4df5618f038eba3f89c8d13c120f5fea601"
+    },
+    {
+      "origen": "D:\\Sarten\\Juegos de Rol\\D&D 5.5e - Romanance\\Romanance\\Cronicas de Rheem\\OneShot - Cronicas de Rheem\\PJ\\Arryn avatar_hechicera.png",
+      "destino": "1 Canon oficial\\arte\\personajes\\arryn\\avatar-pj.png",
+      "sha256": "7dce727ec637c2863c7914541d141bb04d08f1c540e4598402891cd418e7f66c"
+    },
+    {
+      "origen": "D:\\Sarten\\Juegos de Rol\\D&D 5.5e - Romanance\\Romanance\\Cronicas de Rheem\\OneShot - Cronicas de Rheem\\PJ\\Elemence - La Picaro.jpeg",
+      "destino": "1 Canon oficial\\arte\\personajes\\elemence\\avatar-pj.jpeg",
+      "sha256": "9cc2c124d600b195628fd84d00ceb9b8fb2ecbd5fb2f817cca0ee5708ac229de"
+    },
+    {
+      "origen": "D:\\Sarten\\Juegos de Rol\\D&D 5.5e - Romanance\\Romanance\\Cronicas de Rheem\\OneShot - Cronicas de Rheem\\PJ\\Kornelius El Brujo Enano.jpeg",
+      "destino": "1 Canon oficial\\arte\\personajes\\kornelius\\avatar-pj.jpeg",
+      "sha256": "adf4cd65903bf7c73f136ac1a69330dbe98613751e8fd34f7becb1e3baad0c2a"
+    },
+    {
+      "origen": "D:\\Sarten\\Juegos de Rol\\D&D 5.5e - Romanance\\Romanance\\Cronicas de Rheem\\OneShot - Cronicas de Rheem\\PJ\\Maximus El Clerigo Blanco y Celeste.jpeg",
+      "destino": "1 Canon oficial\\arte\\personajes\\maximus\\avatar-pj.jpeg",
+      "sha256": "754f7d897a7bd205ecdff194a23c7263757f7a6f1998d0ffbda4ea8337d2a503"
+    },
+    {
+      "origen": "D:\\Sarten\\Juegos de Rol\\D&D 5.5e - Romanance\\Romanance\\Cronicas de Rheem\\OneShot - Cronicas de Rheem\\PJ\\Spriggan El Paladin Negro y Dorado.jpeg",
+      "destino": "1 Canon oficial\\arte\\personajes\\spriggan\\avatar-pj.jpeg",
+      "sha256": "edf3a15c591c96aad181ad0393cc3d74132d5372dfe41625f9ff7077cd0082b2"
+    },
+    {
+      "origen": "D:\\Sarten\\Juegos de Rol\\D&D 5.5e - Romanance\\Romanance\\Cronicas de Rheem\\OneShot - Cronicas de Rheem\\PJ\\Nyilpuskas Kovacs.pdf",
+      "destino": "2 Desarrollo\\fuentes\\documentos-originales\\Nylpushka_Kovacs_hoja_nivel-3.pdf",
+      "sha256": "ebb68e4deb92ff5629d780bd4dae3e66deebe0151275021bc299a8f1da3fe64c"
+    }
+  ],
+  "archivos": [
+    {
+      "archivo": "1 Canon oficial/lore/trasfondos-personajes-jugadores.md",
+      "sha256_previo": "5d36888d47dde74caecdc05c660c046a0ec86a196468c589e96a5f5b9962a17f",
+      "sha256_final": "cee15ec445b30c404b94acae0a94f9722372a1b1e204077650eea319ea25a72f"
+    },
+    {
+      "archivo": "1 Canon oficial/arte/personajes/avatares-pjs.md",
+      "sha256_previo": null,
+      "sha256_final": "f45e033991eb9fbf316550d46aa135d509fdac49fd7da73478a406fdf036c9f6"
+    },
+    {
+      "archivo": "1 Canon oficial/arte/README.md",
+      "sha256_previo": "ecbb7c8d4070270db6ebabb14a4977d0fa779f673ca634175600ed85ccbe886a",
+      "sha256_final": "4568c451e60d1cf8b83aa5cf1d54e52681916471fb06b6c2e1909b309537c72e"
+    },
+    {
+      "archivo": "1 Canon oficial/INDICE_CANON.md",
+      "sha256_previo": "7e33812928d410a16dd93696b279e1084b7b0b2a29c2aedfebfd42aae218dab0",
+      "sha256_final": "67295d715b3f13710f71027e5b44aee09155dd6016e301d1089c433737379d1e"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/CONSOLIDACION_NYLPUSHKA_2026-12-24.md",
+      "sha256_previo": "9b76f27933ef41b401c27ca559756c3f436bd13597059147d4fd89bc9e4715ee",
+      "sha256_final": "94a7d3a5fe7600f893c0e95d03740d144eeb7c77aa10b5e15d639e8e99516d3e"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/RECEPCION_PJS_HOJA_Y_AVATARES_2026-12-24.md",
+      "sha256_previo": null,
+      "sha256_final": "910a5af49581503071e1170c9e67458beabc20f00e6ec76254960c8d8884831b"
+    }
+  ],
+  "imagenes_editadas": false,
+  "pdf_editado": false,
+  "subclase_actual": "PENDIENTE",
+  "commits_push": false,
+  "enlaces_verificados": 148,
+  "enlaces_rotos": []
+}

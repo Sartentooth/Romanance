@@ -1,0 +1,71 @@
+{
+  "fecha": "2026-12-07",
+  "fuente": "2 Desarrollo/preparacion-de-sesiones/Romanance_Sesiones_2026-12-04_y_05_Aldren_Ruinas_Para_Codex.md",
+  "sha256_fuente": "9f1694feb8b5ebfdac87ed978d1c76ad73d0948983ecdc03e5f7caddecbb37b1",
+  "archivos": [
+    {
+      "archivo": "1 Canon oficial/oneshots/ruinas-y-aldren-2026-12-04-y-05.md",
+      "sha256_previo": null,
+      "sha256_final": "95d2c8c34b770ba6cfe2bbff807f268e5f4864c753e2207a84008d97569e1348"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/aldren-continuidad-tras-sesiones-2026-12-04-y-05.md",
+      "sha256_previo": null,
+      "sha256_final": "e768cee8a5fb814ce05248efb68b753c63b58e0b6e6d4c9d9a73fc6766dbc46d"
+    },
+    {
+      "archivo": "1 Canon oficial/pnjs/pnjs-principales.md",
+      "sha256_previo": "73468de6f3a7bb5a687278d453d394034368f9ecc4e982b900f27dc4966de2d3",
+      "sha256_final": "a9e8ad23873209bae175c314c064cd1caac9f8ce6c99e861952b3c281b334575"
+    },
+    {
+      "archivo": "1 Canon oficial/arcos/arco-i.md",
+      "sha256_previo": "2460116c59564c2abdfb07759c34091a8d44617022ed3cfb492dc03a52cb8fde",
+      "sha256_final": "6e39a5795fa54a7f1f4b4369e3dca7cd92b41b612cbc0bc6814a3ecede6f0fb5"
+    },
+    {
+      "archivo": "1 Canon oficial/plots-y-subplots/arco-i-registro-y-pendientes.md",
+      "sha256_previo": "0b60615bfd31cd6dcbc7026c4a5d87354ef20e6d7334fc98a2c91f3bd1586533",
+      "sha256_final": "69e66553bcd56b3f95acea0c3b0b38d2440a3c8ee94f9b14b532a3078e32e9ce"
+    },
+    {
+      "archivo": "1 Canon oficial/plots-y-subplots/arco-i-hilos-abiertos.md",
+      "sha256_previo": "ba1b6d2a089b468d53e369d246a03454ab0f95c39eedbd23c93c7717d0256f79",
+      "sha256_final": "a242ffccadc90fb46a2937a28ccb22faa91ab50e6262e8eb20d8a29b762b8c38"
+    },
+    {
+      "archivo": "1 Canon oficial/arcos/arco-i-planificacion.md",
+      "sha256_previo": "6a4902f29ce59b3df8bd72392ca29f5b3a63e59cff6f17bd5a7d90b9f251adc6",
+      "sha256_final": "5aaa8aecbf1c2e4267817c9b1027c887aa6ea9782af17ce17df31b7061cf77c3"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/README.md",
+      "sha256_previo": "e00f8c5a5f111a887a1d692c62df34a81169a904dd1412ee2859b02a4255404f",
+      "sha256_final": "02e14353d8211df0fe668cca03218f76325cfa8f1b0d151eb50d07ece0529570"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/revision-audios-2026-12-04-y-05/INFORME-PRELIMINAR.md",
+      "sha256_previo": "4a1f108f0220ee647fe249b81b5db618d856423dbb30320ee24eaeeb1d02eb6a",
+      "sha256_final": "ae44310f7548d2d67f3300c402a7bf195abf9fc553efd931c2b823dc24263456"
+    },
+    {
+      "archivo": "1 Canon oficial/INDICE_CANON.md",
+      "sha256_previo": "75bf73cd58558dd36b6fc311790a6c1d1d700182003aa6f24ccb0b7b2db6593c",
+      "sha256_final": "ab3ed4f8aeb5ead3bd3024ca531813ef81ad2fb89b1c927519d8dff4a0b298f2"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/REVISION_ALDREN_SESIONES_2026-12-07.md",
+      "sha256_previo": null,
+      "sha256_final": "517668603f04454953a0b3de276ecdca3f4970f9d7eff203bdd04a5da5ba60f3"
+    }
+  ],
+  "fuente_preservada": true,
+  "transcripciones_modificadas": false,
+  "commits_push": false,
+  "comprobaciones": {
+    "enlaces_revisados": 236,
+    "enlaces_rotos": [],
+    "citas_aprobadas_preservadas": 7,
+    "hashes_verificados": true
+  }
+}

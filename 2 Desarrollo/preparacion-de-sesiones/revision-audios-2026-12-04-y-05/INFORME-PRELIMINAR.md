@@ -2,6 +2,8 @@
 
 **Sesiones indicadas por el autor:** 4 y 5 de diciembre de 2026. **Revisión:** 06/12/2026. **Estado:** análisis preliminar pendiente de las notas del autor; no incorpora hechos automáticamente al canon.
 
+**Cotejo posterior, 07/12/2026:** las notas del autor completan combate y hallazgos y precisan Lunargenta, Drix y la información recibida por Aldren. Este análisis preliminar se conserva; sus dudas no prevalecen sobre el [registro confirmado](<../../../1 Canon oficial/oneshots/ruinas-y-aldren-2026-12-04-y-05.md>) ni sobre el [cotejo final](<../../gestion-documental/fase-1/REVISION_ALDREN_SESIONES_2026-12-07.md>). Las transcripciones originales permanecen intactas.
+
 La grabación larga se concentra en las teorías de Rheem y la conversación posterior con Aldren. El grupo le relata sus experiencias, recibe explicaciones sobre Morvath y la antigua Orden y plantea aprender, investigar y continuar su viaje. El cierre anuncia tiempo muerto y la compañía de Aldren durante un tiempo. El combate y la resolución del puzzle no quedan documentados con suficiente detalle en estos archivos.
 
 ## Grabaciones y alcance

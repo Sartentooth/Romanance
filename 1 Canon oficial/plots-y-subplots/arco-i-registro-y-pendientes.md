@@ -1,6 +1,6 @@
 # Arco I — registro de hechos y pendientes
 
-**Versión documental:** 1.10 local · **Fecha:** 2026-10-31 · **Estado:** CANON EN CONSOLIDACIÓN. Los hechos siguientes fueron confirmados expresamente por el autor; la crónica de jugadores conserva ampliaciones por cotejar.
+**Versión documental:** 1.11 local · **Fecha:** 2026-12-07 · **Estado:** CANON EN CONSOLIDACIÓN. Los hechos siguientes fueron confirmados expresamente por el autor; la crónica de jugadores conserva ampliaciones por cotejar.
 
 [Arco I](<../arcos/arco-i.md>) · [Cronología](<../arcos/cronologia-preludio-campana-i.md>) · [Cotejo de sesión 2](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_ARCO_I_SESION_2.md>).
 
@@ -34,7 +34,7 @@ Al día siguiente entregaron lo recogido a Ethen. Al pasar por la plaza central,
 
 Llegaron a **El Orco Sabio** y hablaron con Deren y Kharag; también hablaron con Jarsag. Este los interpeló por no haber investigado los cuerpos y, después de escucharlos, los mandó otra vez con Kharag. Descubrieron que los cuerpos tenían una **media luna en las ropas**. El relato no fija quién revisó los cuerpos ni cómo llegaron esos datos hasta ellos.
 
-Recordaron y mostraron el medallón. **La party ya sabía que era de Morvath y que lo había usado para atarse al convertirse en lich**, según aclaración directa del autor. Ese conocimiento no implica conocer la Orden de Bibliotecarios. Kharag reaccionó: «¿Otra vez Morvath? Esto es serio». Les dio el nombre de su amigo, **Aldren**, como la persona que podía ayudarlos. **No les habló de la Orden de Bibliotecarios ni reveló la pertenencia del medallón a ella.** Desconocía su paradero actual; su última localización era **al norte, cerca de la confluencia de dos ríos**. El autor precisó que solo el nombre de Aldren fue revelado. La party sigue sin conocer la existencia de la Orden de Bibliotecarios. No se fija una ruta elegida, un plazo de viaje ni la salida del grupo. Posteriormente el autor precisó que **la party elegirá por dónde ir**: opción terrestre directa de unos 560 km u opción combinada con barco y caminata desde Varsak. Las distancias y procedencias están en la [comparación cartográfica](<../mundo/mapas/distancias-y-rutas.md>). Son las opciones planteadas en ese punto de la investigación; no certifican el itinerario efectivamente seguido en el viaje posterior del 23/10.
+Recordaron y mostraron el medallón. **La party ya sabía que era de Morvath y que lo había usado para atarse al convertirse en lich**, según aclaración directa del autor. Ese conocimiento no implica conocer la Orden de Bibliotecarios. Kharag reaccionó: «¿Otra vez Morvath? Esto es serio». Les dio el nombre de su amigo, **Aldren**, como la persona que podía ayudarlos. **Mencionó el nombre de la Orden de Bibliotecarios, sin explicar su historia ni revelar formalmente la pertenencia del medallón a ella**, según precisión posterior del autor, corroborada por el relato ante Aldren. Desconocía su paradero actual; su última localización era **al norte, cerca de la confluencia de dos ríos**. La nota anterior que negaba toda mención de la Orden queda reemplazada por esa precisión. La party dispone entonces de su nombre, sin conocer todavía el trasfondo que Aldren explicará después. No se fija una ruta elegida, un plazo de viaje ni la salida del grupo. Posteriormente el autor precisó que **la party elegirá por dónde ir**: opción terrestre directa de unos 560 km u opción combinada con barco y caminata desde Varsak. Las distancias y procedencias están en la [comparación cartográfica](<../mundo/mapas/distancias-y-rutas.md>). Son las opciones planteadas en ese punto de la investigación; no certifican el itinerario efectivamente seguido en el viaje posterior del 23/10.
 
 ### El farol — después de salir de El Orco Sabio
 
@@ -57,3 +57,7 @@ Esta ficha conserva la sesión 2 y sus pendientes propios; el alias Jantry es el
 ## Conversación privada de Alba de Hierro — 31/10/2026
 
 El autor precisa que **Kharag no habló con el grupo sobre Alba de Hierro**: esa conversación fue únicamente con Spriggan. El autor precisa después que Spriggan contó algo **fuera de personaje, no onrol**: Rheem no conoce en ficción el +1 ni las demás propiedades por ese intercambio. Spriggan conserva su conocimiento de la charla privada; no se lo atribuye a sus compañeros. La transmisión en ficción queda resuelta con este alcance, sin exigir registrar el contenido informal fuera del rol.
+
+## Ruinas y conversación con Aldren — 04 y 05/12/2026
+
+[Registro canónico de ambas sesiones](<../oneshots/ruinas-y-aldren-2026-12-04-y-05.md>): combate terminado sin intervención de Aldren, regreso al quinto nivel, cueva obstaculizada, criptograma resuelto en el segundo intento, hallazgos y conversación. La traducción de las tablillas y los pasos futuros permanecen pendientes; no se asignan premios ni cambios de ficha desde el audio.

@@ -1,6 +1,6 @@
 # Arco I — hilos de investigación y límites
 
-**Versión documental:** 1.2 · **Fecha:** 2026-11-05 · **Estado:** CANON EN CONSOLIDACIÓN. Registro reservado al Director; distingue antecedentes, posibilidades y líneas suspendidas.
+**Versión documental:** 1.3 · **Fecha:** 2026-12-07 · **Estado:** CANON EN CONSOLIDACIÓN. Registro reservado al Director; distingue antecedentes, posibilidades y líneas suspendidas.
 
 ## Vigía fugado y atacantes
 
@@ -12,7 +12,7 @@ La causalidad reservada del ataque —despertar gradual, cristal que «vio» a R
 
 ## Pistas pendientes de interpretación
 
-- La media luna de las ropas y el medallón tienen los resultados de investigación efectivamente jugados en [sesión 2](<arco-i-registro-y-pendientes.md>). No implican que la Orden se reveló entonces.
+- La media luna de las ropas y el medallón tienen los resultados de investigación efectivamente jugados en [sesión 2](<arco-i-registro-y-pendientes.md>). Kharag mencionó el nombre de la Orden, sin explicar su historia; el contexto se amplió posteriormente con Aldren.
 - El cristal del Quinto Juramento «vio» a Rheem como explicación de dirección. La antigua sugerencia de activar un recuerdo mediante Historia/Arcanos no consta jugada y no se vuelve tirada obligatoria.
 - El farol apagado se encendió cuando Anic recolocó el cristal azul; **solo él vio el flash**, luego lo contó. Su explicación no fue revelada. No se añade CD ni visión simultánea de todo Rheem a ese hecho.
 - La posible vuelta al lugar de la emboscada era una contingencia de preparación: el paso de animales, carroñeros u otras personas no se declara ocurrido. Tampoco se confirma un retorno de Rheem por figurar como opción.
@@ -49,3 +49,13 @@ El Culto es humano y no deriva de una rama disidente aureliana. Corwin podría t
 
 
 **Actualización del 05/11/2026:** decisiones del autor en la [entrega del 04/11](<../../2 Desarrollo/archivo-historico/fuentes-historicas/lunargenta-custodia-2026-11-05/Romanance_Custodios_Lunargenta_Orden_Morvath_Consolidacion_2026-11-04.md>); [cotejo, cobertura y pendientes](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_LUNARGENTA_CUSTODIA_2026-11-05.md>). Las fuentes anteriores quedan como historial; no se añaden mecánicas ni revelaciones de mesa.
+
+## Hilos tras las ruinas — 07/12/2026
+
+- **Cámara:** tres tablillas, todavía sin traducción ante Rheem, y un libro bilingüe con registros anteriores a Romanance. Contenidos aprobados y conocimiento efectivo se distinguen en el [registro de sesiones](<../oneshots/ruinas-y-aldren-2026-12-04-y-05.md>).
+- **Boquete del quinto nivel:** evitado y obstaculizado con bibliotecas; origen, conexiones y cierre definitivo pendientes.
+- **Corwin:** interpreta el criptograma sin tirada y sin detectar el acróstico. No prueba ascendencia aureliana. La hipótesis familiar y la comparación con las placas de Lorren siguen abiertas, sin viaje a Halden consumado.
+- **Aldren:** relaciona la simbología lunar y quiere investigar junto a Rheem; desconoce el Culto. No recibió detalles de las habilidades ni del suicidio de los atacantes. Tampoco hay revelación del santuario profanado de Aetherion.
+- **Drix:** mención jugada del mago viajero. Su relación con las bromas de los cofres es verdad del Director, sin atribución explícita ante la party ni transferencia de toda la obra de Aldren.
+
+La [continuidad prevista](<../../2 Desarrollo/preparacion-de-sesiones/aldren-continuidad-tras-sesiones-2026-12-04-y-05.md>) incluye investigación, enseñanza y protección de las ruinas antes de la aldea pesquera. No convierte las semanas propuestas en tiempo ya transcurrido ni modifica la suspensión del Heredero.

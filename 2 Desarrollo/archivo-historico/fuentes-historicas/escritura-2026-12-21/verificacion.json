@@ -1,0 +1,104 @@
+{
+  "fecha": "2026-12-21",
+  "documento_activo": "1 Canon oficial/lore/alfabeto-aureliano.md",
+  "archivos_modificados": [
+    {
+      "archivo": "1 Canon oficial/lore/alfabeto-aureliano.md",
+      "sha256_previo": "fdee053cc8ab18bdaf50d948dea0f4fc05afe7edfe3b0c2454274787c59f11ba",
+      "sha256_final": "691961acdd38a70cc28a8baa01d54279b3c90a1241f43c66d7eac7028bcaff63"
+    },
+    {
+      "archivo": "1 Canon oficial/INDICE_CANON.md",
+      "sha256_previo": "f431e6bbdb6a1a2bd576eb2d81a41688a44820b237747cccd8139509dbb5371d",
+      "sha256_final": "5e1b0c4a2387b5c53f25e1af4f79dc2156f8dd8610602e6bf0cb94d2bd9f7e25"
+    },
+    {
+      "archivo": "2 Desarrollo/herramientas-campana/sistema-de-escritura/README.md",
+      "sha256_previo": "ebe68dc87105f40a21c6077b1a86599c4e84f4d12fd0194b1417add714965b9e",
+      "sha256_final": "e160e0548cae566f307cdae5dc6e7f55ca9d7827de17d61978e8bd67f1a988ff"
+    },
+    {
+      "archivo": "1 Canon oficial/arte/README.md",
+      "sha256_previo": "52178ace04aa2d2760f8714288203c7a05c7a36a22398f07bc748af4b2ed7fb3",
+      "sha256_final": "ac07bb29d47ad609b52370bd74bceb270fa49a865a23335f8bcb7b8b11d6f968"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/aurelianos.md",
+      "sha256_previo": "6d5e3b1bdf768bcf95f87365054291f8ef14576c07ec4f9957c4237bce594391",
+      "sha256_final": "cf4e1fa965e7f648fe801afe5a5cd055bced264239049d47d18a55a43365b96c"
+    },
+    {
+      "archivo": "1 Canon oficial/arte/direccion-visual/estado-y-decisiones.md",
+      "sha256_previo": "faa1e6f9742812540f6809aba862aabab68c0792a394332d7e60cebeea67da66",
+      "sha256_final": "6c149d373a7bd02b328e1f5b9808a550394c83afd334af78ee8b1c5e75cca65b"
+    },
+    {
+      "archivo": "1 Canon oficial/arte/direccion-visual/indumentaria-aureliana.md",
+      "sha256_previo": "e3f9db20dc8a2071f3f83ca4279dd1637236497915c43b03847c9e965ba14313",
+      "sha256_final": "0690783a330c75af3324beff7c6fd9798a92ddac3ec2e954d395057dbe5452e4"
+    },
+    {
+      "archivo": "2 Desarrollo/arte/prompts-y-revisiones/2026-10-29/aurelianos/analisis-y-prompts.md",
+      "sha256_previo": "ccaf96a9bf21def4ae28734177d5904cd18987292e00f818a7404d649f0b181a",
+      "sha256_final": "f1fa38413d5161a6913acd5eb3b0679c37701f40a56c4e8f0646493d538b3e4e"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/RECEPCION_ESCRITURA_AURELIANA_2026-10-09.md",
+      "sha256_previo": "8a728e48475f34ebf2510d1e880e7b69983935f649948ce37d1607ed8c371108",
+      "sha256_final": "bced2f29a9cb2098a74afb7ae49211ee6126503f546bb40c24f4d80fe8d84d2a"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/REVISION_CIERRE_ESCRITURA_AURELIANA.md",
+      "sha256_previo": "aacc6961c6c3933fd35164767209d63f9922aa4b77f074184f37c08ab5a9aacf",
+      "sha256_final": "8532d555a2cd6f0406d695217f816c1ad2ef1c086fe2223a9d64c85dac17bd98"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/REVISION_LIMPIEZA_MIXTOS_2026-10-31.md",
+      "sha256_previo": "59dedeee73b4d6cb8abb4d5e840d0bbee4aebf6f53cb67250d927f759dbc9e23",
+      "sha256_final": "e1e63ebe82e73766cd3f78a0beb948d76d403e461a11ee7034ebd3630e4c7f9e"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/REVISION_REUBICACION_DOCUMENTOS_MIXTOS_2026-10-14.md",
+      "sha256_previo": "077606a3d4a1d92b4cf902b0f5598ab40029365e2ed145dc671ae5d2c66b2261",
+      "sha256_final": "bb62d5aee466bb774d868ff6f4bb1b2f328935a208455a6bbde471686597a04c"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/CONSOLIDACION_ESCRITURA_V1_0_2026-12-21.md",
+      "sha256_previo": null,
+      "sha256_final": "79b5dd39b75e67fed334023991182a00d28fa8f6d18246b15a08f02b3292d9ca"
+    }
+  ],
+  "fuente_original": {
+    "archivo": "1 Canon oficial/lore/Escritura_Aureliana_Canon_v1.0.md",
+    "sha256": "244efbbc4133a438aff12ba2e92e0601270254c4c996f96ff0af838bdeb9bd27"
+  },
+  "eliminados_de_rutas_activas": [
+    "1 Canon oficial/arte/escritura-aureliana.md",
+    "1 Canon oficial/lore/Escritura_Aureliana_Canon_v1.0.md",
+    "1 Canon oficial/lore/alfabeto-aureliano oficial v1.0.md"
+  ],
+  "duplicado_exacto_eliminado": "1 Canon oficial/lore/alfabeto-aureliano oficial v1.0.md",
+  "recursos_recuperados_de_HEAD": {
+    "Alfabeto_Aureliano.svg": "1299b56a4a27098b24195dae58f3bc39d94e52c06fc1ba5b4408d9a3b9e1085e",
+    "Alfabeto_Aureliano_preview.png": "7a9533d8550a618c3b854e73d346ed824014dcddd8d010dda044efded0359155"
+  },
+  "arte_y_fuentes_intactos": {
+    "1 Canon oficial/arte/escritura-aureliana/Alfabeto Aurelià en pergamí místico.png": "b4e7d09ef5a27d410ca287deee6327395b47723fba619d38670e78fae7dbfa3e",
+    "1 Canon oficial/arte/escritura-aureliana/Alfabeto_Aureliano.png": "10e8b8d54283938e38fec43bc0baf3c476632c936e51ce0f7005370c402994cf",
+    "1 Canon oficial/arte/escritura-aureliana/Aureliano_Imprenta_Prueba_Comparacion.png": "9f31ed4bb7ae5aed7ddbf48fd79879b81507c64121de70b8872aa4fdc9382802",
+    "1 Canon oficial/arte/escritura-aureliana/Numerales aurealianos_ cristal y círculo.png": "8aa648edcc92d088d0ca059f22b6f8f16ebc0616a07062f972881d64e30ccdab",
+    "1 Canon oficial/arte/escritura-aureliana/Signos_Aurelianos_Refinamiento.svg": "b333e9f526cfc31a3356fab86f9103a81b222d7bbefdbda230448cdb9f1d9577",
+    "1 Canon oficial/arte/escritura-aureliana/Aureliano_Imprenta_Windows_Completa/Aureliano_Imprenta_Windows_Bold.ttf": "3bb9504ad7a10053d1397821232cb19e63684225093347f6d7b111a4d73cc4c8",
+    "1 Canon oficial/arte/escritura-aureliana/Aureliano_Imprenta_Windows_Completa/Aureliano_Imprenta_Windows_BoldItalic.ttf": "d07a94852c45f3dbfb435bd9505277dd0383f9da636dbfb37e97c3a62bd18afa",
+    "1 Canon oficial/arte/escritura-aureliana/Aureliano_Imprenta_Windows_Completa/Aureliano_Imprenta_Windows_Italic.ttf": "7e838cce29163ae38efdd60387c905edf1ef32771ebb83cd49cfd4377079336c",
+    "1 Canon oficial/arte/escritura-aureliana/Aureliano_Imprenta_Windows_Completa/Aureliano_Imprenta_Windows_Regular.ttf": "7b26efa40a8f734c1fe890bd129d943b000555eff912d84395e21e7d6f9e4641",
+    "1 Canon oficial/arte/escritura-aureliana/Aureliano_Imprenta_Windows_Completa/LEEME_Aureliano_Imprenta_Completa.md": "89b8c50c6d5a1da4d472ba06d75e77bc013185b92b4b4cb9aaa9540c86a17a69",
+    "1 Canon oficial/arte/escritura-aureliana/Aureliano_Imprenta_Windows_Completa/LICENCIA_AUXILIARES_DejaVu.txt": "38ee0de1fe4c156c034004a2dd7443c9b78082d1edf787160f63b4caa800a430"
+  },
+  "cursiva": "EN DESARROLLO",
+  "commits_push": false,
+  "comprobacion_enlaces": {
+    "cantidad": 278,
+    "rotos": []
+  }
+}

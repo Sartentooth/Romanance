@@ -1,6 +1,6 @@
 # Arco I — investigación y descubrimientos
 
-**Versión documental:** 1.12 local · **Fecha:** 2026-10-26 · **Estado:** CANON EN CONSOLIDACIÓN; flujo y conocimientos iniciales confirmados por el autor. La planificación y sus precedencias tienen un registro separado.
+**Versión documental:** 1.13 local · **Fecha:** 2026-12-07 · **Estado:** CANON EN CONSOLIDACIÓN; flujo y conocimientos iniciales confirmados por el autor. La planificación y sus precedencias tienen un registro separado.
 
 ## Flujo actual
 
@@ -13,7 +13,7 @@ La party comienza a recorrer el mundo, investigar y encontrar respuestas a los h
 | Fundadores | Saben que hubo fundadores; desconocen el resto de su historia. |
 | Morvath | Conocen algo de su lore por lo vivido en el Preludio y por lo que él les contó, según el detalle siguiente. No se les atribuye toda la historia reservada al Director. |
 | Medallón | Saben que era de Morvath y que lo usó para atarse al convertirse en lich, según aclaración directa del autor. No conocen su pertenencia a la Orden. |
-| Orden de Bibliotecarios | No conocen su existencia; Kharag tampoco se la reveló en la sesión 2, según precisión del autor. |
+| Orden de Bibliotecarios | Al cierre del Preludio no la conocen. En sesión 2 Kharag menciona su nombre, sin explicar la institución; la conversación posterior con Aldren amplía ese conocimiento. |
 | Culto Lunar | No conocen su existencia. Saber como Director quién los atacó no implica que la party lo haya identificado. |
 | Cinco Juramentos | Saben que hablan de principios y de la Luz; conocen muy poco de esta última. |
 | Gran Farol | El farol de la plaza central de Romanance es una referencia clara al principio de la Luz. No se supone por ello que comprendan toda su filosofía. |
@@ -31,7 +31,7 @@ Esta información no incluye el nombre de la **Orden de Bibliotecarios** ni del 
 
 ## Revelaciones al cierre de la investigación local — sesión 2
 
-Kharag les dio el nombre de **Aldren** como destino de su búsqueda, con la pista de su última localización al norte cerca de la confluencia de dos ríos. Confirmado por el autor el 2026-10-08; no es solo preparación futura. **No les habló de la Orden de Bibliotecarios ni identificó ante ellos el medallón como perteneciente a esa Orden.** La party sigue sin conocer la Orden y el Culto Lunar. La nota aportada dice que se había diseñado una identificación del medallón con la Orden para esta sesión: eso es preparación, no una revelación efectivamente jugada. La precisión del autor prevalece. Véase el [registro de sesión 2](<../plots-y-subplots/arco-i-registro-y-pendientes.md>).
+Kharag les dio el nombre de **Aldren** y su última localización al norte cerca de la confluencia de dos ríos. La precisión posterior del autor y el relato de Rheem ante Aldren confirman que también mencionó **«Orden de Bibliotecarios»**, sin desarrollar su historia ni identificar formalmente el medallón con ella. Esta precisión reemplaza la negación anterior de cualquier mención. El Culto Lunar seguía sin identificar. Véase el [registro de sesión 2](<../plots-y-subplots/arco-i-registro-y-pendientes.md>).
 
 ## Visiones del Preludio — CE01 cerrado
 
@@ -55,7 +55,7 @@ Ambos saben de Morvath y lo que pasó. Conocen la antigua Orden por historia, se
 
 El 2026-10-06 se recibieron tres PDF y tres DOCX con crónicas y preparación de estas sesiones. El encuentro está respaldado por el registro detallado del Quinto Juramento; su p. 4 registra la identificación como «Aureliano», confirmada por el autor (QJ01 resuelto). Véase [revisión de las seis fuentes](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_PRELUDIO_SEIS_FUENTES.md>). El conocimiento confirmado se limita a la palabra; no se amplía por inferencia. El [Anexo Aureliano](<../../2 Desarrollo/archivo-historico/fuentes-historicas/consolidados-2026-10-14/Anexo_Aureliano_Romanance.md>) conserva su función como fuente de lore y rito.
 
-El autor aclaró los hechos de la sesión 2 el 2026-10-08: campamento, pérdida del laúd, virotes con adormecedor, hospital, entrega a Ethen y pista de Kharag. Se conservan en el [registro activo de hechos y pendientes](<../plots-y-subplots/arco-i-registro-y-pendientes.md>). La intervención posterior de Anic en el farol y su visión individual de la Luna Rota están confirmadas; después se lo contó a la party. También se corrigió el familiar pseudodragón y se recibieron las conversaciones de Spriggan, con reencuentro en El Orco Sabio. La crónica DOCX fue leída íntegramente y cotejada en [la revisión de sesión 2](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_ARCO_I_SESION_2.md>); agrega episodios cuya confirmación queda pendiente. C23 está parcialmente resuelto, sin adoptar toda la crónica ni las rutas y revelaciones preparadas como hechos jugados. El nombre de Aldren sí fue revelado por Kharag; la Orden no. La media luna y la reacción ante Morvath no prueban que la party conozca la Orden o el Culto Lunar.
+El autor aclaró los hechos de la sesión 2 el 2026-10-08: campamento, pérdida del laúd, virotes con adormecedor, hospital, entrega a Ethen y pista de Kharag. Se conservan en el [registro activo de hechos y pendientes](<../plots-y-subplots/arco-i-registro-y-pendientes.md>). La intervención posterior de Anic en el farol y su visión individual de la Luna Rota están confirmadas; después se lo contó a la party. También se corrigió el familiar pseudodragón y se recibieron las conversaciones de Spriggan, con reencuentro en El Orco Sabio. La crónica DOCX fue leída íntegramente y cotejada en [la revisión de sesión 2](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_ARCO_I_SESION_2.md>); agrega episodios cuya confirmación queda pendiente. C23 está parcialmente resuelto, sin adoptar toda la crónica ni las rutas y revelaciones preparadas como hechos jugados. Kharag reveló el nombre de Aldren y mencionó el de la Orden, según la precisión posterior; no explicó su historia. La media luna y la reacción ante Morvath no prueban que la party conozca la Orden o el Culto Lunar.
 
 [Manifiesto](<../INDICE_CANON.md>) · [Cronología activa](<cronologia-preludio-campana-i.md>) · [Plan de migración](<../../2 Desarrollo/gestion-documental/fase-1/PLAN_MIGRACION_FASE_1.md>).
 
@@ -75,3 +75,9 @@ Este arco abre la primera trilogía, cuyo cierre está previsto en Aldenor. Cada
 ## Compilados de plots consolidados — 2026-10-26
 
 [Emboscada inicial](<../oneshots/arco-i-sesion-1-emboscada.md>), [hilos abiertos](<../plots-y-subplots/arco-i-hilos-abiertos.md>) y [planificación vigente](<arco-i-planificacion.md>) completan el traslado de los dos compilados. Las fuentes están archivadas íntegras; esta tabla de conocimientos describe el punto inicial documentado, no todas las revelaciones de sesiones posteriores. El viaje del 23/10 tiene análisis separado y sus diálogos inseguros no amplían por inferencia lo conocido por la party. [Cobertura](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_PLOTS_ARCO_I_2026-10-26.md>).
+
+## Revelaciones en las ruinas — sesiones del 04 y 05/12/2026
+
+El combate y el criptograma están resueltos. Rheem encuentra tres tablillas aún sin traducción y un libro bilingüe con registros anteriores a Romanance. Aldren explica la historia de Morvath y la Orden y la relación entre los Aurelianos y los fundadores. La tabla inicial conserva su alcance temporal y no describe el conocimiento actual completo. [Registro de hechos y matriz de conocimiento](<../oneshots/ruinas-y-aldren-2026-12-04-y-05.md>).
+
+El Culto sigue sin identificar tanto para Rheem como para Aldren. No se han revelado el santuario profanado próximo a Aetherion ni la secuencia reservada de su ancla. Colaboración, enseñanza y viaje con Aldren son la [dirección siguiente](<../../2 Desarrollo/preparacion-de-sesiones/aldren-continuidad-tras-sesiones-2026-12-04-y-05.md>), todavía no tiempo ya transcurrido.

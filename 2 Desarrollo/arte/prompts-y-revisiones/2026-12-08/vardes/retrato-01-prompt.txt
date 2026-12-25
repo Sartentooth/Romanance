@@ -1,0 +1,13 @@
+Vardes, el Acreedor — retrato 01
+ACTUALIZACIÓN POSTERIOR: aprobado expresamente por el autor como la apariencia con la que se muestra ante Anic. La verdadera forma demoníaca sigue sin revelarse y no queda definida. El estado inicial inferior se conserva como procedencia del encargo.
+Imagen vigente: 1 Canon oficial/arte/personajes/vardes/vardes-el-acreedor-retrato-01.png. Trasladada desde Desarrollo al aprobarse, sin modificar la imagen; SHA-256 verificado.
+08/12/2026. Concepto para revisión del autor.
+Herramienta: ImageGen integrada. Prompt aportado por el autor, conservado sin cambios de contenido.
+Cotejo: 2 Desarrollo/preparacion-de-sesiones/Romanance_Anic_y_Vardes_Para_Codex.md. No se modifica canon ni se fija procedencia planar.
+
+Retrato vertical 4:5 de Vardes, el Acreedor, una entidad infernal del mundo de Romanance. Plano de tres cuartos, desde la cintura, a la altura de los ojos. Vardes acaba de decirle a alguien que tiene delante: «¿Te acordás de lo que me prometiste?». Ahora espera. Mira al espectador con atención, la boca cerrada y la cabeza apenas inclinada, como si de verdad quisiera oír la respuesta. Tiene una mano abierta entre ambos, a la altura de la cintura, con la palma hacia arriba y los dedos relajados. El gesto podría ser tanto un ofrecimiento de ayuda como el reclamo de algo que le pertenece.
+
+Silueta alta y angulosa. Rostro de facciones finas, pómulos marcados, piel gris ceniza con sombras cálidas y ojos de ámbar oscuro. Dos cuernos cortos, de superficie estriada, le nacen detrás de las sienes y siguen la curva del cráneo. Lleva un manto oscuro, pesado y gastado en los bordes. El cuello abierto deja ver una hendidura fina debajo de la clavícula, casi inadvertida, que recuerda la marca de Anic. Que su presencia infernal se perciba en esos detalles y que su expresión conserve una calma inquietantemente humana.
+
+Ilustración artesanal para Las Crónicas de Rheem — El Ciclo de Romanance. Grafito y lápices de colores sobre papel marfil de grano fino, con lavados suaves de acuarela. Trazo visible y preciso en los ojos, los nudillos y los pliegues de la palma. Paleta de ceniza, ocre y granate apagado. Luz lateral tenue que alcanza primero la mano y después un lado del rostro. Fondo oscuro apenas sugerido, con bordes que se pierden en el papel. Composición íntima y sobria. Evitar armadura, armas, llamas, calaveras, sonrisa malévola, pose de combate, acabado digital brillante y moteado blanco. Sin texto ni letras.
+

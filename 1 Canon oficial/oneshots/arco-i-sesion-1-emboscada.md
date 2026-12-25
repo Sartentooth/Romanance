@@ -1,6 +1,6 @@
 # Arco I — sesión 1: emboscada en el bosque
 
-**Versión documental:** 1.0 · **Fecha de consolidación:** 2026-10-26 · **Estado:** CANON DE CAMPAÑA EN CONSOLIDACIÓN. Hechos registrados en los dos compilados de plots; desenlace de los atacantes precisado por el autor.
+**Versión documental:** 1.1 · **Fecha de consolidación:** 2026-12-24 · **Estado:** CANON DE CAMPAÑA EN CONSOLIDACIÓN. Hechos registrados en los dos compilados de plots; desenlace de los atacantes precisado por el autor.
 
 **Reservado al Director:** la identidad del Culto Lunar no fue revelada a los personajes. Se conservan los nombres usados entonces: Jantry es el alias anterior de Elemence; Kvothe se registra como Corwin.
 
@@ -12,7 +12,7 @@ Participaron seis PJ de nivel 2–3. Se dividieron en tres pares para buscar má
 
 - Elián y Jantry.
 - Anic y Corwin.
-- Nyilpuska Kovacs y Patricio, incorporados para esta salida; Patricio es llamado Pato en el relato posterior del autor.
+- Nylpushka Kovacs y Patricio, incorporados para esta salida; Patricio es llamado Pato en el relato posterior del autor.
 
 Completaron con éxito tres rondas de búsqueda y obtuvieron todo lo pedido. Spriggan no participó en la emboscada; su ausencia no se extiende al posterior reencuentro en El Orco Sabio. Maximus estaba ausente.
 
@@ -29,7 +29,7 @@ El combate fue duro. El registro de mesa conserva golpes de 10–15 puntos de da
 | Corwin | Agotó los usos de Recuperación disponibles; la fuente menciona 1d10. |
 | Jantry | La fuente registra recursos conservados y Ataque Furtivo con ventaja repetido gracias al sigilo. |
 | Patricio | No recibió daño. |
-| Nyilpuska | Recibió algo de daño, sin cantidad fijada. |
+| Nylpushka | Recibió algo de daño, sin cantidad fijada. |
 
 Estos valores describen lo registrado en aquella partida; no actualizan fichas, interpretan reglas del SRD ni establecen recursos actuales.
 
@@ -50,3 +50,5 @@ La recomendación histórica es restringirlo o reservarlo para una escalada deli
 ## Procedencia
 
 [Plots original](<../../2 Desarrollo/archivo-historico/fuentes-historicas/plots-arco-i-2026-10-26/Plots_y_Arcos_Arco_I_Aurelianos.md>), cronología y ajustes de mesa; [consolidado de plots](<../../2 Desarrollo/archivo-historico/fuentes-historicas/plots-arco-i-2026-10-26/Romanance_Consolidado_Plots_Sesiones_Arco_I.md>), §§3–4. Las fuentes concuerdan en el episodio, pero su suma de muertos se precisa con la decisión del autor ya registrada en [cronología](<../arcos/cronologia-preludio-campana-i.md>). [Cobertura y archivo](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_PLOTS_ARCO_I_2026-10-26.md>).
+
+**Normalización del nombre — 24/12/2026:** el autor confirma Nylpushka Kovacs. La grafía anterior «Nyilpuska» permanece en las fuentes originales. El cambio no modifica hechos, fecha de juego ni nivel de aquellas sesiones. [Trasfondo y estado actual](<../lore/trasfondos-personajes-jugadores.md#nylpushka-pushka-kovacs--cazador-y-escriba>).

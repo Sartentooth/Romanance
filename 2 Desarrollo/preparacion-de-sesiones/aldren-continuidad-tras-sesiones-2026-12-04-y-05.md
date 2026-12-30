@@ -1,11 +1,13 @@
 # Continuidad tras las ruinas de Aldren
 
-**Versión documental:** 0.1 · **Fecha:** 2026-12-07 · **Estado:** EN DESARROLLO; dirección futura confirmada por el autor, sin escenas nuevas ejecutadas.
+**Versión documental:** 0.2 · **Fecha:** 2026-12-25 · **Estado:** PREPARACIÓN HISTÓRICA del 07/12; los resultados efectivamente jugados constan en la sesión del 23/12.
 
+
+**Actualización:** tres días aproximados de estudio, traducción parcial, exploración, sellado y llegada a la aldea ya ocurrieron. Las semanas propuestas y demás opciones conservan su alcance histórico. [Resultado jugado](<../../1 Canon oficial/oneshots/tablillas-y-secreto-de-anic-2026-12-23.md>) · [Preparación vigente de la aldea](<arco-ii-aldea-pesquera.md>).
 [Punto de partida jugado](<../../1 Canon oficial/oneshots/ruinas-y-aldren-2026-12-04-y-05.md>) · [Entrega original](<./Romanance_Sesiones_2026-12-04_y_05_Aldren_Ruinas_Para_Codex.md>).
 
 
-**Estado: intención confirmada del Director; no son escenas ya jugadas.**
+**Estado original del 07/12: intención confirmada del Director, entonces sin jugar.**
 
 ## Motivación de Aldren
 
@@ -56,4 +58,3 @@ Finalidades:
 Aldren acompañará a Rheem durante un tiempo. No se fija un itinerario posterior completo, la duración de su compañía, una llegada ya jugada al pueblo, ni un viaje efectivo a Halden. La propuesta anterior de un regreso separado de Aldren a Romanance no debe aplicarse automáticamente frente a esta nueva dirección.
 
 No cerrar niveles individuales, PG máximos, PX, recompensas o cambios de ficha a partir de la conversación de cierre de los audios.
-

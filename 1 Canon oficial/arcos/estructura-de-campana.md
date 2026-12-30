@@ -1,6 +1,6 @@
 # Estructura de campaña
 
-**Versión documental:** 1.3 local · **Fecha:** 2026-10-26 · **Estado:** CANON EN CONSOLIDACIÓN. Estructura y dirección confirmadas; acontecimientos futuros en desarrollo.
+**Versión documental:** 1.4 local · **Fecha:** 2026-12-25 · **Estado:** CANON EN CONSOLIDACIÓN. Estructura y dirección confirmadas; acontecimientos futuros en desarrollo.
 
 ## Secuencia vigente
 
@@ -43,3 +43,7 @@ Crónicas formulaba el objetivo de desenmarañar el origen de la Luna Fracturada
 ## Arco III — suceso futuro aprobado
 
 [Manifestación de Morvath mediante la Luz](<../plots-y-subplots/morvath-manifestacion-de-la-luz-arco-iii.md>), una sola vez en Aldenor, en un momento de fricción crítica. Aporta claridad y reconocimiento emotivo a Rheem sin resolver el conflicto. **PENDIENTE DE DESARROLLO**, no jugado. Decisión del autor del 2026-10-11.
+
+## Transición jugada del 23/12/2026
+
+El Arco I concluye con la expedición y el sellado de las ruinas de Aldren; la llegada efectiva a la aldea pesquera abre oficialmente el **Arco II — El Culto Lunar**. Su desarrollo empieza allí, sin adelantar la identificación de la organización por los PJ. La gran revelación del Silente se mantiene para el Arco III según la dirección del autor. No se cierran el pasado de Halden, el pacto de Anic ni el Heredero por finalizar un arco. [Registro](<../oneshots/tablillas-y-secreto-de-anic-2026-12-23.md>) · [Estado del Arco II](<arco-ii.md>).

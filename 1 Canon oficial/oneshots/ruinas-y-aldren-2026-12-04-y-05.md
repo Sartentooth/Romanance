@@ -1,6 +1,6 @@
 # Ruinas aurelianas y conversación con Aldren
 
-**Versión documental:** 1.1 · **Fecha:** 2026-12-24 · **Estado:** CANON DE CAMPAÑA para hechos y textos expresamente confirmados. Registro reservado al Director.
+**Versión documental:** 1.2 · **Fecha:** 2026-12-30 · **Estado:** CANON DE CAMPAÑA para hechos y textos expresamente confirmados. Registro reservado al Director.
 
 **Fechas reales de juego:** 04 y 05/12/2026; sin asignación de cada escena a un día concreto. La fecha de ficción sigue pendiente. El registro reúne el cierre del combate, la exploración del quinto nivel y las revelaciones efectivamente compartidas.
 
@@ -187,3 +187,7 @@ Aldren invita a colaborar en las ruinas y ofrece enseñar a Elián, Corwin y Ele
 Siguen abiertos el destino físico y la datación precisa del libro y las tablillas, la cueva, el sellado definitivo, el aprendizaje, la aldea y la duración de la compañía de Aldren. No se adjudican niveles, PG, PX, botín, gastos ni inventarios. El Heredero continúa en suspenso, ligado al posible regreso del jugador de Maximus, sin sustituto.
 
 **Normalización del nombre — 24/12/2026:** el autor confirma Nylpushka Kovacs. La grafía anterior «Nyilpuska» permanece en las fuentes originales. El cambio no modifica hechos, fecha de juego ni nivel de aquellas sesiones. [Trasfondo y estado actual](<../lore/trasfondos-personajes-jugadores.md#nylpushka-pushka-kovacs--cazador-y-escriba>).
+
+## Versión narrativa recibida — 30/12/2026
+
+[El cuaderno de Aldren, PDF original](<../../2 Desarrollo/fuentes/documentos-originales/Las_cronicas_de_Rheem_-_El_cuaderno_de_Aldren.pdf>) conserva una narración en primera persona de este encuentro. Su contenido coincide con los hechos ya registrados: cierre del combate, puzzle, hallazgos y conversación. No se usa para inventar diálogos literales ni ampliar conocimientos, y su grafía antigua «Nyilpuska» no revoca Nylpushka Kovacs. El punto de la historia es el de las sesiones del 04–05/12, anterior a los resultados del 23/12.

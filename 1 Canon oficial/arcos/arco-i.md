@@ -1,8 +1,8 @@
 # Arco I — investigación y descubrimientos
 
-**Versión documental:** 1.13 local · **Fecha:** 2026-12-07 · **Estado:** CANON EN CONSOLIDACIÓN; flujo y conocimientos iniciales confirmados por el autor. La planificación y sus precedencias tienen un registro separado.
+**Versión documental:** 1.14 local · **Fecha:** 2026-12-25 · **Estado:** ARCO CONCLUIDO en la sesión real del 23/12/2026; registro canónico de su flujo y conocimientos históricos. La planificación conserva su alcance temporal.
 
-## Flujo actual
+## Flujo del arco
 
 La party comienza a recorrer el mundo, investigar y encontrar respuestas a los hechos que todavía no comprende. **Los Fundadores se descubren como historia dentro del Arco I**, no como un arco separado en esta etapa. Sus hechos se registran en [Fundadores de Romanance](<../lore/fundadores-de-romanance.md>).
 
@@ -81,3 +81,9 @@ Este arco abre la primera trilogía, cuyo cierre está previsto en Aldenor. Cada
 El combate y el criptograma están resueltos. Rheem encuentra tres tablillas aún sin traducción y un libro bilingüe con registros anteriores a Romanance. Aldren explica la historia de Morvath y la Orden y la relación entre los Aurelianos y los fundadores. La tabla inicial conserva su alcance temporal y no describe el conocimiento actual completo. [Registro de hechos y matriz de conocimiento](<../oneshots/ruinas-y-aldren-2026-12-04-y-05.md>).
 
 El Culto sigue sin identificar tanto para Rheem como para Aldren. No se han revelado el santuario profanado próximo a Aetherion ni la secuencia reservada de su ancla. Colaboración, enseñanza y viaje con Aldren son la [dirección siguiente](<../../2 Desarrollo/preparacion-de-sesiones/aldren-continuidad-tras-sesiones-2026-12-04-y-05.md>), todavía no tiempo ya transcurrido.
+
+## Cierre confirmado — sesión del 23/12/2026
+
+La expedición concluyó tras aproximadamente tres días de estudio, traducción parcial de imprenta, exploración de cavernas, reclamo de Vardes y conflicto interno. Aldren selló/ocultó las ruinas; Luminor respondió genuinamente a Elián. La mañana del cuarto día partieron y llegaron a la aldea pesquera. **Esa llegada cierra el Arco I e inicia oficialmente el Arco II**, sin resolver todos sus hilos.
+
+[Sesión y matriz de conocimiento](<../oneshots/tablillas-y-secreto-de-anic-2026-12-23.md>) · [Arco II](<arco-ii.md>). Las secciones del 04–05/12 describen su momento histórico: ya no permanecen sin jugar globalmente la enseñanza, el sellado y el traslado. El Culto y el santuario profanado siguen sin revelarse. El Heredero continúa en suspenso.

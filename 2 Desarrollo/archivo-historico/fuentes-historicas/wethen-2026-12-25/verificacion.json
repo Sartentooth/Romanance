@@ -1,0 +1,75 @@
+{
+  "fecha": "2026-12-25",
+  "fuente": {
+    "destino": "2 Desarrollo/archivo-historico/fuentes-historicas/wethen-2026-12-25/originales/Romanance_Wethen_Dos_Orillas_Para_Codex.md",
+    "sha256": "d6b11401e2d0d7324792bdd734ace6b99f1680d7c3866f94f171916a1df09850"
+  },
+  "archivos": [
+    {
+      "archivo": "1 Canon oficial/lore/wethen.md",
+      "sha256_previo": null,
+      "sha256_final": "c839de865d23d741ffed2c23726494f3dca5eb423482f97267051ff0c1015399"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/arco-ii-aldea-pesquera.md",
+      "sha256_previo": "9bdb92aba615ae51c2c1a153272fb88a5911f8af2aae096d4c87959b079e2a01",
+      "sha256_final": "eb238da50d0321895aca4a8a8d8fe5d8fb6fcca3bc643709147ca7db58e69239"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/asentamientos-de-terenor.md",
+      "sha256_previo": "9934f29914472e705b2ad01dfae10ffe4e95e07e23a98c5675552c42a65fb851",
+      "sha256_final": "8ede4e39f44ebb2fe6153a5c9f55bbf9e901cfed8972a58690a642c31a1398fe"
+    },
+    {
+      "archivo": "1 Canon oficial/arcos/arco-ii.md",
+      "sha256_previo": "a11821f6d76ed2ef6bbea627dda7c834ac340069f151acffa07cc693433f5069",
+      "sha256_final": "ba553bb0965f04fc854fe48b150c9d6877f4e1f9ac280c4c985b8c4666ca790a"
+    },
+    {
+      "archivo": "1 Canon oficial/oneshots/tablillas-y-secreto-de-anic-2026-12-23.md",
+      "sha256_previo": "58859a7eec88cf5be00b18b4ecdb11ae5778cb2a59af4f17b87744bf20fa9c52",
+      "sha256_final": "ba85e1708afbfc8b60ca4a0e3cef0f1423d4119f0c7d053dc82ff14bd4a03c90"
+    },
+    {
+      "archivo": "1 Canon oficial/pnjs/pnjs-principales.md",
+      "sha256_previo": "559ea71a21252c9c1ef5b369a42b71cc44724e36297906b6c7ca72d3c984cd15",
+      "sha256_final": "ac6ec6f8ee46bef8cfc01dc6759bea8fc5e8409a186f8220e52c0293f97fdd78"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/trasfondos-personajes-jugadores.md",
+      "sha256_previo": "aed800490033af3914611690f2c32addab15511f28bffbcff531f7b08fbbd210",
+      "sha256_final": "aa7680f7286092830ec21d6518ef5509b8ae95754624a0269ce5873ac02e2b06"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/krathor.md",
+      "sha256_previo": "d5bd1b1b4eb6e530bebe49ccedb4f870482c3b36e11c54e56ec762e9b7a3eb98",
+      "sha256_final": "5c6951243122d59ca02b8bfcf569b215fe279450f2cd4b4c1d0e194ac8c8525b"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/RECEPCION_CONTENIDO_2026-12-25.md",
+      "sha256_previo": "caaadef7b5dc959385699a8abd5b2f928c176bc9c66882f79a1547eac085db72",
+      "sha256_final": "11184ae0c9ed63b4045821993341eba85959ab09b131f5309d963a04b4191a9c"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/CONSOLIDACION_WETHEN_2026-12-25.md",
+      "sha256_previo": null,
+      "sha256_final": "f86acdaff6b6925a131fefda422e9097f71e70839e0b8404918c9778825b0deb"
+    },
+    {
+      "archivo": "1 Canon oficial/INDICE_CANON.md",
+      "sha256_previo": "bde28ced3d14d18e344320284de17464a8a6fa5c2304992e97190c54c1891168",
+      "sha256_final": "c0c57e5042d8a2635bb68b2d4ef6639ae24a37684ac86edeb9ab12af1ae75150"
+    }
+  ],
+  "mapa_sin_cambios": {
+    "1 Canon oficial/mundo/azgaar/Mundo Sebas 2026-10-29-18-18.map": "a7fd8b04dfbc347de40f05afbcc66eb5d36f1987ac448ab3bb1cdbc8a9821841",
+    "1 Canon oficial/mundo/azgaar/Mundo Sebas Full 2026-10-29-18-18.json": "266cf60a007b3d3dfe5db0e04a1a2cfec739dff85df67af305d1c952b4445456",
+    "1 Canon oficial/mundo/azgaar/Mundo Sebas Namesbase 2026-10-14-17-45.txt": "a47a5ab8c68d97bbd45cd2075e7f47eef0967e454eae4545d751ef18306d098a"
+  },
+  "commits_push": false,
+  "estado": "CONSOLIDADO Y VERIFICADO",
+  "enlaces_revisados": 228,
+  "enlaces_rotos": [],
+  "mapas_locales": "NO APORTADOS",
+  "contradicciones_sustantivas_abiertas": []
+}

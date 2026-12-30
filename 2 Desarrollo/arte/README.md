@@ -35,3 +35,7 @@
 Referencias, exploraciones y prompts conservan sus estados. Las piezas aprobadas están enlazadas desde el canon; no se duplican.
 
 [Arte aprobado](<../../1 Canon oficial/arte/README.md>) · [Banco de referencias](<referencias/README.md>) · [Historial visual](<prompts-y-revisiones/registro-anterior.md>)
+
+## Variante recibida de Sennari — 30/12/2026
+
+[Referencia horizontal junto al mar](<referencias/01-personajes/sennari-srX0.webp>): archivo distinto del retrato aprobado, recibido sin una nueva decisión de aprobación. Se conserva como variante de referencia; no reemplaza el arte canónico de Sennari ni establece otra ubicación o aspecto definitivo. Las dos imágenes reenviadas del negocio y puerto eran copias exactas de los archivos ya incorporados.

@@ -1,6 +1,6 @@
 # Trasfondos de Personajes Jugadores — Romanance / Levit
 
-**Versión documental:** 1.14 de consolidación local · **Fecha:** 2026-12-24 · **Estado:** CANON EN CONSOLIDACIÓN.
+**Versión documental:** 1.17 de consolidación local · **Fecha:** 2026-12-28 · **Estado:** CANON EN CONSOLIDACIÓN.
 
 **Procedencia:** [trasfondos_personajes_romanance.md](<../../2 Desarrollo/archivo-historico/fuentes-historicas/consolidados-2026-10-14/trasfondos_personajes_romanance.md>). Fuente conservada íntegra en su ruta original. Esta edición aplica la aclaración directa del autor sobre Jantry y Elián; no fija fechas de nacimiento ni etapas nuevas del viaje.
 
@@ -53,7 +53,7 @@ Levit es una villa pequeña de alrededor de 900 habitantes, ubicada a 3 días de
 
 ## Historia
 
-Corwin nació en Halden, un pequeño pueblo fundado por su bisabuelo en tierras alejadas de las grandes ciudades. Creció entre seis hermanos en una familia donde la espada formaba parte de la vida cotidiana. Su padre, Lorren, descendiente de un antiguo linaje de guerreros, entrenó a todos sus hijos desde pequeños.
+Corwin nació en Halden, ciudad del Gran Oeste fundada por su bisabuelo mediante el cambio de identidad de la antigua Solenor, no desde cero. Esta precisión del 23/12 es reservada al Director: Kov y Rheem aún no han comprobado ese pasado. El tamaño descrito en el trasfondo anterior no limita la ciudad actual. Creció entre seis hermanos en una familia donde la espada formaba parte de la vida cotidiana. Su padre, Lorren, descendiente de un antiguo linaje de guerreros, entrenó a todos sus hijos desde pequeños.
 
 Aunque recibió formación marcial, Corwin nunca fue el más valiente ni el más hábil. Siempre se sintió más atraído por la música que por el combate. Su madre, Selia, antigua artista itinerante, le enseñó el valor de las historias, las canciones y los instrumentos.
 
@@ -86,7 +86,7 @@ Al llegar a Levit compró una pequeña casa con taller incorporado. Vive de fabr
 
 - Raza: Goliath
 - Clase: Brujo
-- Edad: 16 años
+- Edad actual: **17 años**, confirmada en la entrega de la sesión del 23/12. Los 16 años corresponden a una etapa previa.
 - Residencia: Levit
 - Profesión civil: Aprendiz de constructor y peón de obra
 - Situación económica: Humilde
@@ -94,7 +94,7 @@ Al llegar a Levit compró una pequeña casa con taller incorporado. Vive de fabr
 
 ## Historia
 
-Anic nació en un pequeño clan goliath del norte y es el menor de cuatro hermanos. Mientras ellos eran fuertes, obedientes y admirados, él hacía preguntas, dudaba y mostraba compasión, rasgos considerados una debilidad.
+Anic nació en un pequeño clan goliath del norte y es el menor de cuatro hermanos. La entrega aprobada sobre Wethen sitúa su **territorio natal en Krâthor**; no fija el nombre exacto del clan, una casa o coordenadas de nacimiento. Mientras ellos eran fuertes, obedientes y admirados, él hacía preguntas, dudaba y mostraba compasión, rasgos considerados una debilidad.
 
 Su padre intentó endurecerlo y sus hermanos se burlaban de él. Todo cambió cuando conoció a Lyriel, una joven elfa que vivía cerca de unas ruinas antiguas. La amistad entre ambos se transformó en amor.
 
@@ -134,6 +134,7 @@ Trabaja como peón, cantero y ayudante de construcción. Cobra jornales cuando h
 - Llegada a Levit: 429 D.R., unos días antes que Jantry
 - Residencia: Levit
 - Profesión civil: Bibliotecario y custodio del archivo local
+- Aprendizaje adicional propuesto el 28/12/2026: Navegante durante la estancia en Wethen; [preparación reservada](<../../2 Desarrollo/preparacion-de-sesiones/elian-navegante-wethen.md>). Todavía no hay jornadas, contratación ni rango adquirido. Aplica el [marco general de profesiones](<profesiones.md>), sin reemplazar su oficio, clase o trasfondo.
 - Situación económica: Cómoda
 - Situación social: Respetado, reservado y considerado un erudito
 
@@ -363,7 +364,7 @@ Estos elementos explican parte de sus vínculos con la villa y su disposición a
 ## Estado del documento
 
 **Versión de la fuente:** 1.6 (historial conservado).
-**Versión documental activa:** 1.14 de consolidación local; el historial siguiente conserva la numeración de las fuentes anteriores.
+**Versión documental activa:** 1.16 de consolidación local; el historial siguiente conserva la numeración de las fuentes anteriores.
 **Estado:** CANON EN CONSOLIDACIÓN.
 
 ### Historial de cambios
@@ -407,3 +408,13 @@ La biografía de Corwin conserva sus placas y herencia familiar; no se convierte
 ## Alba de Hierro y antecedentes reservados — 2026-10-29
 
 La **Lunargenta de Alba de Hierro sustenta la conservación de parte del alma/espíritu de Aldric**. Su condición documentada de arma no consciente se mantiene: agencia y poderes no se deducen de ese fragmento. Spriggan conserva el resultado conocido de +1; no se le atribuye conocimiento de lo oculto. Terenor y Aldenor fueron personas reales previas a la llegada aureliana, y Aldenor tiene una relación o parentesco abierto con Aldric. [Canon reservado y límites cronológicos](<terenor-aldenor-y-aldric.md>). No modifica el pacto goliath con dioses de montaña ni funda los Vigías por Aurelianos.
+
+## Continuidad jugada — 23/12/2026
+
+Elián, Corwin/Kov y Elemence inician la interpretación parcial de **imprenta aureliana**, a partir de vocales y R proporcionadas por Aldren y su propia deducción. No dominan toda la escritura ni reciben competencia o bonificadores automáticos. Elián reconoce el posible vínculo de la tablilla con los elfos de Aetherion y recibe una respuesta genuina de su deidad **Luminor** al orar para ocultar las ruinas; no se equipara al principio de La Luz.
+
+Anic manifiesta deterioro físico por el precio de su pacto, oye a Vardes exigir su liberación y pronuncia su nombre ante el grupo sin confesarle el pacto. Sí lo cuenta a Aldren en privado. El conflicto no termina en expulsión. Sus 17 años actualizan la etapa anterior de 16; no se fija cumpleaños ni fecha de ficción.
+
+Nylpushka caza y mejora el campamento; inicia el cuidado de un carpincho vivo capturado por Anic. No adquiere por ello montura, familiar o estadísticas de compañero. Recupera una piedra negra de vetas plateadas con campo magnético, sin propiedades adicionales o valor fijados.
+
+Spriggan y Arryn están narrativamente con la expedición, pero sus jugadores estuvieron ausentes. Su participación retrospectiva y conocimiento de las escenas quedan pendientes de jugar. Esta continuidad no actualiza sus niveles o subclases. La sesión culmina con la llegada de Rheem a la aldea pesquera y el inicio del Arco II. [Registro completo](<../oneshots/tablillas-y-secreto-de-anic-2026-12-23.md>) · [Origen de Halden y reservas](<halden-y-marren.md>).

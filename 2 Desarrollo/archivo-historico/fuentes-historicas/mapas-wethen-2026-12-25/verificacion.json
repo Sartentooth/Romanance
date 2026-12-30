@@ -1,0 +1,49 @@
+{
+  "fecha": "2026-12-25",
+  "mapas": [
+    {
+      "origen": "2 Desarrollo/contenido para consolidar/Aldea pesquera junto al río.png",
+      "destino": "1 Canon oficial/mundo/mapas/wethen/wethen-mapa-dm.png",
+      "sha256": "d787adafa3d15f0e33efbf71e629a476ae18eeaee3bb463461a7924cec97a52b",
+      "imagen_editada": false
+    },
+    {
+      "origen": "2 Desarrollo/contenido para consolidar/Aldea fantástica con embarcadero opuesto.png",
+      "destino": "1 Canon oficial/mundo/mapas/wethen/wethen-mapa-jugadores.png",
+      "sha256": "b462fcfceacbd846f2d837a6db9dd00d91d3599170c96aae0b4d76ccccb8e37d",
+      "imagen_editada": false
+    }
+  ],
+  "archivos": [
+    {
+      "archivo": "1 Canon oficial/lore/wethen.md",
+      "sha256_previo": "c839de865d23d741ffed2c23726494f3dca5eb423482f97267051ff0c1015399",
+      "sha256_final": "a3b13719a3c2f0f48bc26b5ea1cf9aaf4889225b368c6a3a00f8cc42c30bef53"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/arco-ii-aldea-pesquera.md",
+      "sha256_previo": "eb238da50d0321895aca4a8a8d8fe5d8fb6fcca3bc643709147ca7db58e69239",
+      "sha256_final": "4b450b46a68a52fb816869bc8f49ac8ece1fbb1b179a17be29c608520c20c630"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/CONSOLIDACION_WETHEN_2026-12-25.md",
+      "sha256_previo": "f86acdaff6b6925a131fefda422e9097f71e70839e0b8404918c9778825b0deb",
+      "sha256_final": "c51f6ce000fd429829c62118a272f98b224795631328f06b609a15872d99ffa1"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/RECEPCION_CONTENIDO_2026-12-25.md",
+      "sha256_previo": "11184ae0c9ed63b4045821993341eba85959ab09b131f5309d963a04b4191a9c",
+      "sha256_final": "add235a8165d2791deeb0623009964fb81bbb5a51de191db89b49e0cbe2d6a82"
+    },
+    {
+      "archivo": "1 Canon oficial/INDICE_CANON.md",
+      "sha256_previo": "c0c57e5042d8a2635bb68b2d4ef6639ae24a37684ac86edeb9ab12af1ae75150",
+      "sha256_final": "03dd3fa3fa706282cb37440e2e8a138479de4d65a46a60f08e912546f721c444"
+    }
+  ],
+  "estado": "INCORPORADOS Y VERIFICADOS",
+  "mapa_azgaar_modificado": false,
+  "commits_push": false,
+  "enlaces_revisados": 122,
+  "enlaces_rotos": []
+}

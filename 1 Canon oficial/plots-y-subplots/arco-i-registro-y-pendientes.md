@@ -1,6 +1,6 @@
 # Arco I — registro de hechos y pendientes
 
-**Versión documental:** 1.11 local · **Fecha:** 2026-12-07 · **Estado:** CANON EN CONSOLIDACIÓN. Los hechos siguientes fueron confirmados expresamente por el autor; la crónica de jugadores conserva ampliaciones por cotejar.
+**Versión documental:** 1.12 local · **Fecha:** 2026-12-25 · **Estado:** CANON EN CONSOLIDACIÓN. Los hechos siguientes fueron confirmados expresamente por el autor; la crónica de jugadores conserva ampliaciones por cotejar.
 
 [Arco I](<../arcos/arco-i.md>) · [Cronología](<../arcos/cronologia-preludio-campana-i.md>) · [Cotejo de sesión 2](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_ARCO_I_SESION_2.md>).
 
@@ -61,3 +61,7 @@ El autor precisa que **Kharag no habló con el grupo sobre Alba de Hierro**: esa
 ## Ruinas y conversación con Aldren — 04 y 05/12/2026
 
 [Registro canónico de ambas sesiones](<../oneshots/ruinas-y-aldren-2026-12-04-y-05.md>): combate terminado sin intervención de Aldren, regreso al quinto nivel, cueva obstaculizada, criptograma resuelto en el segundo intento, hallazgos y conversación. La traducción de las tablillas y los pasos futuros permanecen pendientes; no se asignan premios ni cambios de ficha desde el audio.
+
+## Última sesión y cierre del Arco I — 23/12/2026
+
+[Las tablillas y el secreto de Anic](<../oneshots/tablillas-y-secreto-de-anic-2026-12-23.md>) registra tres días de trabajo, siete libros y tres tablillas, lectura parcial, cavernas, Vardes, conflicto sin expulsión y sellado de las ruinas con respuesta divina genuina a Elián. La llegada efectiva a la aldea inicia el Arco II. Las fuentes de diciembre anteriores conservan sus momentos, sin mantener como futuras acciones que esta sesión ya confirmó.

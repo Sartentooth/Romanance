@@ -21,3 +21,7 @@ Las contradicciones sustantivas sin decisión del autor detienen solo lo afectad
 Programada a las **18:00, hora de Buenos Aires**, como seguimiento de este chat en el dispositivo. Identificador: `fe2d4462-0137-43b5-8869-6949505c8d0b`. Permanece activa hasta que el autor pida pausarla o cancelarla.
 
 Una bandeja vacía no genera avisos ni documentos. Se comunican las consolidaciones realizadas y los bloqueos nuevos, con enlaces útiles; no se repite una duda ya comunicada mientras no cambie. Commits y push siguen a cargo del autor.
+
+## Duplicados ya cubiertos — decisión del 30/12/2026
+
+El autor dispone: «si ya está consolidado, lo borrás sin más». Después del cotejo, eliminar la copia redundante de la bandeja sin generar otra copia histórica. Comprobar igualdad por hash o cobertura completa en documentos vigentes, registrar los destinos que la cubren y evitar borrar información nueva o una fuente única. La excepción se limita a las copias de entrada ya consolidadas; las nuevas entregas siguen trasladándose tras verificar su incorporación.

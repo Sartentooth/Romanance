@@ -18,8 +18,18 @@ Los textos preparados no acreditan que cada encuentro, diálogo o recompensa hay
 
 - [Notas originales del autor](<./Romanance_Sesiones_2026-12-04_y_05_Aldren_Ruinas_Para_Codex.md>).
 - [Registro de hechos y conocimiento](<../../1 Canon oficial/oneshots/ruinas-y-aldren-2026-12-04-y-05.md>).
-- [Preparación de los pasos siguientes](<./aldren-continuidad-tras-sesiones-2026-12-04-y-05.md>).
+- [Preparación histórica tras el 04–05/12](<./aldren-continuidad-tras-sesiones-2026-12-04-y-05.md>); sus resultados se registran en la sesión del 23/12.
 
 ## Anic y su pacto
 
-[Entrega del autor y primer reclamo](<./Romanance_Anic_y_Vardes_Para_Codex.md>): escena elegida, aún sin jugar; marcador de corrupción y valor inicial pendientes de cierre. [Pacto y regla de Bendición del Oscuro confirmados](<../../1 Canon oficial/plots-y-subplots/anic-y-vardes.md>), separados de las propuestas.
+[Entrega del autor y primer reclamo](<./Romanance_Anic_y_Vardes_Para_Codex.md>): preparación inicial, superada en el primer reclamo por la escena de cacería del 23/12; marcador de corrupción y valor inicial siguen sin ratificación. [Pacto y regla de Bendición del Oscuro confirmados](<../../1 Canon oficial/plots-y-subplots/anic-y-vardes.md>), separados de las propuestas.
+
+## Arco II — punto vigente
+
+[Sesión del 23/12, cierre y llegada](<../../1 Canon oficial/oneshots/tablillas-y-secreto-de-anic-2026-12-23.md>) · [Preparación actual de la aldea pesquera](<arco-ii-aldea-pesquera.md>) · [Hallazgos aprobados y secretos](<../../1 Canon oficial/lore/hallazgos-astronomicos-ruinas-aldren.md>). La enseñanza, el sellado y el traslado ya ocurrieron; el downtime en el pueblo todavía no.
+
+
+[Aprendizaje de Navegante de Elián — preparación reservada](<elian-navegante-wethen.md>): intención del 28/12; sin progreso ni contratación jugados.
+
+
+[Wethen — misiones y desarrollo de Rheem](<wethen-misiones-y-desarrollo-de-rheem.md>): dirección del 29/12, tres meses previstos, 24 entradas opcionales y proyectos personales/comunitarios. Taren e Iria y el descuento de herramientas son propuestas; no se registran resultados jugados.

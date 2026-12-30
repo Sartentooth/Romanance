@@ -1,0 +1,315 @@
+{
+  "completada": true,
+  "fecha": "2026-12-30",
+  "archivo_ajeno_pendiente": "Proyecto_Preparacion_Familiar.md",
+  "inventario_inicial": [
+    {
+      "name": "D&D - DND ONE  -Manual Dungeon Master 2024 - Español.pdf",
+      "bytes": 87020058,
+      "sha256": "c26def5f1513df84f30c7714abc46833bed6ed176e8efc7bf24dda87fc76ecff",
+      "exact_matches": [
+        "2 Desarrollo\\referencias-reglamentarias\\manuales-dnd-2024\\Manual Dungeon Master 2024 - Español.pdf"
+      ]
+    },
+    {
+      "name": "D&D_2024_Hoja de personaje editable 1.1.pdf",
+      "bytes": 23526450,
+      "sha256": "cff278f36ba5d95403b9f7cdff151f0caabae2627cea6e1432847e954e8199bf",
+      "exact_matches": []
+    },
+    {
+      "name": "Desarrollo_Arco_II_Santuario_Aetherion_Culto_Lunar.md",
+      "bytes": 14734,
+      "sha256": "6293afac663b1569f169d0aea536fbea43b194264bded616a55d87b5bdd6982a",
+      "exact_matches": []
+    },
+    {
+      "name": "DOC-20260724-WA0134..pdf",
+      "bytes": 30320,
+      "sha256": "883ca9048cca879e40e7051ee664d0b7d245bed15bf68a52da2a8217e8b66710",
+      "exact_matches": [
+        "2 Desarrollo\\fuentes\\documentos-originales\\cronica del enigma de las 4 estatuas.pdf"
+      ]
+    },
+    {
+      "name": "Las_cronicas_de_Rheem_-_El_cuaderno_de_Aldren.pdf",
+      "bytes": 2167207,
+      "sha256": "a4e7fc2bde56694715ed4ad5fac27a73ec7d51d923ca6dcb7dca150b82b42207",
+      "exact_matches": []
+    },
+    {
+      "name": "Proyecto_Preparacion_Familiar.md",
+      "bytes": 20252,
+      "sha256": "b5c9e444e57daff7d684d13a47421079c30b08df77039d148d68720e92367a0d",
+      "exact_matches": []
+    },
+    {
+      "name": "Romanance - Las Ruinas del norte - encargo gremial.md",
+      "bytes": 3322,
+      "sha256": "eb68103a766b600ee9141dc2e09890f2ba1dac68a74eb03e5c3a34807f7f05ab",
+      "exact_matches": []
+    },
+    {
+      "name": "Romanance_2026-12-23_Continuidad_Aldren_Para_Codex.md",
+      "bytes": 19596,
+      "sha256": "1339d63630d241221d3d22b9d3a4b2d7ff6c8107c51ac4a97265c268cf99c8c1",
+      "exact_matches": [
+        "2 Desarrollo\\archivo-historico\\fuentes-historicas\\recepcion-2026-12-25\\originales\\Romanance_2026-12-23_Continuidad_Aldren_Para_Codex.md"
+      ]
+    },
+    {
+      "name": "Romanance_2026-12-23_Cronica_de_Sesion_Para_Codex.md",
+      "bytes": 30058,
+      "sha256": "f73df15c4b5886cfc215211db4777c59d06be68d8bec2f71e069b93bb3edc73b",
+      "exact_matches": [
+        "2 Desarrollo\\archivo-historico\\fuentes-historicas\\recepcion-2026-12-25\\originales\\Romanance_2026-12-23_Cronica_de_Sesion_Para_Codex.md"
+      ]
+    },
+    {
+      "name": "Romanance_Historia_y_Descripcion.md",
+      "bytes": 4714,
+      "sha256": "77835efd90bdf0883eaed463003e8e0d2d92cfe87608c69e650e2ca3fb5cc4c1",
+      "exact_matches": [
+        "2 Desarrollo\\archivo-historico\\fuentes-historicas\\consolidados-2026-10-14\\Romanance_Historia_y_Descripcion.md"
+      ]
+    },
+    {
+      "name": "Romanance_Profesion_Navegante_Manual_de_Mesa.md",
+      "bytes": 12308,
+      "sha256": "cde3535b02aabe0654e7e874c4f9496cca491df19f9a12c6321d3a9caef04f72",
+      "exact_matches": [
+        "2 Desarrollo\\archivo-historico\\fuentes-historicas\\profesiones-2026-12-28\\originales\\Romanance_Profesion_Navegante_Manual_de_Mesa.md"
+      ]
+    },
+    {
+      "name": "Romanance_Regla_Profesiones_y_Navegante_Para_Codex.md",
+      "bytes": 23726,
+      "sha256": "efb61b7aa1fdf14f616ef307d0bbb3f34667908bbf60d91364da7ebdf736140f",
+      "exact_matches": [
+        "2 Desarrollo\\archivo-historico\\fuentes-historicas\\profesiones-2026-12-28\\originales\\Romanance_Regla_Profesiones_y_Navegante_Para_Codex.md"
+      ]
+    },
+    {
+      "name": "Sennari Inn port view.webp",
+      "bytes": 671638,
+      "sha256": "410686c8e27b47384f5c6db891fc7d1b257d0002c7e6a358ed8f9c79aea3742f",
+      "exact_matches": [
+        "1 Canon oficial\\arte\\personajes\\sennari\\Sennari Inn port view.webp"
+      ]
+    },
+    {
+      "name": "Sennari Inn.webp",
+      "bytes": 588314,
+      "sha256": "cc127cd39ea0d7fc90d3f1d854ad952e2e37e792a05de0cfe34936048104c048",
+      "exact_matches": [
+        "1 Canon oficial\\arte\\personajes\\sennari\\Sennari Inn.webp"
+      ]
+    },
+    {
+      "name": "sennari-srX0.webp",
+      "bytes": 342248,
+      "sha256": "b51e45c7de61845c9e09bc142fa77331c61e7b3e29fd4e58ef6e994d350bfbdf",
+      "exact_matches": []
+    },
+    {
+      "name": "viajes-fichas-de-roles.pdf",
+      "bytes": 4159,
+      "sha256": "e98f01e06e2590180e692af71892f4890af7ac3f37cdc88308e11ea0e4d2dd81",
+      "exact_matches": [
+        "2 Desarrollo\\herramientas-campana\\viajes\\ayudas-de-mesa\\viajes-fichas-de-roles.pdf"
+      ]
+    },
+    {
+      "name": "viajes-hoja-de-decisiones-v0.2.pdf",
+      "bytes": 2846,
+      "sha256": "9832f7d2a95612ad18f1a5e977047a109d7f83ea61c00681fdf716a4aa6ac7d2",
+      "exact_matches": [
+        "2 Desarrollo\\herramientas-campana\\viajes\\ayudas-de-mesa\\viajes-hoja-de-decisiones-v0.2.pdf"
+      ]
+    }
+  ],
+  "eliminados_autorizados": [
+    {
+      "archivo": "D&D - DND ONE  -Manual Dungeon Master 2024 - Español.pdf",
+      "motivo": "Copia idéntica por SHA-256 de un archivo ya conservado y cubierto en el proyecto.",
+      "cobertura": [
+        "2 Desarrollo\\referencias-reglamentarias\\manuales-dnd-2024\\Manual Dungeon Master 2024 - Español.pdf"
+      ]
+    },
+    {
+      "archivo": "DOC-20260724-WA0134..pdf",
+      "motivo": "Copia idéntica por SHA-256 de un archivo ya conservado y cubierto en el proyecto.",
+      "cobertura": [
+        "2 Desarrollo\\fuentes\\documentos-originales\\cronica del enigma de las 4 estatuas.pdf"
+      ]
+    },
+    {
+      "archivo": "Romanance_2026-12-23_Continuidad_Aldren_Para_Codex.md",
+      "motivo": "Copia idéntica por SHA-256 de un archivo ya conservado y cubierto en el proyecto.",
+      "cobertura": [
+        "2 Desarrollo\\archivo-historico\\fuentes-historicas\\recepcion-2026-12-25\\originales\\Romanance_2026-12-23_Continuidad_Aldren_Para_Codex.md"
+      ]
+    },
+    {
+      "archivo": "Romanance_2026-12-23_Cronica_de_Sesion_Para_Codex.md",
+      "motivo": "Copia idéntica por SHA-256 de un archivo ya conservado y cubierto en el proyecto.",
+      "cobertura": [
+        "2 Desarrollo\\archivo-historico\\fuentes-historicas\\recepcion-2026-12-25\\originales\\Romanance_2026-12-23_Cronica_de_Sesion_Para_Codex.md"
+      ]
+    },
+    {
+      "archivo": "Romanance_Historia_y_Descripcion.md",
+      "motivo": "Copia idéntica por SHA-256 de un archivo ya conservado y cubierto en el proyecto.",
+      "cobertura": [
+        "2 Desarrollo\\archivo-historico\\fuentes-historicas\\consolidados-2026-10-14\\Romanance_Historia_y_Descripcion.md"
+      ]
+    },
+    {
+      "archivo": "Romanance_Profesion_Navegante_Manual_de_Mesa.md",
+      "motivo": "Copia idéntica por SHA-256 de un archivo ya conservado y cubierto en el proyecto.",
+      "cobertura": [
+        "2 Desarrollo\\archivo-historico\\fuentes-historicas\\profesiones-2026-12-28\\originales\\Romanance_Profesion_Navegante_Manual_de_Mesa.md"
+      ]
+    },
+    {
+      "archivo": "Romanance_Regla_Profesiones_y_Navegante_Para_Codex.md",
+      "motivo": "Copia idéntica por SHA-256 de un archivo ya conservado y cubierto en el proyecto.",
+      "cobertura": [
+        "2 Desarrollo\\archivo-historico\\fuentes-historicas\\profesiones-2026-12-28\\originales\\Romanance_Regla_Profesiones_y_Navegante_Para_Codex.md"
+      ]
+    },
+    {
+      "archivo": "Sennari Inn port view.webp",
+      "motivo": "Copia idéntica por SHA-256 de un archivo ya conservado y cubierto en el proyecto.",
+      "cobertura": [
+        "1 Canon oficial\\arte\\personajes\\sennari\\Sennari Inn port view.webp"
+      ]
+    },
+    {
+      "archivo": "Sennari Inn.webp",
+      "motivo": "Copia idéntica por SHA-256 de un archivo ya conservado y cubierto en el proyecto.",
+      "cobertura": [
+        "1 Canon oficial\\arte\\personajes\\sennari\\Sennari Inn.webp"
+      ]
+    },
+    {
+      "archivo": "viajes-fichas-de-roles.pdf",
+      "motivo": "Copia idéntica por SHA-256 de un archivo ya conservado y cubierto en el proyecto.",
+      "cobertura": [
+        "2 Desarrollo\\herramientas-campana\\viajes\\ayudas-de-mesa\\viajes-fichas-de-roles.pdf"
+      ]
+    },
+    {
+      "archivo": "viajes-hoja-de-decisiones-v0.2.pdf",
+      "motivo": "Copia idéntica por SHA-256 de un archivo ya conservado y cubierto en el proyecto.",
+      "cobertura": [
+        "2 Desarrollo\\herramientas-campana\\viajes\\ayudas-de-mesa\\viajes-hoja-de-decisiones-v0.2.pdf"
+      ]
+    },
+    {
+      "archivo": "Romanance - Las Ruinas del norte - encargo gremial.md",
+      "motivo": "Resumen anterior íntegramente cubierto por la preparación ampliada del Observatorio Velado; no contiene un encargo nuevo ni resultados de mesa.",
+      "cobertura": [
+        "2 Desarrollo/preparacion-de-sesiones/viaje-2026-10-23/observatorio-velado-preparacion.md",
+        "2 Desarrollo/preparacion-de-sesiones/viaje-2026-10-23/expedicion-al-norte-preparacion-2026-10-22.md"
+      ]
+    },
+    {
+      "archivo": "Desarrollo_Arco_II_Santuario_Aetherion_Culto_Lunar.md",
+      "motivo": "Síntesis exploratoria anterior cubierta por la entrega histórica más extensa y la decisión A posterior. Sus pendientes ya resueltos no reabren decisiones.",
+      "cobertura": [
+        "2 Desarrollo/preparacion-de-sesiones/02_Lore_Historico_Orden_Culto_Aetherion_Para_Codex.md",
+        "2 Desarrollo/preparacion-de-sesiones/decision-a-santuario-aetherion-2026-11-09.md",
+        "1 Canon oficial/lore/cinco-santuarios-y-custodios.md",
+        "1 Canon oficial/lore/el-silente.md"
+      ]
+    }
+  ],
+  "traslados": [
+    {
+      "archivo": "D&D_2024_Hoja de personaje editable 1.1.pdf",
+      "destino": "2 Desarrollo/referencias-reglamentarias/plantillas/D&D_2024_Hoja de personaje editable 1.1.pdf",
+      "sha256": "cff278f36ba5d95403b9f7cdff151f0caabae2627cea6e1432847e954e8199bf"
+    },
+    {
+      "archivo": "Las_cronicas_de_Rheem_-_El_cuaderno_de_Aldren.pdf",
+      "destino": "2 Desarrollo/fuentes/documentos-originales/Las_cronicas_de_Rheem_-_El_cuaderno_de_Aldren.pdf",
+      "sha256": "a4e7fc2bde56694715ed4ad5fac27a73ec7d51d923ca6dcb7dca150b82b42207"
+    },
+    {
+      "archivo": "sennari-srX0.webp",
+      "destino": "2 Desarrollo/arte/referencias/01-personajes/sennari-srX0.webp",
+      "sha256": "b51e45c7de61845c9e09bc142fa77331c61e7b3e29fd4e58ef6e994d350bfbdf"
+    }
+  ],
+  "documentos": [
+    {
+      "archivo": "AGENTS.md",
+      "sha256": "424ac200c4e58ecfc05f9c9b07a07af6d2c91615d5f5f808e893fc371032019b"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/bandeja-de-consolidacion.md",
+      "sha256": "5c6099074279ed466fe2febc5f7445435ac28e14fbd6d9835daf4bed2daf76d0"
+    },
+    {
+      "archivo": "2 Desarrollo/referencias-reglamentarias/README.md",
+      "sha256": "3a838bc7b8b8be3dd68a97eaca4b278d59b3051d1df42c5e494b2478bfc55974"
+    },
+    {
+      "archivo": "2 Desarrollo/fuentes/README.md",
+      "sha256": "2c26a82e6adc021a5160b4ac183564abd4dfabe31ef6485f2bcb44625161dcb0"
+    },
+    {
+      "archivo": "2 Desarrollo/arte/README.md",
+      "sha256": "109c92a5afe996e6c0592401345842e03a1745750f2b34a7fd1ea0bb93d30971"
+    },
+    {
+      "archivo": "1 Canon oficial/oneshots/ruinas-y-aldren-2026-12-04-y-05.md",
+      "sha256": "9ed5ab935b7d0083657599480938a3517998f2d51ec25c7c7a6de54ea2359702"
+    },
+    {
+      "archivo": "1 Canon oficial/INDICE_CANON.md",
+      "sha256": "6968b477c8abd6293ed5e8440864519997039bb5637743bdcfc18cc437ba7b8b"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/recepcion-y-duplicados-2026-12-30/INFORME.md",
+      "sha256": "120657dddae6faf7a719befaf756fc3dfaf4b1061f76dbb4d2f57ceec086298e"
+    }
+  ],
+  "previos": [
+    {
+      "archivo": "AGENTS.md",
+      "sha256": "0904e7c8214728fd3466f411de4fab4f9df1b08f062be4126058e9ad743347a0"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/bandeja-de-consolidacion.md",
+      "sha256": "f516413811bb6a9a427cfa1bbcf0c0f11b1c4f38473471d89c6d004e8956b997"
+    },
+    {
+      "archivo": "2 Desarrollo/referencias-reglamentarias/README.md",
+      "sha256": "9e188f417ff3696b2af7e8b30903b6c0bebfbc456b5e440b4f1b3ed1241eb292"
+    },
+    {
+      "archivo": "2 Desarrollo/fuentes/README.md",
+      "sha256": "865023908f9616dbd7b730f64e8873bae405bcade529230425c23d6a376da043"
+    },
+    {
+      "archivo": "2 Desarrollo/arte/README.md",
+      "sha256": "903563d46a34bf9ddbc4b65af9de7c6939ec679c2004e6f4ec620edc7daa9053"
+    },
+    {
+      "archivo": "1 Canon oficial/oneshots/ruinas-y-aldren-2026-12-04-y-05.md",
+      "sha256": "0e4e3b29e0010531067c17d1262567ad55a1c14115ac4ad67c621820f4b1e398"
+    },
+    {
+      "archivo": "1 Canon oficial/INDICE_CANON.md",
+      "sha256": "a72ed986943f0ee4677dec5e7762f68d4b1264e64fc70a2fca27bd28ec6017d7"
+    }
+  ],
+  "enlaces_locales_verificados": 176,
+  "errores": [],
+  "bandeja_restante": [
+    "Proyecto_Preparacion_Familiar.md"
+  ],
+  "sin_commits_push_publicaciones": true
+}

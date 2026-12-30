@@ -1,6 +1,6 @@
 # Estado de trasfondos y hojas de personajes jugadores
 
-**Versión documental:** 1.1 · **Fecha:** 2026-12-24 · **Estado:** control documental vigente. Los PDF recibidos son bases históricas desactualizadas, según aclaración expresa del autor.
+**Versión documental:** 1.2 · **Fecha:** 2026-12-25 · **Estado:** control documental vigente. Los PDF recibidos son bases históricas desactualizadas, según aclaración expresa del autor.
 
 [Trasfondos canónicos y niveles actuales](<../../1 Canon oficial/lore/trasfondos-personajes-jugadores.md>) · [Avatares](<../../1 Canon oficial/arte/personajes/avatares-pjs.md>) · [Registro de recepción](<fase-1/RECEPCION_HOJAS_BASE_PJS_2026-12-24.md>).
 
@@ -32,3 +32,7 @@ Elián figura como halfling en su hoja antigua: el canon vigente de **alto elfo*
 ## Actualización individual del autor
 
 La lista individual del 24/12/2026 prevalece sobre la generalización anterior de niveles. Spriggan está actualmente en 2; Kornelius y Maximus en 1, fuera del país y previstos para reincorporarse al volver. Arryn no tiene nivel actual confirmado por esta aclaración. Sus subclases y la de Spriggan se comunicarán cuando suban a 4. No se inventan las de Kornelius o Maximus ni se actualizan sus PDF por inferencia. Pato queda confirmado en 3, Asesino. El Heredero sigue pendiente del regreso efectivo de Maximus.
+
+## Continuidad narrativa del 23/12
+
+Anic tiene **17 años** por aclaración del Director; los 16 de su ficha narrativa anterior pertenecen a otra etapa. Elián, Kov y Elemence progresaron en descifrar imprenta, sin competencia ni bonificadores automáticos. Spriggan y Arryn estaban con la expedición en ficción y sus jugadores ausentes; sus acciones/conocimiento retrospectivos se jugarán después. No se modifican por ello los niveles y subclases confirmados en este registro. [Sesión](<../../1 Canon oficial/oneshots/tablillas-y-secreto-de-anic-2026-12-23.md>).

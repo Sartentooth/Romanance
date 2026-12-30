@@ -1,7 +1,7 @@
 # Los Aurelianos
 ## Cultura, historia, lengua, arquitectura y símbolos
 
-**Versión documental:** 1.9 local · **Fecha:** 2026-11-09 · **Estado:** CANON EN CONSOLIDACIÓN.
+**Versión documental:** 1.10 local · **Fecha:** 2026-12-25 · **Estado:** CANON EN CONSOLIDACIÓN.
 
 Documento reservado al Director. Consolida el Anexo Aureliano v1.0, pasajes de la Biblia v1.5, las aclaraciones directas del autor y la revisión fundacional del 29/10/2026. Esta última reemplaza el esquema de tres ramas, la extinción global y la supuesta procedencia aureliana del Culto. Las fuentes se conservan intactas y en su ubicación actual.
 
@@ -142,7 +142,7 @@ El conocimiento era sagrado, pero nunca absoluto. Toda revelación requería pre
 
 ## Fórmula ritual
 
-**“Vael thir lumen.”**  
+**“Vael thir lumen.”**
 *“Que la verdad permanezca en la luz.”*
 
 ---
@@ -255,7 +255,7 @@ Los cuatro nichos cerrados y uno vacío son parte de un **engaño deliberado a i
 
 # XII. Alcance del conocimiento y referencias
 
-Este documento contiene verdad reservada al Director. La party conoce la palabra **Aureliano**, pronunciada por el Guardián, y lo que vivió durante el Preludio; no conoce todavía la historia del pueblo aureliano, la Orden de Bibliotecarios ni el Culto Lunar. Jarsag y Kharag conocen lo ocurrido con Morvath y la Orden por historia, pero desconocen el Culto Lunar. Véase [Arco I](<../arcos/arco-i.md>).
+Este documento contiene verdad reservada al Director. Al cierre del Preludio la party solo conocía la palabra **Aureliano** y sus experiencias. Las conversaciones con Aldren y el estudio del 23/12 ampliaron su conocimiento histórico, de la antigua Orden y de la imprenta. No conocen el Culto Lunar, la procedencia planetaria de los Aurelianos ni todos los secretos del Sellado. Jarsag y Kharag conocen lo ocurrido con Morvath y la Orden por historia, pero desconocen el Culto Lunar. Véase [Arco I](<../arcos/arco-i.md>).
 
 La Biblia conserva como 1 Canon oficial que el Heredero será quien asuma voluntariamente la Custodia. **En esta campaña, la línea del Heredero queda en suspenso hasta que regrese —o no— el jugador de Maximus. El autor no la reemplazará por otra.** Las opciones antiguas de individuo digno, otro PJ o party conjunta se preservan como notas históricas de diseño en [Biblia, §8](<../../2 Desarrollo/archivo-historico/canon-obsoleto/biblia-y-cronicas-2026-10-11/Biblia_de_Romanance_Canon_Base.md>); no son alternativas habilitadas para sustituir esta línea. La renovación del juramento por Rheem no consuma la sucesión ni permite reasignarla. No se fija desenlace si el jugador no regresa. Decisión directa del autor, registrada el 2026-10-11.
 
@@ -283,3 +283,7 @@ La ciudad se fundó también para proteger el santuario. La responsabilidad se t
 
 
 **Actualización del 05/11/2026:** decisiones del autor en la [entrega del 04/11](<../../2 Desarrollo/archivo-historico/fuentes-historicas/lunargenta-custodia-2026-11-05/Romanance_Custodios_Lunargenta_Orden_Morvath_Consolidacion_2026-11-04.md>); [cotejo, cobertura y pendientes](<../../2 Desarrollo/gestion-documental/fase-1/REVISION_LUNARGENTA_CUSTODIA_2026-11-05.md>). Las fuentes anteriores quedan como historial; no se añaden mecánicas ni revelaciones de mesa.
+
+## Observatorios y conocimiento técnico — entrega del 23/12/2026
+
+Los Aurelianos integraban artes arcanas, instrumentos físicos y herramientas en su desarrollo tecnológico; no se atribuye todo avance a la Lunargenta. Solenor fue una ciudad observatorio, hoy Halden; existía una estación meridional próxima al lugar donde después se fundó Marren. Las tablillas y siete libros astronómicos de las ruinas amplían el conocimiento aprobado. La referencia del bastión alude a Aethragar, primera región de llegada a Lumenor, sin fijar método, fecha o relación con la Hermandad de los Vigías. [Textos, cosmología y secretos](<hallazgos-astronomicos-ruinas-aldren.md>). No se reintroducen ramas originarias descartadas ni se acredita a Rheem todo lo conocido por el Director.

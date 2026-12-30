@@ -33,3 +33,7 @@ Antes de mover una fuente, verificar cobertura, preservar su contenido y las ver
 La bandeja debe quedar vacía de lo ya consolidado. No guardar allí índices, informes, README ni temporales: la guía está en `2 Desarrollo/gestion-documental/bandeja-de-consolidacion.md`. Si hay una contradicción sustantiva o falta una decisión necesaria, conservar el material afectado en la bandeja y consultar; continuar lo independiente. No vaciarla a costa de perder una pendiente.
 
 La revisión diaria está programada a las 18:00 de Buenos Aires en este chat. Revisar git status y evitar interferir con archivos en edición/copia o cambios de otros chats. Si no hay novedades, no generar documentos ni avisos. Comunicar consolidaciones completadas y bloqueos nuevos; no repetir una misma duda sin cambios. No realizar commits, push ni publicaciones.
+
+### Duplicados de la bandeja — autorización del 30/12/2026
+
+El autor autoriza borrar directamente las copias de entrada cuyo contenido ya esté completamente consolidado, tras comprobar cobertura. Las copias idénticas pueden verificarse por hash; las síntesis o versiones anteriores requieren cotejo documental. No volver a archivarlas por duplicado. Registrar qué las cubre y eliminar únicamente la copia de la bandeja. Esta autorización no permite borrar información única, fuentes conservadas fuera de la bandeja, propuestas no cubiertas o archivos pendientes de decisión. Lo nuevo conserva el flujo de incorporación y traslado anterior.

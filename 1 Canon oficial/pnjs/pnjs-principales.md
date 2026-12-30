@@ -1,6 +1,6 @@
 # PNJs Principales de Romanance
 
-**Versión documental:** 1.30 de consolidación local · **Fecha:** 2026-12-07 · **Estado:** CANON EN CONSOLIDACIÓN.
+**Versión documental:** 1.32 de consolidación local · **Fecha:** 2026-12-25 · **Estado:** CANON EN CONSOLIDACIÓN.
 
 **Procedencia:** [PNJs_Principales_Romanance.md](<../../2 Desarrollo/archivo-historico/fuentes-historicas/consolidados-2026-10-14/PNJs_Principales_Romanance.md>). Registro reservado al Director. Integra el 1 Canon oficial fundacional de Aldren y el reemplazo documentado de la ficha temprana de Deren; conserva las estadísticas caseras. Los pasajes con C abiertos no constituyen decisiones cerradas.
 
@@ -47,7 +47,7 @@
 
 **Detalle distintivo opcional:** Gafas de aviador sobre la frente, levantadas como una vincha cuando no las usa. El autor confirma que Jarsag viaja entre planos; no se fijan aquí frecuencia, destinos ni medios de viaje, ni el origen concreto de las gafas. Este accesorio no establece tecnología aeronáutica local. El concepto general de la lámina fue valorado positivamente, pero su aspecto comprimido no fija estatura o proporciones corporales. [Decisión directa del 2026-10-26](<../../2 Desarrollo/archivo-historico/fuentes-historicas/direccion-visual-2026-10-26/jarsag-decisiones-autor.md>).
 
-**Historia:** Llegó a Romanance como explorador a los 25 años, cuando la ciudad ya tenía 384 años de vida (referencia de la ficha en 434 D.R.: unos 50 años en la ciudad; presente de Campaña I: 435 D.R.). No fue el fundador, pero adoptó los valores de Romanance y los potenció, renovando la vida de la ciudad. 
+**Historia:** Llegó a Romanance como explorador a los 25 años, cuando la ciudad ya tenía 384 años de vida (referencia de la ficha en 434 D.R.: unos 50 años en la ciudad; presente de Campaña I: 435 D.R.). No fue el fundador, pero adoptó los valores de Romanance y los potenció, renovando la vida de la ciudad.
 
 **Alcance de su información en el Arco I:** Jarsag sabe de Morvath y lo que pasó, pero no conoce la existencia del Culto Lunar. Véase [estado de conocimientos](<../arcos/arco-i.md>).
 
@@ -291,7 +291,11 @@ Esta aclaración procede de la decisión directa del autor registrada en [decisi
 
 **Culto Lunar — decisión del autor, 04/12/2026:** Aldren **no conoce la existencia del Culto Lunar como organización**. Su conocimiento del Silente, los Aurelianos y el Sellado no implica conocer al Culto. No identifica su nombre, doctrina, miembros u operaciones: respecto de esa organización, su falta de información es real, no una ocultación ante Rheem. Podrá descubrirla durante la aventura. Hasta esa decisión no había indicios previos confirmados. En la conversación del 04–05/12 Rheem sí le comunica los ataques y la semejanza lunar entre sus atacantes, el medallón y las banderas de las ruinas. No le cuenta las habilidades de los atacantes ni el suicidio de uno de ellos. Esa conexión y la hipótesis de reconstrucción de la Orden motivan su investigación y la dirección de acompañar a Rheem por un tiempo; sigue sin identificar al Culto. [Hechos, conocimiento y límites](<../oneshots/ruinas-y-aldren-2026-12-04-y-05.md>).
 
-**La tablilla del One-Shot de las Cuatro Estatuas:** Hace años encontró una tablilla aureliana, la estudió parcialmente, y al entender que era demasiado importante para su conocimiento incompleto, decidió ocultarla (no destruirla ni publicarla). Construyó un sistema de cofres, acertijos y protecciones para que solo alguien paciente e inteligente pudiera llegar hasta ella. La party la encuentra porque supera ese sistema. La aclaración del 07/12 vincula a **Drix, mago viajero**, con las bromas de los cofres, sin reasignarle todo el diseño ni el ocultamiento de la tablilla. Aldren lo mencionó ante Rheem; no reveló explícitamente esa autoría. La intervención precisa de cada uno sigue por delimitar si hace falta; no existe una mansión de Drix.
+**La tablilla del One-Shot de las Cuatro Estatuas:** Hace años encontró una tablilla aureliana, la estudió parcialmente, y al entender que era demasiado importante para su conocimiento incompleto, decidió ocultarla (no destruirla ni publicarla). Construyó un sistema de cofres, acertijos y protecciones para que solo alguien paciente e inteligente pudiera llegar hasta ella. La party la encuentra porque supera ese sistema. La entrega aprobada del 23/12 confirma que **Drix es un seudónimo de Aldren**, no otro mago. La mención del viajero y las bromas de los cofres son guiños de esa identidad; el diseño y ocultamiento siguen siendo obra de Aldren. La identidad del seudónimo no fue revelada a Rheem. No existe una mansión de Drix ni se inventan aventuras de esa identidad.
+
+**Estado tras la expedición — 23/12/2026:** enseñó parcialmente imprenta aureliana a Elián, Kov y Elemence, participó en el estudio de cuevas y realizó sellado/ocultamiento de las ruinas, coexistiendo con una respuesta genuina de Luminor a Elián. Acompañó a Rheem hasta la aldea pesquera. Conoce el pacto de Anic por su charla privada y oyó el nombre Vardes, pero no conoce a esa entidad por estudio previo; recomienda investigar en Romanance y Zephyr. Sigue sin conocer el Culto Lunar. Sus títulos de custodio mortal y archimago no se convierten en revelaciones hechas a la party. [Sesión y límites](<../oneshots/tablillas-y-secreto-de-anic-2026-12-23.md>).
+
+**Preparación reservada en Wethen — 25/12/2026:** permanece con Rheem mientras investiga y prevé informar por carta a Kharag mediante el tráfico mercante, agradeciendo que le haya enviado al grupo. Por ahora **mantiene confidencial el pacto de Anic**; las cartas no están escritas ni enviadas. Su experiencia con otros brujos motiva prudencia y respeto por la autonomía: conocer un patrón demoníaco no impone intervención o vigilancia. Consideró Varsak, más lejano y cercano al territorio natal de Anic, en Krâthor, además del riesgo de tormentas y bosque. La partida posterior, compañía hasta Halden y posible reaparición como Drix permanecen abiertas; no se fijan trucos o conjuros del atavío. [Preparación completa](<../../2 Desarrollo/preparacion-de-sesiones/arco-ii-aldea-pesquera.md>).
 
 **Apariencia:** Aspecto humano maduro con orejas ligeramente puntiagudas, cabello oscuro con mechones plateados, piel curtida por viajes, manos y antebrazos con cicatrices antiguas de quemaduras arcanas y experimentos, ojos claros (color sin definir). Altura: **1,78 m**, precisada por el autor el 2026-10-28. Siempre lleva un bastón como foco arcano, diseño pendiente.
 
@@ -307,7 +311,7 @@ Esta aclaración procede de la decisión directa del autor registrada en [decisi
 
 - Especie: Semielfo — Linaje del Lago (homebrew, Lumenor): Visión en la Oscuridad 60 pies, Ascendencia Feérica, Sentidos Agudos (Perspicacia), Trance, cantrip Fuerza Espectral → Alarma (N3) → No Detección (N5); espíritu de lanzamiento Inteligencia. + Versátil (dote de origen extra, injerto de ascendencia humana por ser semielfo)
 - Trasfondo Erudito: Int/Sab/Con +2/+1/+1, dote Iniciado en Magia (Mago), habilidades Arcanos e Historia
-- Clase: Mago — Subclase homebrew Escuela del Sello Perpetuo: 
+- Clase: Mago — Subclase homebrew Escuela del Sello Perpetuo:
   - N3 Sello Fundacional (imbuye objeto/espacio con protección duradera, efecto sellado hasta nivel 2, condición de activación, prueba de ingenio, consecuencia menor, aviso de activación)
   - N6 Capas Múltiples (apila 2 sellos independientes en el mismo objeto/espacio, o extiende a un área mayor)
   - N10 Perdurabilidad (los sellos no requieren mantenimiento; duran hasta que su creador los desactive o sean disipados mediante Disipar Magia o equivalente de nivel 6 o superior)

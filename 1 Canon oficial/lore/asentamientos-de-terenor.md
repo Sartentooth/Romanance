@@ -1,6 +1,6 @@
 # Asentamientos de Terenor — índice temático
 
-**Versión documental:** 1.1 · **Fecha:** 2026-10-29 · **Estado:** CANON EN CONSOLIDACIÓN; hechos expresamente confirmados incorporados.
+**Versión documental:** 1.2 · **Fecha:** 2026-12-25 · **Estado:** CANON EN CONSOLIDACIÓN; hechos expresamente confirmados incorporados.
 
 | Destino activo | Contenido |
 |---|---|
@@ -12,6 +12,7 @@
 | [Lyren y Cónclave Zephyr](<lyren-y-conclave-zephyr.md>) | Autoridad, representación civil, convivencia y magia |
 | [Tömörsag y Varsak](<puertos-tomorsag-y-varsak.md>) | Operación comercial y administración práctica |
 | [Krâthor](<krathor.md>) | Aldea goliath; alcance cultural suficiente |
+| [Wethen — Dos Orillas](<wethen.md>) | Pueblo pesquero y comercial del Wetheila, 400–600 habitantes; llegada de Rheem e inicio del Arco II; posición exacta pendiente |
 
 [Geografía de Berk y los Lagos](<geografia-berk-kelen-khalan.md>) · [Cotejo del JSON del 21/10](<../../2 Desarrollo/gestion-documental/cartografia/cotejo-asentamientos-2026-10-26.md>) · [Propuestas reservadas](<../../2 Desarrollo/ideas-nuevas/terenor-hipotesis-reservadas.md>).
 

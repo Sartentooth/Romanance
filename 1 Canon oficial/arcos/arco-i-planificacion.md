@@ -1,6 +1,6 @@
 # Arco I — planificación y precedencia
 
-**Versión documental:** 1.3 · **Fecha:** 2026-12-07 · **Estado:** EN DESARROLLO; planificación separada de los hechos jugados.
+**Versión documental:** 1.4 · **Fecha:** 2026-12-25 · **Estado:** PLANIFICACIÓN HISTÓRICA del Arco I, concluido el 23/12/2026; no equivale por sí sola a hechos jugados.
 
 ## Dirección vigente
 
@@ -46,3 +46,7 @@ Cinco santuarios separados ya están confirmados como sistema; siguen sin cerrar
 ## Continuación tras las sesiones del 04 y 05/12/2026
 
 El [registro jugado](<../oneshots/ruinas-y-aldren-2026-12-04-y-05.md>) reemplaza la preparación del combate, criptograma y conversación en los puntos confirmados. La dirección siguiente contempla colaborar con Aldren, estudiar los hallazgos, aprender aureliano, investigar el boquete y proteger las ruinas, y después pasar a la aldea pesquera. Aldren acompañará al grupo por un tiempo. [Preparación vigente de continuidad](<../../2 Desarrollo/preparacion-de-sesiones/aldren-continuidad-tras-sesiones-2026-12-04-y-05.md>); duración, resultados y destinos posteriores abiertos.
+
+## Cierre y precedencia actual — 25/12/2026
+
+El resultado de la [sesión del 23/12](<../oneshots/tablillas-y-secreto-de-anic-2026-12-23.md>) actualiza la preparación: trabajo de unos tres días, lectura parcial, cuevas, sellado y llegada efectiva a la aldea. Esta última inicia el [Arco II](<arco-ii.md>). Las semanas sugeridas y los resultados no jugados siguen como planificación anterior; no se inventa un viaje a Halden o cierre de subtramas para dar por terminado el arco.

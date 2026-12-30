@@ -1,6 +1,6 @@
 # Herramientas de campaña y aplicaciones
 
-**Versión:** 1.1 · **Fecha:** 2026-10-24.
+**Versión:** 1.3 · **Fecha:** 2026-12-30.
 
 Se reutiliza `2 Desarrollo/herramientas-campana/`, conforme a la estructura aprobada. Las fichas registran estado, fuentes y dependencias; los sistemas conservan sus documentos de desarrollo.
 
@@ -8,9 +8,10 @@ Se reutiliza `2 Desarrollo/herramientas-campana/`, conforme a la estructura apro
 - [Sistema de Viajes](<viajes/README.md>)
 - [Sistema de Gremios y Bastiones (mejorados)](<gremios-y-bastiones/README.md>)
 - [Sistema de escritura](<sistema-de-escritura/README.md>)
+- [Profesiones y Navegante](<profesiones/README.md>): marco general y formación inicial aprobados; etapas superiores en desarrollo.
 - [Aplicaciones web y mobile](<../aplicaciones-web-y-mobile/README.md>)
 
-También se conserva [economía inmobiliaria](<economia-inmobiliaria.md>). El sistema de Objetos de Legado mantiene su fuente y desarrollo independiente; esta organización no lo elimina ni lo da por cerrado.
+También se conservan [economía inmobiliaria](<economia-inmobiliaria.md>) y el [dado de oportunidad](<../../1 Canon oficial/lore/dado-de-oportunidad.md>), regla de la casa aprobada el 29/12 e independiente del sistema de Motivación de Viajes. El sistema de Objetos de Legado mantiene su fuente y desarrollo independiente; esta organización no lo elimina ni lo da por cerrado.
 
 
 ## Documentos de desarrollo reubicados — 2026-10-14

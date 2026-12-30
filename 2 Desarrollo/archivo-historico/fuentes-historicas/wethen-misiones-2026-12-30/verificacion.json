@@ -1,0 +1,117 @@
+{
+  "completada": true,
+  "recepcion": "2026-12-30",
+  "direccion_fuente": "2026-12-29",
+  "fuente": {
+    "archivo": "Romanance_Wethen_Misiones_y_Desarrollo_de_Rheem.md",
+    "bytes": 33396,
+    "sha256": "26e97ed698ba0ecbd270854ed91745631f67a7e98280e3545465caf19640c695"
+  },
+  "previos": [
+    {
+      "archivo": "1 Canon oficial/lore/wethen.md",
+      "sha256": "a3b13719a3c2f0f48bc26b5ea1cf9aaf4889225b368c6a3a00f8cc42c30bef53"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/arco-ii-aldea-pesquera.md",
+      "sha256": "ed85cd5a6b177c2123984638e6deaae7fd4ab92e9653f31e8040d92ecaa952ca"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/elian-navegante-wethen.md",
+      "sha256": "5e88ecf133f8c023ab6b18e4ea9a5ca8c05456631378636d74138c68021ce22c"
+    },
+    {
+      "archivo": "1 Canon oficial/arcos/arco-ii.md",
+      "sha256": "ba553bb0965f04fc854fe48b150c9d6877f4e1f9ac280c4c985b8c4666ca790a"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/README.md",
+      "sha256": "fac0820f44f9922e2e39ad64f462ef0b561cc63ebecf558c864a983343ef1e79"
+    },
+    {
+      "archivo": "2 Desarrollo/herramientas-campana/README.md",
+      "sha256": "ff2ef806078e2e9fbfba7b54bb397bd2284119f8e12c0393b808cb1c39900e98"
+    },
+    {
+      "archivo": "1 Canon oficial/INDICE_CANON.md",
+      "sha256": "c24735cd49698cb9e445abc535f4c5889f1d5824ea8b56e89e7769ea45851b42"
+    }
+  ],
+  "documentos": [
+    {
+      "archivo": "1 Canon oficial/lore/dado-de-oportunidad.md",
+      "sha256": "e64aa8592fe1657a7d509c016c721323bba87b4506581d4e80c4b0abbf447417"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/wethen-misiones-y-desarrollo-de-rheem.md",
+      "sha256": "6e1476ed1464a7d04cc531d1d7df4d86a2f9872905d03c0b01f5404bfdeda35f"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/wethen.md",
+      "sha256": "4ac6f401c97a06a7763f101a7b174559f0262ff92f08fa0587e1a47648db9df1"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/arco-ii-aldea-pesquera.md",
+      "sha256": "ee74d4a54c2ffc39ca235c2376d533b218034feb5dea7e41e24ea68369e651f5"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/elian-navegante-wethen.md",
+      "sha256": "4fab53b23be6247356372a5753f6b73f5bcb35e92afbcdc47fed03b4b6a27cac"
+    },
+    {
+      "archivo": "1 Canon oficial/arcos/arco-ii.md",
+      "sha256": "bed7546be70b7b5f8f95127e0deec13dd635b1881f829e483bfd5aab028c65af"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/README.md",
+      "sha256": "1000f7fe0ed58b0ff85402e5ee31208108aa29a2e39c8452d2c548b37b8ccf24"
+    },
+    {
+      "archivo": "2 Desarrollo/herramientas-campana/README.md",
+      "sha256": "4dc9fac334174db722477eb657c4fb749ccfc6cdeeefc4775ead3bb26b48797f"
+    },
+    {
+      "archivo": "1 Canon oficial/INDICE_CANON.md",
+      "sha256": "a72ed986943f0ee4677dec5e7762f68d4b1264e64fc70a2fca27bd28ec6017d7"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/CONSOLIDACION_WETHEN_MISIONES_2026-12-30.md",
+      "sha256": "f619c8daea8f1a52174b667a5f4a0ec36104db45e2d27c11b539868ff3b5e56b"
+    }
+  ],
+  "entradas_preparadas": [
+    "ELI-01",
+    "ELI-02",
+    "ELI-03",
+    "ELI-04",
+    "KOV-01",
+    "KOV-02",
+    "KOV-03",
+    "ANI-01",
+    "ANI-02",
+    "ANI-03",
+    "ELE-01",
+    "ELE-02",
+    "ELE-03",
+    "PUS-01",
+    "PUS-02",
+    "PUS-03",
+    "GEN-01",
+    "GEN-02",
+    "GEN-03",
+    "GEN-04",
+    "GEN-05",
+    "GEN-06",
+    "GRU-01",
+    "GRU-02"
+  ],
+  "regla_d6_copiada_integra": true,
+  "enlaces_locales_verificados": 185,
+  "errores": [],
+  "propuestas_no_aprobadas_por_traslado": [
+    "Taren Vosk",
+    "Iria Fen",
+    "Descuento 20 %"
+  ],
+  "sin_commits_push_publicaciones": true
+}

@@ -1,6 +1,6 @@
 # Arco I — hilos de investigación y límites
 
-**Versión documental:** 1.3 · **Fecha:** 2026-12-07 · **Estado:** CANON EN CONSOLIDACIÓN. Registro reservado al Director; distingue antecedentes, posibilidades y líneas suspendidas.
+**Versión documental:** 1.4 · **Fecha:** 2026-12-25 · **Estado:** CANON EN CONSOLIDACIÓN. Registro reservado al Director; distingue antecedentes, posibilidades y líneas suspendidas.
 
 ## Vigía fugado y atacantes
 
@@ -52,10 +52,14 @@ El Culto es humano y no deriva de una rama disidente aureliana. Corwin podría t
 
 ## Hilos tras las ruinas — 07/12/2026
 
-- **Cámara:** tres tablillas, todavía sin traducción ante Rheem, y un libro bilingüe con registros anteriores a Romanance. Contenidos aprobados y conocimiento efectivo se distinguen en el [registro de sesiones](<../oneshots/ruinas-y-aldren-2026-12-04-y-05.md>).
-- **Boquete del quinto nivel:** evitado y obstaculizado con bibliotecas; origen, conexiones y cierre definitivo pendientes.
+- **Cámara, estado del 04–05/12:** tres tablillas todavía sin traducción y un libro bilingüe. El estudio del 23/12 amplía a siete libros totales y traducción parcial por Elián, Kov y Elemence; no implica lectura completa de todo ni reparto definitivo.
+- **Boquete del quinto nivel:** inicialmente obstaculizado; explorado el 23/12 como puerta secreta rota desde cavernas naturales y posteriormente sellado por Aldren. Propósito, red total y detalles técnicos del sello siguen abiertos.
 - **Corwin:** interpreta el criptograma sin tirada y sin detectar el acróstico. No prueba ascendencia aureliana. La hipótesis familiar y la comparación con las placas de Lorren siguen abiertas, sin viaje a Halden consumado.
 - **Aldren:** relaciona la simbología lunar y quiere investigar junto a Rheem; desconoce el Culto. No recibió detalles de las habilidades ni del suicidio de los atacantes. Tampoco hay revelación del santuario profanado de Aetherion.
-- **Drix:** mención jugada del mago viajero. Su relación con las bromas de los cofres es verdad del Director, sin atribución explícita ante la party ni transferencia de toda la obra de Aldren.
+- **Drix:** seudónimo de Aldren confirmado por el Director en la entrega del 23/12. La identidad no se reveló a Rheem; no se inventa otro PNJ o una mansión.
 
 La [continuidad prevista](<../../2 Desarrollo/preparacion-de-sesiones/aldren-continuidad-tras-sesiones-2026-12-04-y-05.md>) incluye investigación, enseñanza y protección de las ruinas antes de la aldea pesquera. No convierte las semanas propuestas en tiempo ya transcurrido ni modifica la suspensión del Heredero.
+
+## Hilos que continúan en el Arco II
+
+El Arco I concluyó; el [Arco II](<../arcos/arco-ii.md>) comienza con la llegada jugada a la aldea el 23/12. Siguen abiertos Halden/Solenor y placas familiares, referencia del bastión, pacto y confianza de Anic, investigación del Culto, función del acceso secreto y recompensas o reparto sin fijar. La ascendencia de Corwin no se confirma por saber que Halden fue Solenor. La sesión reconoce la respuesta real de Luminor, el aprendizaje parcial y el cuidado del carpincho. [Resultados y límites](<../oneshots/tablillas-y-secreto-de-anic-2026-12-23.md>).

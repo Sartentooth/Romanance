@@ -1,0 +1,18 @@
+{
+  "decision_del_autor": "La profesión nueva queda canon para cualquiera; por ahora Elián está interesado.",
+  "documentos": [
+    {
+      "archivo": "1 Canon oficial/lore/profesiones.md",
+      "sha256": "0b800fd894d7fa15114c930500fe747a1a04f1e7d7fd2433ce35265e3b478452"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/elian-navegante-wethen.md",
+      "sha256": "5e88ecf133f8c023ab6b18e4ea9a5ca8c05456631378636d74138c68021ce22c"
+    },
+    {
+      "archivo": "1 Canon oficial/INDICE_CANON.md",
+      "sha256": "c24735cd49698cb9e445abc535f4c5889f1d5824ea8b56e89e7769ea45851b42"
+    }
+  ],
+  "completada": true
+}

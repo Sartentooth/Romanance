@@ -1,0 +1,134 @@
+{
+  "fecha": "2026-12-25",
+  "estado": "CONSOLIDADO Y VERIFICADO",
+  "fuentes": [
+    {
+      "origen": "2 Desarrollo/contenido para consolidar/Las tablillas y el secreto de Anic.txt",
+      "destino": "2 Desarrollo/archivo-historico/fuentes-historicas/recepcion-2026-12-25/originales/Las tablillas y el secreto de Anic.txt",
+      "sha256": "f4dd70735da09a95b61744962e78ad9f12411670a739a3a7c42d2f746e74d1da"
+    },
+    {
+      "origen": "2 Desarrollo/contenido para consolidar/Romanance_2026-12-23_Continuidad_Aldren_Para_Codex.md",
+      "destino": "2 Desarrollo/archivo-historico/fuentes-historicas/recepcion-2026-12-25/originales/Romanance_2026-12-23_Continuidad_Aldren_Para_Codex.md",
+      "sha256": "1339d63630d241221d3d22b9d3a4b2d7ff6c8107c51ac4a97265c268cf99c8c1"
+    },
+    {
+      "origen": "2 Desarrollo/contenido para consolidar/Romanance_2026-12-23_Cronica_de_Sesion_Para_Codex.md",
+      "destino": "2 Desarrollo/archivo-historico/fuentes-historicas/recepcion-2026-12-25/originales/Romanance_2026-12-23_Cronica_de_Sesion_Para_Codex.md",
+      "sha256": "f73df15c4b5886cfc215211db4777c59d06be68d8bec2f71e069b93bb3edc73b"
+    }
+  ],
+  "archivos": [
+    {
+      "archivo": "1 Canon oficial/INDICE_CANON.md",
+      "sha256_previo": "ccd8abc4fb588254cb8132bbccf941732b560700b9512cbe0c9460ff9adfeea2",
+      "sha256_final": "bde28ced3d14d18e344320284de17464a8a6fa5c2304992e97190c54c1891168"
+    },
+    {
+      "archivo": "1 Canon oficial/arcos/arco-i-planificacion.md",
+      "sha256_previo": "5aaa8aecbf1c2e4267817c9b1027c887aa6ea9782af17ce17df31b7061cf77c3",
+      "sha256_final": "07983f342d3cf42af1ffff0bcff9caeafc9f26d449dcddae1a1265db7c158863"
+    },
+    {
+      "archivo": "1 Canon oficial/arcos/arco-i.md",
+      "sha256_previo": "6e39a5795fa54a7f1f4b4369e3dca7cd92b41b612cbc0bc6814a3ecede6f0fb5",
+      "sha256_final": "42e5f891052806a07513e12667f8d4a3ac49fcc483167698e007eafca5c14bb6"
+    },
+    {
+      "archivo": "1 Canon oficial/arcos/estructura-de-campana.md",
+      "sha256_previo": "8f133f8a9e254d59c0dbfbf299199c049edb9a8c80253a4b428c53a79467adfb",
+      "sha256_final": "33e64ee879004bb762e64a994e1c4faffaf812129d67efe79b9fce99ed940f56"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/aurelianos.md",
+      "sha256_previo": "cf4e1fa965e7f648fe801afe5a5cd055bced264239049d47d18a55a43365b96c",
+      "sha256_final": "2a4e87fc0e422935e085b4ee5d589019fbd7b4730ce4227d0a6dae404aa7f9ba"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/cosmologia.md",
+      "sha256_previo": "2138e9b582ba405bb251950fa937f45d9e125114b023ac1f7a5e63463e8cdf30",
+      "sha256_final": "bbcdc67e8132fad45753f9b62aecd18e69849b48715d170ee163dc966b43da30"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/halden-y-marren.md",
+      "sha256_previo": "a350393559eccdc1a92de1194047b2c369d78982685f83672bfbcb35640b9182",
+      "sha256_final": "30fe44060b3641542c15fc73e157f99a83d24768e66f4b33e56dc2e18161d02e"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/trasfondos-personajes-jugadores.md",
+      "sha256_previo": "90b37ebdf9f9e19cf59a08b9deda8d078178c853432f8aa0d23a36ae7c815cd6",
+      "sha256_final": "aed800490033af3914611690f2c32addab15511f28bffbcff531f7b08fbbd210"
+    },
+    {
+      "archivo": "1 Canon oficial/plots-y-subplots/anic-y-vardes.md",
+      "sha256_previo": "9f2161bd429cafc5c39fee42dd8ed11485cc66ae6220ab67379d923b36efa94a",
+      "sha256_final": "3456b820773d616d9c7cb33690b22720435916c6f4594c51a13844891c15d260"
+    },
+    {
+      "archivo": "1 Canon oficial/plots-y-subplots/arco-i-hilos-abiertos.md",
+      "sha256_previo": "a242ffccadc90fb46a2937a28ccb22faa91ab50e6262e8eb20d8a29b762b8c38",
+      "sha256_final": "f60ea4c601fe17e6ee63894f1be9c093a69ea826fa45e388f94c80acbd16a0a5"
+    },
+    {
+      "archivo": "1 Canon oficial/plots-y-subplots/arco-i-registro-y-pendientes.md",
+      "sha256_previo": "69e66553bcd56b3f95acea0c3b0b38d2440a3c8ee94f9b14b532a3078e32e9ce",
+      "sha256_final": "3d129618e09555f76a6212d4c343d7001f5ea21e2fd99e30959e1ed0a6a9deae"
+    },
+    {
+      "archivo": "1 Canon oficial/pnjs/pnjs-principales.md",
+      "sha256_previo": "a9e8ad23873209bae175c314c064cd1caac9f8ce6c99e861952b3c281b334575",
+      "sha256_final": "559ea71a21252c9c1ef5b369a42b71cc44724e36297906b6c7ca72d3c984cd15"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/estado-personajes-jugadores.md",
+      "sha256_previo": "bb7e5eeac953bbd5f520773ed6f9675997714bc751473ea1d7816c02ca3b2678",
+      "sha256_final": "b1c123b1e8f1d263bbff1999f2e83e1d3e48853600d37bd6fd78e6e9310ac850"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/aldren-continuidad-tras-sesiones-2026-12-04-y-05.md",
+      "sha256_previo": "e768cee8a5fb814ce05248efb68b753c63b58e0b6e6d4c9d9a73fc6766dbc46d",
+      "sha256_final": "b5fd49cbfb0315d92af673ecf49f6dd4e4b140c48e3371b81830fc0d7dfcb154"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/README.md",
+      "sha256_previo": "41a86ef325cb8fa789c9697214e12ce75b6c9d123662393a0f1bdf9ba9a104b6",
+      "sha256_final": "924f8fc49665b1b16df1909c44ab692b4cbd6a2a7004a49e512e9a9d60159f8e"
+    },
+    {
+      "archivo": "1 Canon oficial/oneshots/tablillas-y-secreto-de-anic-2026-12-23.md",
+      "sha256_previo": null,
+      "sha256_final": "58859a7eec88cf5be00b18b4ecdb11ae5778cb2a59af4f17b87744bf20fa9c52"
+    },
+    {
+      "archivo": "1 Canon oficial/lore/hallazgos-astronomicos-ruinas-aldren.md",
+      "sha256_previo": null,
+      "sha256_final": "72435ede3a8c9d64d63627d98e66ad2a1716d7cea1e7f227502b9d8897195455"
+    },
+    {
+      "archivo": "1 Canon oficial/arcos/arco-ii.md",
+      "sha256_previo": null,
+      "sha256_final": "a11821f6d76ed2ef6bbea627dda7c834ac340069f151acffa07cc693433f5069"
+    },
+    {
+      "archivo": "2 Desarrollo/preparacion-de-sesiones/arco-ii-aldea-pesquera.md",
+      "sha256_previo": null,
+      "sha256_final": "9bdb92aba615ae51c2c1a153272fb88a5911f8af2aae096d4c87959b079e2a01"
+    },
+    {
+      "archivo": "2 Desarrollo/gestion-documental/fase-1/RECEPCION_CONTENIDO_2026-12-25.md",
+      "sha256_previo": null,
+      "sha256_final": "caaadef7b5dc959385699a8abd5b2f928c176bc9c66882f79a1547eac085db72"
+    }
+  ],
+  "mapa_sin_cambios": {
+    "1 Canon oficial/mundo/azgaar/Mundo Sebas 2026-10-29-18-18.map": "a7fd8b04dfbc347de40f05afbcc66eb5d36f1987ac448ab3bb1cdbc8a9821841",
+    "1 Canon oficial/mundo/azgaar/Mundo Sebas Full 2026-10-29-18-18.json": "266cf60a007b3d3dfe5db0e04a1a2cfec739dff85df67af305d1c952b4445456",
+    "1 Canon oficial/mundo/azgaar/Mundo Sebas Namesbase 2026-10-14-17-45.txt": "a47a5ab8c68d97bbd45cd2075e7f47eef0967e454eae4545d751ef18306d098a"
+  },
+  "contradicciones_sustantivas_abiertas": [],
+  "pendientes_expresos_en_informe": "2 Desarrollo/gestion-documental/fase-1/RECEPCION_CONTENIDO_2026-12-25.md",
+  "commits_push": false,
+  "enlaces_revisados": 356,
+  "enlaces_rotos": [],
+  "inscripciones_y_fragmentos_comprobados": 7
+}
